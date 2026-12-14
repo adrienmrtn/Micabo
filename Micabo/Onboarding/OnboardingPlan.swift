@@ -111,7 +111,7 @@ struct PlanStep: View {
     @EnvironmentObject private var flow: OnboardingState
 
     private var focus: (title: String, detail: String) {
-        switch flow.priority {
+        switch flow.priority ?? 1 {
         case 0: return ("Speaking", "Tones in every lesson")
         case 2: return ("Listening", "Real audio every lesson")
         default: return ("Writing", "Tracing every lesson")

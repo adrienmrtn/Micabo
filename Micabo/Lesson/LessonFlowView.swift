@@ -286,7 +286,7 @@ private struct ListenExercise: View {
         Option(id: 3, label: "dumplings", symbol: "takeoutbag.and.cup.and.straw.fill", tint: .miYellow)
     ]
 
-    @State private var selection: Int?
+    @State private var selection: Int? = nil
     @State private var plays = 0
 
     var body: some View {

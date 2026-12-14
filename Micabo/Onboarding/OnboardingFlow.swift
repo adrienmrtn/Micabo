@@ -65,8 +65,8 @@ final class OnboardingState: ObservableObject {
 
     func back() {
         // The loading screen is never shown again on the way back.
-        let target: OnboardingStep? = step == .plan ? .trace : OnboardingStep(rawValue: step.rawValue - 1)
-        guard let target else { return }
+        let previous: OnboardingStep? = step == .plan ? .trace : OnboardingStep(rawValue: step.rawValue - 1)
+        guard let target = previous else { return }
         go(to: target, forward: false)
     }
 
