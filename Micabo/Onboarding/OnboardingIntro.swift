@@ -49,11 +49,8 @@ struct WelcomeStep: View {
             .accessibilityHidden(true)
 
             HStack(spacing: 12) {
-                Text("m")
-                    .font(.mi(30, .black))
-                    .foregroundStyle(.white)
-                    .frame(width: 48, height: 48)
-                    .background(Color.miBlue, in: RoundedRectangle(cornerRadius: 15, style: .continuous))
+                Mika(mood: .happy, width: 62)
+                    .padding(.top, 6)
                 Text("micabo")
                     .font(.mi(36, .black))
                     .tracking(-0.7)

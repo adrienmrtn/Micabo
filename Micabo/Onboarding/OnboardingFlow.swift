@@ -4,26 +4,30 @@ import SwiftUI
 
 enum OnboardingStep: Int, CaseIterable {
     case welcome, introMap, introWorld, introTurn
-    case name, reasons, languages, tried, blockers, level, priority, pace
-    case memory, pinyin, tones, pictures, trace
+    case name, welcomeName, reasons, languages, tried, blockers, blockerReply, level, priority, pace
+    case memory, howWeWork, pinyin, tones, pictures, trace, goodJob
     case building, plan, journey, commit, reminder, account, paywall
 
     /// Progress bar value, for the steps that show one.
     var progress: Double? {
         switch self {
         case .name: return 0.06
+        case .welcomeName: return 0.08
         case .reasons: return 0.11
         case .languages: return 0.17
         case .tried: return 0.22
         case .blockers: return 0.28
+        case .blockerReply: return 0.30
         case .level: return 0.33
         case .priority: return 0.39
         case .pace: return 0.44
         case .memory: return 0.50
+        case .howWeWork: return 0.53
         case .pinyin: return 0.56
         case .tones: return 0.61
         case .pictures: return 0.67
         case .trace: return 0.72
+        case .goodJob: return 0.75
         case .plan: return 0.79
         case .journey: return 0.84
         case .commit: return 0.89
@@ -48,6 +52,7 @@ final class OnboardingState: ObservableObject {
     @Published var step: OnboardingStep = .welcome
     @Published var forward = true
     @Published var signed = false
+    @Published var planeWipe = false
 
     // Answers (kept in memory for the shell; send to the backend later).
     @Published var reasons: Set<Int> = []
@@ -65,9 +70,30 @@ final class OnboardingState: ObservableObject {
 
     func back() {
         // The loading screen is never shown again on the way back.
-        let previous: OnboardingStep? = step == .plan ? .trace : OnboardingStep(rawValue: step.rawValue - 1)
+        let previous: OnboardingStep? = step == .plan ? .goodJob : OnboardingStep(rawValue: step.rawValue - 1)
         guard let target = previous else { return }
         go(to: target, forward: false)
+    }
+
+    /// Loading screen → plan: a plane pulls a blue sheet across, and the plan appears on it.
+    func flyToPlan(reduceMotion: Bool) {
+        guard !reduceMotion else {
+            go(to: .plan)
+            return
+        }
+        guard !planeWipe else { return }
+        Haptics.impact(.medium)
+        planeWipe = true
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.72) { [weak self] in
+            guard let self else { return }
+            self.forward = true
+            var transaction = Transaction()
+            transaction.disablesAnimations = true
+            withTransaction(transaction) { self.step = .plan }
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.45) { [weak self] in
+            self?.planeWipe = false
+        }
     }
 
     func go(to target: OnboardingStep, forward: Bool = true) {
@@ -84,7 +110,7 @@ struct OnboardingFlow: View {
 
     var body: some View {
         ZStack {
-            (flow.step == .introMap ? Color.miNavy : Color.white)
+            (flow.step == .introMap ? Color.miNavy : (flow.step == .plan ? Color.miBlue : Color.white))
                 .ignoresSafeArea()
                 .animation(.easeInOut(duration: 0.35), value: flow.step)
 
@@ -104,6 +130,11 @@ struct OnboardingFlow: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
 
+            if flow.planeWipe {
+                PlaneWipe()
+                    .zIndex(3)
+            }
+
             if flow.signed {
                 SignedOverlay()
                     .transition(.opacity.combined(with: .scale(scale: 1.06)))
@@ -111,7 +142,7 @@ struct OnboardingFlow: View {
             }
         }
         .environmentObject(flow)
-        .preferredColorScheme(flow.step == .introMap ? .dark : .light)
+        .preferredColorScheme(flow.step == .introMap || flow.step == .plan ? .dark : .light)
     }
 
     @ViewBuilder
@@ -122,18 +153,22 @@ struct OnboardingFlow: View {
         case .introWorld: IntroWorldStep()
         case .introTurn: IntroTurnStep()
         case .name: NameStep()
+        case .welcomeName: WelcomeNameStep()
         case .reasons: ReasonsStep()
         case .languages: LanguagesStep()
         case .tried: TriedStep()
         case .blockers: BlockersStep()
+        case .blockerReply: BlockerReplyStep()
         case .level: LevelStep()
         case .priority: PriorityStep()
         case .pace: PaceStep()
         case .memory: MemoryStep()
+        case .howWeWork: HowWeWorkStep()
         case .pinyin: PinyinStep()
         case .tones: TonesStep()
         case .pictures: PicturesStep()
         case .trace: TraceStep()
+        case .goodJob: GoodJobStep()
         case .building: BuildingStep()
         case .plan: PlanStep()
         case .journey: JourneyStep()
@@ -153,7 +188,8 @@ struct OnboardingHeader: View {
     @EnvironmentObject private var flow: OnboardingState
 
     var body: some View {
-        let dark = flow.step == .introMap
+        let dark = flow.step == .introMap || flow.step == .plan
+        let onBlue = flow.step == .plan
         HStack(spacing: 8) {
             IconButton(
                 systemName: "chevron.left",
@@ -177,7 +213,11 @@ struct OnboardingHeader: View {
                 .buttonStyle(PressableStyle())
                 .padding(.trailing, 8)
             } else {
-                ProgressBar(value: flow.step.progress ?? 0)
+                ProgressBar(
+                    value: flow.step.progress ?? 0,
+                    tint: onBlue ? .white : .miGreen,
+                    track: onBlue ? Color.white.opacity(0.28) : .miTrack
+                )
                 Color.clear.frame(width: 44, height: 1)
             }
         }
@@ -194,6 +234,7 @@ struct OnboardingPage<Content: View, Footer: View>: View {
     let title: String
     var subtitle: String? = nil
     var scrolls = true
+    var onBlue = false
     @ViewBuilder var content: () -> Content
     @ViewBuilder var footer: () -> Footer
 
@@ -205,7 +246,7 @@ struct OnboardingPage<Content: View, Footer: View>: View {
                 }
                 Text(title)
                     .font(.mi(26, .black))
-                    .foregroundStyle(Color.miInk)
+                    .foregroundStyle(onBlue ? Color.white : Color.miInk)
                     .fixedSize(horizontal: false, vertical: true)
                     .accessibilityAddTraits(.isHeader)
                 if let subtitle {
@@ -233,7 +274,7 @@ struct OnboardingPage<Content: View, Footer: View>: View {
             .padding(.horizontal, 24)
             .padding(.top, 8)
             .padding(.bottom, 12)
-            .background(Color.white)
+            .background(onBlue ? Color.miBlue : Color.white)
         }
     }
 }

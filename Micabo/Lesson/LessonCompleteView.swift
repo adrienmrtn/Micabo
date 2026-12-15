@@ -94,20 +94,8 @@ struct LessonCompleteView: View {
     }
 
     private var hero: some View {
-        ZStack {
-            Circle()
-                .fill(Color.miBlueSoft)
-                .frame(width: 128, height: 128)
-            BowlIllustration()
-                .frame(width: 120)
-                .offset(y: 8)
-            Image(systemName: "star.fill")
-                .font(.system(size: 22))
-                .foregroundStyle(Color.miYellow)
-                .offset(y: -66)
-                .appearPop(delay: 0.35)
-        }
-        .frame(height: 150)
+        Mika(mood: .bravo, width: 160)
+            .frame(height: 156)
         .appearPop(delay: 0.05)
         .accessibilityHidden(true)
     }
