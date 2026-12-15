@@ -1,0 +1,189 @@
+{
+  "id": "c03",
+  "number": 3,
+  "title": "Numbers",
+  "hanzi": "第三章",
+  "lessons": [
+    {
+      "id": "num-l01",
+      "kind": "characters",
+      "title": "One, two, three",
+      "trace": "三",
+      "words": [
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "meaning": "one",
+          "tone": 1,
+          "art": "text:1",
+          "hint": "One line."
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "meaning": "two",
+          "tone": 4,
+          "art": "text:2",
+          "hint": "Two lines."
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān",
+          "meaning": "three",
+          "tone": 1,
+          "art": "text:3",
+          "hint": "Three lines."
+        }
+      ],
+      "sentences": []
+    },
+    {
+      "id": "num-l02",
+      "kind": "characters",
+      "title": "Four, five, six",
+      "trace": "五",
+      "words": [
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "meaning": "four",
+          "tone": 4,
+          "art": "text:4"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "meaning": "five",
+          "tone": 3,
+          "art": "text:5"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "meaning": "six",
+          "tone": 4,
+          "art": "text:6"
+        }
+      ],
+      "sentences": []
+    },
+    {
+      "id": "num-l03",
+      "kind": "characters",
+      "title": "Seven to ten",
+      "trace": "十",
+      "words": [
+        {
+          "hanzi": "七",
+          "pinyin": "qī",
+          "meaning": "seven",
+          "tone": 1,
+          "art": "text:7"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "meaning": "eight",
+          "tone": 1,
+          "art": "text:8"
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "meaning": "nine",
+          "tone": 3,
+          "art": "text:9"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí",
+          "meaning": "ten",
+          "tone": 2,
+          "art": "text:10",
+          "hint": "A cross: all directions, a full count."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "十一",
+          "pinyin": "shíyī",
+          "meaning": "eleven",
+          "tokens": [
+            "十",
+            "一"
+          ],
+          "literal": "ten + one"
+        },
+        {
+          "hanzi": "二十",
+          "pinyin": "èrshí",
+          "meaning": "twenty",
+          "tokens": [
+            "二",
+            "十"
+          ],
+          "literal": "two + ten"
+        },
+        {
+          "hanzi": "九十九",
+          "pinyin": "jiǔshíjiǔ",
+          "meaning": "ninety-nine",
+          "tokens": [
+            "九",
+            "十",
+            "九"
+          ],
+          "literal": "nine + ten + nine"
+        }
+      ]
+    },
+    {
+      "id": "num-l04",
+      "kind": "phrases",
+      "title": "How old are you?",
+      "trace": "几",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你几岁？",
+          "pinyin": "Nǐ jǐ suì?",
+          "meaning": "How old are you?",
+          "tokens": [
+            "你",
+            "几",
+            "岁"
+          ],
+          "literal": "you · how many · years"
+        },
+        {
+          "hanzi": "我二十岁。",
+          "pinyin": "Wǒ èrshí suì.",
+          "meaning": "I’m twenty.",
+          "tokens": [
+            "我",
+            "二十",
+            "岁"
+          ],
+          "literal": "I · twenty · years"
+        },
+        {
+          "hanzi": "我八岁。",
+          "pinyin": "Wǒ bā suì.",
+          "meaning": "I’m eight.",
+          "tokens": [
+            "我",
+            "八",
+            "岁"
+          ],
+          "literal": "I · eight · years"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你几岁？",
+          "reply": "我二十岁。"
+        }
+      ]
+    }
+  ]
+}

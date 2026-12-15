@@ -113,6 +113,12 @@ struct LessonFlowView: View {
             MatchExercise(words: words, onResult: show)
         case .build(let sentence, let bank, let combine):
             BuildExercise(sentence: sentence, bank: bank, combine: combine, onResult: show)
+        case .tone(let word):
+            ToneExercise(word: word, onResult: show)
+        case .fill(let sentence, let blank, let options):
+            FillExercise(sentence: sentence, blank: blank, options: options, onResult: show)
+        case .reply(let ask, let answer, let options):
+            ReplyExercise(ask: ask, answer: answer, options: options, onResult: show)
         case .speak(let word):
             SpeakExercise(word: word, onContinue: advance)
         case .trace(let character):
@@ -270,7 +276,12 @@ private struct IntroExercise: View {
     let onContinue: () -> Void
 
     var body: some View {
-        ExercisePage(eyebrow: "New character", title: "It started as a picture", action: "Got it", onAction: onContinue) {
+        ExercisePage(
+            eyebrow: word.hanzi.count == 1 ? "New character" : "New word",
+            title: word.hint == nil ? "Meet a new word" : "Here is how to remember it",
+            action: "Got it",
+            onAction: onContinue
+        ) {
             VStack(spacing: 6) {
                 WordArt(word: word, size: 150)
                     .padding(.bottom, 4)
@@ -377,7 +388,7 @@ private struct PictureExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Characters",
+            eyebrow: "Pictures",
             title: "Which picture is it?",
             action: "Check",
             actionEnabled: selection != nil,
@@ -779,6 +790,290 @@ private struct BuildExercise: View {
                 message: "Word by word: " + sentence.tokens.joined(separator: " · "),
                 primary: "Got it"
             ))
+        }
+    }
+}
+
+// MARK: - Pick the tone
+
+private struct ToneExercise: View {
+    let word: Word
+    let onResult: (LessonFeedback) -> Void
+
+    @State private var selection: Int? = nil
+    @State private var plays = 0
+
+    private let names = ["High and flat", "Rising", "Dips, then rises", "Falling"]
+
+    var body: some View {
+        ExercisePage(
+            eyebrow: "Tones",
+            title: "Which tone do you hear?",
+            action: "Check",
+            actionEnabled: selection != nil,
+            onAction: check
+        ) {
+            VStack(spacing: 22) {
+                HStack(spacing: 16) {
+                    Text(word.hanzi)
+                        .font(.hanzi(64))
+                        .foregroundStyle(Color.miInk)
+                    Button {
+                        play()
+                    } label: {
+                        Image(systemName: "speaker.wave.2.fill")
+                            .font(.system(size: 26, weight: .semibold))
+                            .foregroundStyle(.white)
+                            .symbolEffect(.bounce, value: plays)
+                            .frame(width: 72, height: 72)
+                            .background(Color.miBlue, in: Circle())
+                    }
+                    .buttonStyle(PressableStyle(scale: 0.93))
+                    .accessibilityLabel("Play audio")
+                }
+                .frame(maxWidth: .infinity)
+
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
+                    ForEach(1...4, id: \.self) { tone in
+                        toneTile(tone)
+                    }
+                }
+            }
+        }
+        .onAppear {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { play() }
+        }
+    }
+
+    private func toneTile(_ tone: Int) -> some View {
+        let selected = selection == tone
+        return Button {
+            Haptics.selection()
+            selection = tone
+        } label: {
+            VStack(spacing: 8) {
+                ToneContour(tone: tone)
+                    .stroke(Color.miBlue, style: StrokeStyle(lineWidth: 5, lineCap: .round, lineJoin: .round))
+                    .frame(width: 84, height: 34)
+                Text(names[tone - 1])
+                    .font(.mi(14, .heavy))
+                    .foregroundStyle(Color.miInk)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 18)
+            .background(selected ? Color.miBlueSoft : .white, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+            .overlay {
+                RoundedRectangle(cornerRadius: 20, style: .continuous)
+                    .strokeBorder(selected ? Color.miBlue : Color.miLine, lineWidth: selected ? 3 : 2)
+            }
+            .contentShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+        }
+        .buttonStyle(PressableStyle(scale: 0.97, haptic: false))
+        .animation(.miSnappy, value: selected)
+        .accessibilityLabel("Tone \(tone), \(names[tone - 1])")
+        .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+
+    private func play() {
+        plays += 1
+        Speaker.shared.say(word.hanzi, slow: plays % 2 == 0)
+    }
+
+    private func check() {
+        let name = names[word.tone - 1].lowercased()
+        if selection == word.tone {
+            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: word.hanzi, pinyin: word.pinyin, message: "Tone \(word.tone): \(name).", primary: "Continue"))
+        } else {
+            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: word.hanzi, pinyin: word.pinyin, message: "It is tone \(word.tone): \(name).", primary: "Got it"))
+        }
+    }
+}
+
+// MARK: - Fill the gap
+
+private struct FillExercise: View {
+    let sentence: Sentence
+    let blank: Int
+    let options: [String]
+    let onResult: (LessonFeedback) -> Void
+
+    @State private var selection: String? = nil
+
+    var body: some View {
+        ExercisePage(
+            eyebrow: "Complete",
+            title: "Choose the missing word",
+            action: "Check",
+            actionEnabled: selection != nil,
+            onAction: check
+        ) {
+            VStack(alignment: .leading, spacing: 24) {
+                Text(sentence.meaning)
+                    .font(.mi(18, .heavy))
+                    .foregroundStyle(Color.miInk)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(14)
+                    .background(Color.miBlueSoft, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+
+                FlowLayout(spacing: 8) {
+                    ForEach(sentence.tokens.indices, id: \.self) { index in
+                        if index == blank {
+                            Text(selection ?? "　")
+                                .font(.hanzi(26))
+                                .foregroundStyle(Color.miBlue)
+                                .padding(.horizontal, 12)
+                                .frame(minWidth: 64)
+                                .frame(height: 54)
+                                .background(Color.miBlueSoft, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                                .overlay {
+                                    RoundedRectangle(cornerRadius: 14, style: .continuous)
+                                        .strokeBorder(Color.miBlue, style: StrokeStyle(lineWidth: 2, dash: selection == nil ? [6, 5] : []))
+                                }
+                        } else {
+                            Text(sentence.tokens[index])
+                                .font(.hanzi(26))
+                                .foregroundStyle(Color.miInk)
+                                .frame(height: 54)
+                        }
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+
+                HStack(spacing: 10) {
+                    ForEach(options, id: \.self) { option in
+                        optionTile(option)
+                    }
+                }
+            }
+        }
+    }
+
+    private func optionTile(_ option: String) -> some View {
+        let selected = selection == option
+        return Button {
+            Haptics.selection()
+            if !option.unicodeScalars.allSatisfy({ $0.isASCII }) { Speaker.shared.say(option) }
+            withAnimation(.miSnappy) { selection = option }
+        } label: {
+            Text(option)
+                .font(.hanzi(22))
+                .foregroundStyle(Color.miInk)
+                .minimumScaleFactor(0.6)
+                .lineLimit(1)
+                .frame(maxWidth: .infinity)
+                .frame(height: 58)
+                .background(selected ? Color.miBlueSoft : .white, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                .overlay {
+                    RoundedRectangle(cornerRadius: 16, style: .continuous)
+                        .strokeBorder(selected ? Color.miBlue : Color.miLine, lineWidth: selected ? 3 : 2)
+                }
+                .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+        }
+        .buttonStyle(PressableStyle(scale: 0.96, haptic: false))
+        .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+
+    private func check() {
+        if selection == sentence.tokens[blank] {
+            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: sentence.hanzi, pinyin: sentence.pinyin, message: sentence.meaning, primary: "Continue"))
+        } else {
+            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: sentence.hanzi, pinyin: sentence.pinyin, message: "The missing word was \(sentence.tokens[blank]).", primary: "Got it"))
+        }
+    }
+}
+
+// MARK: - Answer the question
+
+private struct ReplyExercise: View {
+    let ask: Sentence
+    let answer: Sentence
+    let options: [Sentence]
+    let onResult: (LessonFeedback) -> Void
+
+    @State private var selection: String? = nil
+
+    var body: some View {
+        ExercisePage(
+            eyebrow: "Conversation",
+            title: "What do you answer?",
+            action: "Check",
+            actionEnabled: selection != nil,
+            onAction: check
+        ) {
+            VStack(spacing: 20) {
+                HStack(alignment: .top, spacing: 12) {
+                    Mika(mood: .happy, width: 64)
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text(ask.hanzi)
+                            .font(.hanzi(24))
+                            .foregroundStyle(Color.miInk)
+                        Text(ask.pinyin)
+                            .font(.mi(14, .bold))
+                            .foregroundStyle(Color.miBlue)
+                        Text(ask.meaning)
+                            .font(.mi(14, .semibold))
+                            .foregroundStyle(Color.miMuted)
+                    }
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(14)
+                    .background(Color.miBlueSoft, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+                }
+
+                VStack(spacing: 10) {
+                    ForEach(options, id: \.hanzi) { option in
+                        optionRow(option)
+                    }
+                }
+            }
+        }
+        .onAppear {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) {
+                Speaker.shared.say(ask.hanzi)
+            }
+        }
+    }
+
+    private func optionRow(_ option: Sentence) -> some View {
+        let selected = selection == option.hanzi
+        return Button {
+            Haptics.selection()
+            Speaker.shared.say(option.hanzi)
+            selection = option.hanzi
+        } label: {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(option.hanzi)
+                    .font(.hanzi(20))
+                    .foregroundStyle(Color.miInk)
+                Text(option.pinyin)
+                    .font(.mi(13, .bold))
+                    .foregroundStyle(Color.miMuted)
+            }
+            .multilineTextAlignment(.leading)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, 16)
+            .padding(.vertical, 10)
+            .frame(minHeight: 62)
+            .background(selected ? Color.miBlueSoft : .white, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+            .overlay {
+                RoundedRectangle(cornerRadius: 18, style: .continuous)
+                    .strokeBorder(selected ? Color.miBlue : Color.miLine, lineWidth: selected ? 3 : 2)
+            }
+            .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+        }
+        .buttonStyle(PressableStyle(scale: 0.98, haptic: false))
+        .animation(.miSnappy, value: selected)
+        .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+
+    private func check() {
+        if selection == answer.hanzi {
+            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: answer.hanzi, pinyin: answer.pinyin, message: answer.meaning, primary: "Continue"))
+        } else {
+            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: answer.hanzi, pinyin: answer.pinyin, message: "A good answer: “\(answer.meaning)”", primary: "Got it"))
         }
     }
 }

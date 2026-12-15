@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// A small picture that hints at what a word means, so the learner does not rely on the
-/// translation alone. `art` is "image:<asset>", "symbol:<SF Symbol>" or "mika:<mood>".
+/// translation alone. `art` is "image:<asset>", "symbol:<SF Symbol>", "text:<short text>", "emoji:<emoji>" or "mika:<mood>".
 struct WordArt: View {
     let word: Word
     var size: CGFloat = 96
@@ -34,6 +34,16 @@ struct WordArt: View {
                         .resizable()
                         .scaledToFit()
                         .padding(size * 0.06)
+                } else if parts.kind == "text" {
+                    Text(parts.name)
+                        .font(.mi(size * 0.46, .black))
+                        .foregroundStyle(Color.miBlue)
+                        .minimumScaleFactor(0.5)
+                        .lineLimit(1)
+                        .padding(size * 0.08)
+                } else if parts.kind == "emoji" {
+                    Text(parts.name)
+                        .font(.system(size: size * 0.52))
                 } else if parts.kind == "mika" {
                     Mika(mood: mood, width: size * 0.7)
                 } else {

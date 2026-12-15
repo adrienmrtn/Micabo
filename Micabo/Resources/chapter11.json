@@ -1,0 +1,227 @@
+{
+  "id": "c11",
+  "number": 11,
+  "title": "Describing",
+  "hanzi": "第十一章",
+  "lessons": [
+    {
+      "id": "desc-l01",
+      "kind": "mixed",
+      "title": "Small, many, few",
+      "trace": "小",
+      "words": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "meaning": "small",
+          "tone": 3,
+          "art": "image:DescSmall"
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "meaning": "many",
+          "tone": 1,
+          "art": "image:DescMany"
+        },
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "meaning": "few",
+          "tone": 3,
+          "art": "image:DescFew"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这个很小。",
+          "pinyin": "Zhège hěn xiǎo.",
+          "meaning": "This one is small.",
+          "tokens": [
+            "这个",
+            "很",
+            "小"
+          ],
+          "literal": "this one · very · small"
+        },
+        {
+          "hanzi": "人很多。",
+          "pinyin": "Rén hěn duō.",
+          "meaning": "There are a lot of people.",
+          "tokens": [
+            "人",
+            "很",
+            "多"
+          ],
+          "literal": "people · very · many"
+        }
+      ]
+    },
+    {
+      "id": "desc-l02",
+      "kind": "mixed",
+      "title": "Hot and cold",
+      "trace": "冷",
+      "words": [
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "meaning": "hot",
+          "tone": 4,
+          "art": "image:DescHot",
+          "hint": "The four dots at the bottom are fire."
+        },
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "meaning": "cold",
+          "tone": 3,
+          "art": "image:DescCold",
+          "hint": "The two dots on the left are ice."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "今天很热。",
+          "pinyin": "Jīntiān hěn rè.",
+          "meaning": "It’s hot today.",
+          "tokens": [
+            "今天",
+            "很",
+            "热"
+          ],
+          "literal": "today · very · hot"
+        },
+        {
+          "hanzi": "今天不冷。",
+          "pinyin": "Jīntiān bù lěng.",
+          "meaning": "It’s not cold today.",
+          "tokens": [
+            "今天",
+            "不",
+            "冷"
+          ],
+          "literal": "today · not · cold"
+        },
+        {
+          "hanzi": "太冷了！",
+          "pinyin": "Tài lěng le!",
+          "meaning": "It’s too cold!",
+          "tokens": [
+            "太",
+            "冷",
+            "了"
+          ],
+          "literal": "too · cold · !"
+        }
+      ]
+    },
+    {
+      "id": "desc-l03",
+      "kind": "mixed",
+      "title": "Describing people",
+      "trace": "高",
+      "words": [
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "meaning": "tall",
+          "tone": 1,
+          "art": "image:DescTall",
+          "hint": "It is a tall tower."
+        },
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piàoliang",
+          "meaning": "pretty",
+          "tone": 4,
+          "art": "image:DescPretty"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "他很高。",
+          "pinyin": "Tā hěn gāo.",
+          "meaning": "He’s tall.",
+          "tokens": [
+            "他",
+            "很",
+            "高"
+          ],
+          "literal": "he · very · tall"
+        },
+        {
+          "hanzi": "她很漂亮。",
+          "pinyin": "Tā hěn piàoliang.",
+          "meaning": "She’s pretty.",
+          "tokens": [
+            "她",
+            "很",
+            "漂亮"
+          ],
+          "literal": "she · very · pretty"
+        },
+        {
+          "hanzi": "我不高。",
+          "pinyin": "Wǒ bù gāo.",
+          "meaning": "I’m not tall.",
+          "tokens": [
+            "我",
+            "不",
+            "高"
+          ],
+          "literal": "I · not · tall"
+        }
+      ]
+    },
+    {
+      "id": "desc-l04",
+      "kind": "phrases",
+      "title": "How is it?",
+      "trace": "么",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "中国怎么样？",
+          "pinyin": "Zhōngguó zěnmeyàng?",
+          "meaning": "How is China?",
+          "tokens": [
+            "中国",
+            "怎么样"
+          ],
+          "literal": "China · how"
+        },
+        {
+          "hanzi": "中国很大，很漂亮。",
+          "pinyin": "Zhōngguó hěn dà, hěn piàoliang.",
+          "meaning": "China is big and beautiful.",
+          "tokens": [
+            "中国",
+            "很",
+            "大",
+            "很",
+            "漂亮"
+          ],
+          "literal": "China · very · big · very · pretty"
+        },
+        {
+          "hanzi": "不太好。",
+          "pinyin": "Bú tài hǎo.",
+          "meaning": "Not so good.",
+          "tokens": [
+            "不",
+            "太",
+            "好"
+          ],
+          "literal": "not · too · good"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "中国怎么样？",
+          "reply": "中国很大，很漂亮。"
+        }
+      ]
+    }
+  ]
+}

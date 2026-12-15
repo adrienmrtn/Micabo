@@ -1,0 +1,191 @@
+{
+  "id": "c07",
+  "number": 7,
+  "title": "Shopping",
+  "hanzi": "第七章",
+  "lessons": [
+    {
+      "id": "shop-l01",
+      "kind": "phrases",
+      "title": "This one, that one",
+      "trace": "这",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "这是什么？",
+          "pinyin": "Zhè shì shénme?",
+          "meaning": "What is this?",
+          "tokens": [
+            "这",
+            "是",
+            "什么"
+          ],
+          "literal": "this · is · what"
+        },
+        {
+          "hanzi": "我要这个。",
+          "pinyin": "Wǒ yào zhège.",
+          "meaning": "I want this one.",
+          "tokens": [
+            "我",
+            "要",
+            "这个"
+          ],
+          "literal": "I · want · this one"
+        },
+        {
+          "hanzi": "我要那个。",
+          "pinyin": "Wǒ yào nàge.",
+          "meaning": "I want that one.",
+          "tokens": [
+            "我",
+            "要",
+            "那个"
+          ],
+          "literal": "I · want · that one"
+        }
+      ]
+    },
+    {
+      "id": "shop-l02",
+      "kind": "mixed",
+      "title": "Things to buy",
+      "trace": "书",
+      "words": [
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "meaning": "book",
+          "tone": 1,
+          "art": "image:ShopBook"
+        },
+        {
+          "hanzi": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "clothes",
+          "tone": 1,
+          "art": "image:ShopClothes"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī",
+          "meaning": "phone",
+          "tone": 3,
+          "art": "image:ShopPhone"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我买书。",
+          "pinyin": "Wǒ mǎi shū.",
+          "meaning": "I’m buying a book.",
+          "tokens": [
+            "我",
+            "买",
+            "书"
+          ],
+          "literal": "I · buy · book"
+        },
+        {
+          "hanzi": "我想买手机。",
+          "pinyin": "Wǒ xiǎng mǎi shǒujī.",
+          "meaning": "I want to buy a phone.",
+          "tokens": [
+            "我",
+            "想",
+            "买",
+            "手机"
+          ],
+          "literal": "I · would like · buy · phone"
+        }
+      ]
+    },
+    {
+      "id": "shop-l03",
+      "kind": "phrases",
+      "title": "How much?",
+      "trace": "买",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "这个多少钱？",
+          "pinyin": "Zhège duōshao qián?",
+          "meaning": "How much is this one?",
+          "tokens": [
+            "这个",
+            "多少",
+            "钱"
+          ],
+          "literal": "this one · how much · money"
+        },
+        {
+          "hanzi": "二十五块。",
+          "pinyin": "Èrshíwǔ kuài.",
+          "meaning": "Twenty-five yuan.",
+          "tokens": [
+            "二十五",
+            "块"
+          ],
+          "literal": "twenty-five · yuan"
+        },
+        {
+          "hanzi": "十块。",
+          "pinyin": "Shí kuài.",
+          "meaning": "Ten yuan.",
+          "tokens": [
+            "十",
+            "块"
+          ],
+          "literal": "ten · yuan"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "这个多少钱？",
+          "reply": "二十五块。"
+        }
+      ]
+    },
+    {
+      "id": "shop-l04",
+      "kind": "phrases",
+      "title": "Too expensive!",
+      "trace": "太",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "太贵了！",
+          "pinyin": "Tài guì le!",
+          "meaning": "Too expensive!",
+          "tokens": [
+            "太",
+            "贵",
+            "了"
+          ],
+          "literal": "too · expensive · !"
+        },
+        {
+          "hanzi": "很便宜。",
+          "pinyin": "Hěn piányi.",
+          "meaning": "It’s cheap.",
+          "tokens": [
+            "很",
+            "便宜"
+          ],
+          "literal": "very · cheap"
+        },
+        {
+          "hanzi": "便宜一点，好吗？",
+          "pinyin": "Piányi yìdiǎn, hǎo ma?",
+          "meaning": "A bit cheaper, okay?",
+          "tokens": [
+            "便宜",
+            "一点",
+            "好吗"
+          ],
+          "literal": "cheap · a little · okay?"
+        }
+      ]
+    }
+  ]
+}

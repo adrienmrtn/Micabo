@@ -31,6 +31,12 @@ struct Sentence: Codable, Hashable {
     }
 }
 
+/// A question and its answer, both sentences of the same lesson (by their characters).
+struct Dialogue: Codable, Hashable {
+    let ask: String
+    let reply: String
+}
+
 /// A lesson is only words and sentences: the exercises are built from them by `LessonEngine`.
 struct Lesson: Codable, Hashable, Identifiable {
     let id: String
@@ -41,6 +47,7 @@ struct Lesson: Codable, Hashable, Identifiable {
     let trace: String
     /// "characters": picture-like characters taught one by one. "phrases": whole sentences.
     var kind: String? = nil
+    var dialogues: [Dialogue]? = nil
 
     var isCharacters: Bool { kind == "characters" }
 
@@ -71,7 +78,7 @@ final class ContentStore {
     let chapters: [Chapter]
 
     private init() {
-        let names = ["chapter01", "chapter02"]
+        let names = (1...12).map { String(format: "chapter%02d", $0) }
         chapters = names.compactMap { name -> Chapter? in
             guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
                   let data = try? Data(contentsOf: url) else { return nil }

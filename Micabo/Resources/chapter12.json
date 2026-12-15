@@ -1,0 +1,213 @@
+{
+  "id": "c12",
+  "number": 12,
+  "title": "Friends and plans",
+  "hanzi": "第十二章",
+  "lessons": [
+    {
+      "id": "plan-l01",
+      "kind": "mixed",
+      "title": "Friends",
+      "trace": "生",
+      "words": [
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "meaning": "friend",
+          "tone": 2,
+          "art": "image:FriendFriends"
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "meaning": "teacher",
+          "tone": 3,
+          "art": "image:FriendTeacher"
+        },
+        {
+          "hanzi": "学生",
+          "pinyin": "xuésheng",
+          "meaning": "student",
+          "tone": 2,
+          "art": "image:FriendStudent"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "他是我朋友。",
+          "pinyin": "Tā shì wǒ péngyou.",
+          "meaning": "He’s my friend.",
+          "tokens": [
+            "他",
+            "是",
+            "我",
+            "朋友"
+          ],
+          "literal": "he · is · my · friend"
+        },
+        {
+          "hanzi": "我是学生。",
+          "pinyin": "Wǒ shì xuésheng.",
+          "meaning": "I’m a student.",
+          "tokens": [
+            "我",
+            "是",
+            "学生"
+          ],
+          "literal": "I · am · student"
+        }
+      ]
+    },
+    {
+      "id": "plan-l02",
+      "kind": "phrases",
+      "title": "I can",
+      "trace": "会",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你会写汉字吗？",
+          "pinyin": "Nǐ huì xiě Hànzì ma?",
+          "meaning": "Can you write Chinese characters?",
+          "tokens": [
+            "你",
+            "会",
+            "写",
+            "汉字",
+            "吗"
+          ],
+          "literal": "you · can · write · characters · ?"
+        },
+        {
+          "hanzi": "我会一点。",
+          "pinyin": "Wǒ huì yìdiǎn.",
+          "meaning": "I can a little.",
+          "tokens": [
+            "我",
+            "会",
+            "一点"
+          ],
+          "literal": "I · can · a little"
+        },
+        {
+          "hanzi": "我会说中文。",
+          "pinyin": "Wǒ huì shuō Zhōngwén.",
+          "meaning": "I can speak Chinese.",
+          "tokens": [
+            "我",
+            "会",
+            "说",
+            "中文"
+          ],
+          "literal": "I · can · speak · Chinese"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你会写汉字吗？",
+          "reply": "我会一点。"
+        }
+      ]
+    },
+    {
+      "id": "plan-l03",
+      "kind": "phrases",
+      "title": "I want to",
+      "trace": "想",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你想吃什么？",
+          "pinyin": "Nǐ xiǎng chī shénme?",
+          "meaning": "What do you want to eat?",
+          "tokens": [
+            "你",
+            "想",
+            "吃",
+            "什么"
+          ],
+          "literal": "you · would like · eat · what"
+        },
+        {
+          "hanzi": "我想吃面条。",
+          "pinyin": "Wǒ xiǎng chī miàntiáo.",
+          "meaning": "I want to eat noodles.",
+          "tokens": [
+            "我",
+            "想",
+            "吃",
+            "面条"
+          ],
+          "literal": "I · would like · eat · noodles"
+        },
+        {
+          "hanzi": "我想去中国。",
+          "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+          "meaning": "I want to go to China.",
+          "tokens": [
+            "我",
+            "想",
+            "去",
+            "中国"
+          ],
+          "literal": "I · would like · go · China"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你想吃什么？",
+          "reply": "我想吃面条。"
+        }
+      ]
+    },
+    {
+      "id": "plan-l04",
+      "kind": "phrases",
+      "title": "Let’s go!",
+      "trace": "友",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我们一起去，好吗？",
+          "pinyin": "Wǒmen yìqǐ qù, hǎo ma?",
+          "meaning": "Shall we go together?",
+          "tokens": [
+            "我们",
+            "一起",
+            "去",
+            "好吗"
+          ],
+          "literal": "we · together · go · okay?"
+        },
+        {
+          "hanzi": "太好了！",
+          "pinyin": "Tài hǎo le!",
+          "meaning": "Great!",
+          "tokens": [
+            "太",
+            "好",
+            "了"
+          ],
+          "literal": "too · good · !"
+        },
+        {
+          "hanzi": "我们是朋友。",
+          "pinyin": "Wǒmen shì péngyou.",
+          "meaning": "We’re friends.",
+          "tokens": [
+            "我们",
+            "是",
+            "朋友"
+          ],
+          "literal": "we · are · friend"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "我们一起去，好吗？",
+          "reply": "太好了！"
+        }
+      ]
+    }
+  ]
+}
