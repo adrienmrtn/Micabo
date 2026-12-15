@@ -8,6 +8,8 @@ struct Word: Codable, Hashable, Identifiable {
     let pinyin: String
     let meaning: String
     let tone: Int
+    /// Picture that hints at the meaning: "symbol:<SF Symbol name>" or "mika:<mood>". Optional.
+    var art: String? = nil
 
     var id: String { hanzi }
 }
