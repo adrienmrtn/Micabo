@@ -1,0 +1,208 @@
+{
+  "id": "c08",
+  "number": 8,
+  "title": "Time",
+  "hanzi": "第八章",
+  "lessons": [
+    {
+      "id": "time-l01",
+      "kind": "mixed",
+      "title": "Today and tomorrow",
+      "trace": "天",
+      "words": [
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "meaning": "today",
+          "tone": 1,
+          "art": "symbol:calendar"
+        },
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "meaning": "tomorrow",
+          "tone": 2,
+          "art": "symbol:sunrise.fill"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "meaning": "yesterday",
+          "tone": 2,
+          "art": "symbol:arrow.uturn.backward"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "明天见！",
+          "pinyin": "Míngtiān jiàn!",
+          "meaning": "See you tomorrow!",
+          "tokens": [
+            "明天",
+            "见"
+          ],
+          "literal": "tomorrow · see"
+        },
+        {
+          "hanzi": "今天很好。",
+          "pinyin": "Jīntiān hěn hǎo.",
+          "meaning": "Today is good.",
+          "tokens": [
+            "今天",
+            "很",
+            "好"
+          ],
+          "literal": "today · very · good"
+        }
+      ]
+    },
+    {
+      "id": "time-l02",
+      "kind": "phrases",
+      "title": "What time is it?",
+      "trace": "点",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "meaning": "What time is it?",
+          "tokens": [
+            "现在",
+            "几",
+            "点"
+          ],
+          "literal": "now · how many · o’clock"
+        },
+        {
+          "hanzi": "现在三点。",
+          "pinyin": "Xiànzài sān diǎn.",
+          "meaning": "It’s three o’clock.",
+          "tokens": [
+            "现在",
+            "三",
+            "点"
+          ],
+          "literal": "now · three · o’clock"
+        },
+        {
+          "hanzi": "八点半。",
+          "pinyin": "Bā diǎn bàn.",
+          "meaning": "Half past eight.",
+          "tokens": [
+            "八",
+            "点",
+            "半"
+          ],
+          "literal": "eight · o’clock · half"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "现在几点？",
+          "reply": "现在三点。"
+        }
+      ]
+    },
+    {
+      "id": "time-l03",
+      "kind": "phrases",
+      "title": "Days of the week",
+      "trace": "星",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "今天星期几？",
+          "pinyin": "Jīntiān xīngqī jǐ?",
+          "meaning": "What day is it today?",
+          "tokens": [
+            "今天",
+            "星期",
+            "几"
+          ],
+          "literal": "today · week · how many"
+        },
+        {
+          "hanzi": "今天星期五。",
+          "pinyin": "Jīntiān xīngqīwǔ.",
+          "meaning": "Today is Friday.",
+          "tokens": [
+            "今天",
+            "星期",
+            "五"
+          ],
+          "literal": "today · week · five"
+        },
+        {
+          "hanzi": "明天星期天。",
+          "pinyin": "Míngtiān xīngqītiān.",
+          "meaning": "Tomorrow is Sunday.",
+          "tokens": [
+            "明天",
+            "星期",
+            "天"
+          ],
+          "literal": "tomorrow · week · day"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "今天星期几？",
+          "reply": "今天星期五。"
+        }
+      ]
+    },
+    {
+      "id": "time-l04",
+      "kind": "mixed",
+      "title": "Morning and night",
+      "trace": "早",
+      "words": [
+        {
+          "hanzi": "早上",
+          "pinyin": "zǎoshang",
+          "meaning": "morning",
+          "tone": 3,
+          "art": "symbol:sunrise.fill"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "evening",
+          "tone": 3,
+          "art": "symbol:moon.stars.fill"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "早上好！",
+          "pinyin": "Zǎoshang hǎo!",
+          "meaning": "Good morning!",
+          "tokens": [
+            "早上",
+            "好"
+          ],
+          "literal": "morning · good"
+        },
+        {
+          "hanzi": "晚上好！",
+          "pinyin": "Wǎnshang hǎo!",
+          "meaning": "Good evening!",
+          "tokens": [
+            "晚上",
+            "好"
+          ],
+          "literal": "evening · good"
+        },
+        {
+          "hanzi": "晚安！",
+          "pinyin": "Wǎn’ān!",
+          "meaning": "Good night!",
+          "tokens": [
+            "晚安"
+          ]
+        }
+      ]
+    }
+  ]
+}

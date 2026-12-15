@@ -1,0 +1,220 @@
+{
+  "id": "c05",
+  "number": 5,
+  "title": "Where I’m from",
+  "hanzi": "第五章",
+  "lessons": [
+    {
+      "id": "from-l01",
+      "kind": "characters",
+      "title": "Countries",
+      "trace": "中",
+      "words": [
+        {
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "meaning": "China",
+          "tone": 1,
+          "art": "emoji:🇨🇳",
+          "hint": "中 is the middle: China is “the middle country”."
+        },
+        {
+          "hanzi": "美国",
+          "pinyin": "Měiguó",
+          "meaning": "the USA",
+          "tone": 3,
+          "art": "emoji:🇺🇸"
+        },
+        {
+          "hanzi": "英国",
+          "pinyin": "Yīngguó",
+          "meaning": "the UK",
+          "tone": 1,
+          "art": "emoji:🇬🇧"
+        },
+        {
+          "hanzi": "法国",
+          "pinyin": "Fǎguó",
+          "meaning": "France",
+          "tone": 3,
+          "art": "emoji:🇫🇷"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "中国人",
+          "pinyin": "Zhōngguó rén",
+          "meaning": "a Chinese person",
+          "tokens": [
+            "中国",
+            "人"
+          ],
+          "literal": "China + person"
+        },
+        {
+          "hanzi": "美国人",
+          "pinyin": "Měiguó rén",
+          "meaning": "an American",
+          "tokens": [
+            "美国",
+            "人"
+          ],
+          "literal": "USA + person"
+        }
+      ]
+    },
+    {
+      "id": "from-l02",
+      "kind": "phrases",
+      "title": "I’m from…",
+      "trace": "国",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你是哪国人？",
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "meaning": "Where are you from?",
+          "tokens": [
+            "你",
+            "是",
+            "哪国",
+            "人"
+          ],
+          "literal": "you · are · which country · person"
+        },
+        {
+          "hanzi": "我是美国人。",
+          "pinyin": "Wǒ shì Měiguó rén.",
+          "meaning": "I’m American.",
+          "tokens": [
+            "我",
+            "是",
+            "美国",
+            "人"
+          ],
+          "literal": "I · am · USA · person"
+        },
+        {
+          "hanzi": "我是英国人。",
+          "pinyin": "Wǒ shì Yīngguó rén.",
+          "meaning": "I’m British.",
+          "tokens": [
+            "我",
+            "是",
+            "英国",
+            "人"
+          ],
+          "literal": "I · am · UK · person"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你是哪国人？",
+          "reply": "我是美国人。"
+        }
+      ]
+    },
+    {
+      "id": "from-l03",
+      "kind": "phrases",
+      "title": "No, I’m not",
+      "trace": "是",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "他是法国人吗？",
+          "pinyin": "Tā shì Fǎguó rén ma?",
+          "meaning": "Is he French?",
+          "tokens": [
+            "他",
+            "是",
+            "法国",
+            "人",
+            "吗"
+          ],
+          "literal": "he · is · France · person · ?"
+        },
+        {
+          "hanzi": "他不是法国人。",
+          "pinyin": "Tā bú shì Fǎguó rén.",
+          "meaning": "He isn’t French.",
+          "tokens": [
+            "他",
+            "不是",
+            "法国",
+            "人"
+          ],
+          "literal": "he · is not · France · person"
+        },
+        {
+          "hanzi": "我不是中国人。",
+          "pinyin": "Wǒ bú shì Zhōngguó rén.",
+          "meaning": "I’m not Chinese.",
+          "tokens": [
+            "我",
+            "不是",
+            "中国",
+            "人"
+          ],
+          "literal": "I · am not · China · person"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "他是法国人吗？",
+          "reply": "他不是法国人。"
+        }
+      ]
+    },
+    {
+      "id": "from-l04",
+      "kind": "phrases",
+      "title": "Languages",
+      "trace": "文",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你说中文吗？",
+          "pinyin": "Nǐ shuō Zhōngwén ma?",
+          "meaning": "Do you speak Chinese?",
+          "tokens": [
+            "你",
+            "说",
+            "中文",
+            "吗"
+          ],
+          "literal": "you · speak · Chinese · ?"
+        },
+        {
+          "hanzi": "我说一点中文。",
+          "pinyin": "Wǒ shuō yìdiǎn Zhōngwén.",
+          "meaning": "I speak a little Chinese.",
+          "tokens": [
+            "我",
+            "说",
+            "一点",
+            "中文"
+          ],
+          "literal": "I · speak · a little · Chinese"
+        },
+        {
+          "hanzi": "我说英文。",
+          "pinyin": "Wǒ shuō Yīngwén.",
+          "meaning": "I speak English.",
+          "tokens": [
+            "我",
+            "说",
+            "英文"
+          ],
+          "literal": "I · speak · English"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你说中文吗？",
+          "reply": "我说一点中文。"
+        }
+      ]
+    }
+  ]
+}

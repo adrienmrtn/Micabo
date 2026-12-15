@@ -1,0 +1,206 @@
+{
+  "id": "c06",
+  "number": 6,
+  "title": "Food and drink",
+  "hanzi": "第六章",
+  "lessons": [
+    {
+      "id": "food-l01",
+      "kind": "mixed",
+      "title": "Drinks",
+      "trace": "茶",
+      "words": [
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "meaning": "tea",
+          "tone": 2,
+          "art": "image:FoodTea"
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "meaning": "water",
+          "tone": 3,
+          "art": "image:CharWater"
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "meaning": "coffee",
+          "tone": 1,
+          "art": "image:FoodCoffee"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我喝茶。",
+          "pinyin": "Wǒ hē chá.",
+          "meaning": "I drink tea.",
+          "tokens": [
+            "我",
+            "喝",
+            "茶"
+          ],
+          "literal": "I · drink · tea"
+        },
+        {
+          "hanzi": "我喝咖啡。",
+          "pinyin": "Wǒ hē kāfēi.",
+          "meaning": "I drink coffee.",
+          "tokens": [
+            "我",
+            "喝",
+            "咖啡"
+          ],
+          "literal": "I · drink · coffee"
+        }
+      ]
+    },
+    {
+      "id": "food-l02",
+      "kind": "mixed",
+      "title": "Things to eat",
+      "trace": "米",
+      "words": [
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "meaning": "rice",
+          "tone": 3,
+          "art": "image:FoodRice"
+        },
+        {
+          "hanzi": "面条",
+          "pinyin": "miàntiáo",
+          "meaning": "noodles",
+          "tone": 4,
+          "art": "image:FoodNoodles"
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "meaning": "apple",
+          "tone": 2,
+          "art": "image:FoodApple"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我吃米饭。",
+          "pinyin": "Wǒ chī mǐfàn.",
+          "meaning": "I eat rice.",
+          "tokens": [
+            "我",
+            "吃",
+            "米饭"
+          ],
+          "literal": "I · eat · rice"
+        },
+        {
+          "hanzi": "我吃面条。",
+          "pinyin": "Wǒ chī miàntiáo.",
+          "meaning": "I eat noodles.",
+          "tokens": [
+            "我",
+            "吃",
+            "面条"
+          ],
+          "literal": "I · eat · noodles"
+        }
+      ]
+    },
+    {
+      "id": "food-l03",
+      "kind": "phrases",
+      "title": "I’d like…",
+      "trace": "要",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你要什么？",
+          "pinyin": "Nǐ yào shénme?",
+          "meaning": "What would you like?",
+          "tokens": [
+            "你",
+            "要",
+            "什么"
+          ],
+          "literal": "you · want · what"
+        },
+        {
+          "hanzi": "我要一杯茶。",
+          "pinyin": "Wǒ yào yì bēi chá.",
+          "meaning": "I’d like a cup of tea.",
+          "tokens": [
+            "我",
+            "要",
+            "一杯",
+            "茶"
+          ],
+          "literal": "I · want · one cup · tea"
+        },
+        {
+          "hanzi": "我要一碗面条。",
+          "pinyin": "Wǒ yào yì wǎn miàntiáo.",
+          "meaning": "I’d like a bowl of noodles.",
+          "tokens": [
+            "我",
+            "要",
+            "一碗",
+            "面条"
+          ],
+          "literal": "I · want · one bowl · noodles"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你要什么？",
+          "reply": "我要一杯茶。"
+        }
+      ]
+    },
+    {
+      "id": "food-l04",
+      "kind": "phrases",
+      "title": "I like it",
+      "trace": "果",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我喜欢苹果。",
+          "pinyin": "Wǒ xǐhuan píngguǒ.",
+          "meaning": "I like apples.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "苹果"
+          ],
+          "literal": "I · like · apple"
+        },
+        {
+          "hanzi": "我不喜欢咖啡。",
+          "pinyin": "Wǒ bù xǐhuan kāfēi.",
+          "meaning": "I don’t like coffee.",
+          "tokens": [
+            "我",
+            "不",
+            "喜欢",
+            "咖啡"
+          ],
+          "literal": "I · not · like · coffee"
+        },
+        {
+          "hanzi": "很好吃！",
+          "pinyin": "Hěn hǎochī!",
+          "meaning": "It’s delicious!",
+          "tokens": [
+            "很",
+            "好吃"
+          ],
+          "literal": "very · good to eat"
+        }
+      ]
+    }
+  ]
+}

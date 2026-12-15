@@ -1,0 +1,213 @@
+{
+  "id": "c13",
+  "number": 13,
+  "title": "Weather",
+  "hanzi": "第十三章",
+  "lessons": [
+    {
+      "id": "wx-l01",
+      "kind": "mixed",
+      "title": "Rain, snow, wind",
+      "trace": "雨",
+      "words": [
+        {
+          "hanzi": "雨",
+          "pinyin": "yǔ",
+          "meaning": "rain",
+          "tone": 3,
+          "art": "image:WxRain",
+          "hint": "Drops falling from a cloud."
+        },
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "meaning": "snow",
+          "tone": 3,
+          "art": "image:WxSnow",
+          "hint": "雨 on top: it also falls from the sky."
+        },
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "meaning": "wind",
+          "tone": 1,
+          "art": "image:WxWind"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "今天下雨。",
+          "pinyin": "Jīntiān xià yǔ.",
+          "meaning": "It’s raining today.",
+          "tokens": [
+            "今天",
+            "下",
+            "雨"
+          ],
+          "literal": "today · fall · rain"
+        },
+        {
+          "hanzi": "明天下雪。",
+          "pinyin": "Míngtiān xià xuě.",
+          "meaning": "It will snow tomorrow.",
+          "tokens": [
+            "明天",
+            "下",
+            "雪"
+          ],
+          "literal": "tomorrow · fall · snow"
+        }
+      ]
+    },
+    {
+      "id": "wx-l02",
+      "kind": "phrases",
+      "title": "How’s the weather?",
+      "trace": "气",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+          "meaning": "How’s the weather today?",
+          "tokens": [
+            "今天",
+            "天气",
+            "怎么样"
+          ],
+          "literal": "today · weather · how"
+        },
+        {
+          "hanzi": "今天天气很好。",
+          "pinyin": "Jīntiān tiānqì hěn hǎo.",
+          "meaning": "The weather is nice today.",
+          "tokens": [
+            "今天",
+            "天气",
+            "很",
+            "好"
+          ],
+          "literal": "today · weather · very · good"
+        },
+        {
+          "hanzi": "今天不下雨。",
+          "pinyin": "Jīntiān bú xià yǔ.",
+          "meaning": "It isn’t raining today.",
+          "tokens": [
+            "今天",
+            "不",
+            "下",
+            "雨"
+          ],
+          "literal": "today · not · fall · rain"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "今天天气怎么样？",
+          "reply": "今天天气很好。"
+        }
+      ]
+    },
+    {
+      "id": "wx-l03",
+      "kind": "mixed",
+      "title": "Four seasons",
+      "trace": "冬",
+      "words": [
+        {
+          "hanzi": "春天",
+          "pinyin": "chūntiān",
+          "meaning": "spring",
+          "tone": 1,
+          "art": "image:SeasonSpring"
+        },
+        {
+          "hanzi": "夏天",
+          "pinyin": "xiàtiān",
+          "meaning": "summer",
+          "tone": 4,
+          "art": "image:SeasonSummer"
+        },
+        {
+          "hanzi": "秋天",
+          "pinyin": "qiūtiān",
+          "meaning": "autumn",
+          "tone": 1,
+          "art": "image:SeasonAutumn"
+        },
+        {
+          "hanzi": "冬天",
+          "pinyin": "dōngtiān",
+          "meaning": "winter",
+          "tone": 1,
+          "art": "image:SeasonWinter"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "冬天很冷。",
+          "pinyin": "Dōngtiān hěn lěng.",
+          "meaning": "Winter is cold.",
+          "tokens": [
+            "冬天",
+            "很",
+            "冷"
+          ],
+          "literal": "winter · very · cold"
+        }
+      ]
+    },
+    {
+      "id": "wx-l04",
+      "kind": "phrases",
+      "title": "My favourite season",
+      "trace": "春",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你喜欢夏天吗？",
+          "pinyin": "Nǐ xǐhuan xiàtiān ma?",
+          "meaning": "Do you like summer?",
+          "tokens": [
+            "你",
+            "喜欢",
+            "夏天",
+            "吗"
+          ],
+          "literal": "you · like · summer · ?"
+        },
+        {
+          "hanzi": "我很喜欢夏天。",
+          "pinyin": "Wǒ hěn xǐhuan xiàtiān.",
+          "meaning": "I really like summer.",
+          "tokens": [
+            "我",
+            "很",
+            "喜欢",
+            "夏天"
+          ],
+          "literal": "I · very · like · summer"
+        },
+        {
+          "hanzi": "夏天太热了。",
+          "pinyin": "Xiàtiān tài rè le.",
+          "meaning": "Summer is too hot.",
+          "tokens": [
+            "夏天",
+            "太",
+            "热",
+            "了"
+          ],
+          "literal": "summer · too · hot · !"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你喜欢夏天吗？",
+          "reply": "我很喜欢夏天。"
+        }
+      ]
+    }
+  ]
+}

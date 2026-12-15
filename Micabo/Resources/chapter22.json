@@ -1,0 +1,221 @@
+{
+  "id": "c22",
+  "number": 22,
+  "title": "Yesterday and tomorrow",
+  "hanzi": "第二十二章",
+  "lessons": [
+    {
+      "id": "past-l01",
+      "kind": "phrases",
+      "title": "Done!",
+      "trace": "没",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你吃了吗？",
+          "pinyin": "Nǐ chī le ma?",
+          "meaning": "Have you eaten?",
+          "tokens": [
+            "你",
+            "吃",
+            "了",
+            "吗"
+          ],
+          "literal": "you · eat · done · ?"
+        },
+        {
+          "hanzi": "我吃了。",
+          "pinyin": "Wǒ chī le.",
+          "meaning": "I’ve eaten.",
+          "tokens": [
+            "我",
+            "吃",
+            "了"
+          ],
+          "literal": "I · eat · done"
+        },
+        {
+          "hanzi": "我没吃。",
+          "pinyin": "Wǒ méi chī.",
+          "meaning": "I haven’t eaten.",
+          "tokens": [
+            "我",
+            "没",
+            "吃"
+          ],
+          "literal": "I · not · eat"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你吃了吗？",
+          "reply": "我吃了。"
+        }
+      ]
+    },
+    {
+      "id": "past-l02",
+      "kind": "phrases",
+      "title": "Yesterday",
+      "trace": "昨",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "昨天你去哪儿了？",
+          "pinyin": "Zuótiān nǐ qù nǎr le?",
+          "meaning": "Where did you go yesterday?",
+          "tokens": [
+            "昨天",
+            "你",
+            "去",
+            "哪儿",
+            "了"
+          ],
+          "literal": "yesterday · you · go · where · done"
+        },
+        {
+          "hanzi": "昨天我去了商店。",
+          "pinyin": "Zuótiān wǒ qù le shāngdiàn.",
+          "meaning": "Yesterday I went to the shop.",
+          "tokens": [
+            "昨天",
+            "我",
+            "去",
+            "了",
+            "商店"
+          ],
+          "literal": "yesterday · I · go · done · shop"
+        },
+        {
+          "hanzi": "我买了一本书。",
+          "pinyin": "Wǒ mǎi le yì běn shū.",
+          "meaning": "I bought a book.",
+          "tokens": [
+            "我",
+            "买",
+            "了",
+            "一本",
+            "书"
+          ],
+          "literal": "I · buy · done · one · book"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "昨天你去哪儿了？",
+          "reply": "昨天我去了商店。"
+        }
+      ]
+    },
+    {
+      "id": "past-l03",
+      "kind": "phrases",
+      "title": "Plans",
+      "trace": "明",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "明天你要做什么？",
+          "pinyin": "Míngtiān nǐ yào zuò shénme?",
+          "meaning": "What are you going to do tomorrow?",
+          "tokens": [
+            "明天",
+            "你",
+            "要",
+            "做",
+            "什么"
+          ],
+          "literal": "tomorrow · you · going to · do · what"
+        },
+        {
+          "hanzi": "明天我要去学校。",
+          "pinyin": "Míngtiān wǒ yào qù xuéxiào.",
+          "meaning": "Tomorrow I’m going to school.",
+          "tokens": [
+            "明天",
+            "我",
+            "要",
+            "去",
+            "学校"
+          ],
+          "literal": "tomorrow · I · going to · go · school"
+        },
+        {
+          "hanzi": "我要学习中文。",
+          "pinyin": "Wǒ yào xuéxí Zhōngwén.",
+          "meaning": "I’m going to study Chinese.",
+          "tokens": [
+            "我",
+            "要",
+            "学习",
+            "中文"
+          ],
+          "literal": "I · going to · study · Chinese"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "明天你要做什么？",
+          "reply": "明天我要去学校。"
+        }
+      ]
+    },
+    {
+      "id": "past-l04",
+      "kind": "mixed",
+      "title": "This year, next year",
+      "trace": "年",
+      "words": [
+        {
+          "hanzi": "今年",
+          "pinyin": "jīnnián",
+          "meaning": "this year",
+          "tone": 1,
+          "art": "symbol:calendar"
+        },
+        {
+          "hanzi": "明年",
+          "pinyin": "míngnián",
+          "meaning": "next year",
+          "tone": 2,
+          "art": "symbol:calendar.badge.plus"
+        },
+        {
+          "hanzi": "去年",
+          "pinyin": "qùnián",
+          "meaning": "last year",
+          "tone": 4,
+          "art": "symbol:clock.arrow.circlepath"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "明年我想去中国。",
+          "pinyin": "Míngnián wǒ xiǎng qù Zhōngguó.",
+          "meaning": "Next year I want to go to China.",
+          "tokens": [
+            "明年",
+            "我",
+            "想",
+            "去",
+            "中国"
+          ],
+          "literal": "next year · I · would like · go · China"
+        },
+        {
+          "hanzi": "去年我去了法国。",
+          "pinyin": "Qùnián wǒ qù le Fǎguó.",
+          "meaning": "Last year I went to France.",
+          "tokens": [
+            "去年",
+            "我",
+            "去",
+            "了",
+            "法国"
+          ],
+          "literal": "last year · I · go · done · France"
+        }
+      ]
+    }
+  ]
+}

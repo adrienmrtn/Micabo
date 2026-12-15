@@ -1,0 +1,224 @@
+{
+  "id": "c10",
+  "number": 10,
+  "title": "My day",
+  "hanzi": "第十章",
+  "lessons": [
+    {
+      "id": "day-l01",
+      "kind": "mixed",
+      "title": "Eat, drink, sleep",
+      "trace": "吃",
+      "words": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaning": "to eat",
+          "tone": 1,
+          "art": "image:VerbEat",
+          "hint": "口 on the left: it happens with the mouth."
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaning": "to drink",
+          "tone": 1,
+          "art": "image:VerbDrink",
+          "hint": "口 on the left again: the mouth."
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuìjiào",
+          "meaning": "to sleep",
+          "tone": 4,
+          "art": "image:VerbSleep"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我喝水。",
+          "pinyin": "Wǒ hē shuǐ.",
+          "meaning": "I drink water.",
+          "tokens": [
+            "我",
+            "喝",
+            "水"
+          ],
+          "literal": "I · drink · water"
+        },
+        {
+          "hanzi": "我想睡觉。",
+          "pinyin": "Wǒ xiǎng shuìjiào.",
+          "meaning": "I want to sleep.",
+          "tokens": [
+            "我",
+            "想",
+            "睡觉"
+          ],
+          "literal": "I · would like · sleep"
+        }
+      ]
+    },
+    {
+      "id": "day-l02",
+      "kind": "mixed",
+      "title": "Look, listen, speak",
+      "trace": "看",
+      "words": [
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaning": "to look, to watch",
+          "tone": 4,
+          "art": "image:VerbLook"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaning": "to listen",
+          "tone": 1,
+          "art": "image:VerbListen"
+        },
+        {
+          "hanzi": "说",
+          "pinyin": "shuō",
+          "meaning": "to speak",
+          "tone": 1,
+          "art": "image:VerbSpeak"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我看书。",
+          "pinyin": "Wǒ kàn shū.",
+          "meaning": "I’m reading a book.",
+          "tokens": [
+            "我",
+            "看",
+            "书"
+          ],
+          "literal": "I · look · book"
+        },
+        {
+          "hanzi": "我听音乐。",
+          "pinyin": "Wǒ tīng yīnyuè.",
+          "meaning": "I listen to music.",
+          "tokens": [
+            "我",
+            "听",
+            "音乐"
+          ],
+          "literal": "I · listen · music"
+        }
+      ]
+    },
+    {
+      "id": "day-l03",
+      "kind": "phrases",
+      "title": "Right now",
+      "trace": "做",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你在做什么？",
+          "pinyin": "Nǐ zài zuò shénme?",
+          "meaning": "What are you doing?",
+          "tokens": [
+            "你",
+            "在",
+            "做",
+            "什么"
+          ],
+          "literal": "you · right now · do · what"
+        },
+        {
+          "hanzi": "我在吃饭。",
+          "pinyin": "Wǒ zài chīfàn.",
+          "meaning": "I’m eating.",
+          "tokens": [
+            "我",
+            "在",
+            "吃饭"
+          ],
+          "literal": "I · right now · eat"
+        },
+        {
+          "hanzi": "我在看书。",
+          "pinyin": "Wǒ zài kàn shū.",
+          "meaning": "I’m reading.",
+          "tokens": [
+            "我",
+            "在",
+            "看",
+            "书"
+          ],
+          "literal": "I · right now · look · book"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你在做什么？",
+          "reply": "我在吃饭。"
+        }
+      ]
+    },
+    {
+      "id": "day-l04",
+      "kind": "mixed",
+      "title": "Study and work",
+      "trace": "工",
+      "words": [
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "meaning": "to study",
+          "tone": 2,
+          "art": "image:VerbStudy"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "meaning": "to work",
+          "tone": 1,
+          "art": "image:VerbWork"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我学习中文。",
+          "pinyin": "Wǒ xuéxí Zhōngwén.",
+          "meaning": "I study Chinese.",
+          "tokens": [
+            "我",
+            "学习",
+            "中文"
+          ],
+          "literal": "I · study · Chinese"
+        },
+        {
+          "hanzi": "我今天工作。",
+          "pinyin": "Wǒ jīntiān gōngzuò.",
+          "meaning": "I work today.",
+          "tokens": [
+            "我",
+            "今天",
+            "工作"
+          ],
+          "literal": "I · today · work"
+        },
+        {
+          "hanzi": "明天我不工作。",
+          "pinyin": "Míngtiān wǒ bù gōngzuò.",
+          "meaning": "Tomorrow I don’t work.",
+          "tokens": [
+            "明天",
+            "我",
+            "不",
+            "工作"
+          ],
+          "literal": "tomorrow · I · not · work"
+        }
+      ]
+    }
+  ]
+}

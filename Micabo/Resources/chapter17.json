@@ -1,0 +1,202 @@
+{
+  "id": "c17",
+  "number": 17,
+  "title": "At home",
+  "hanzi": "第十七章",
+  "lessons": [
+    {
+      "id": "home-l01",
+      "kind": "mixed",
+      "title": "Furniture",
+      "trace": "床",
+      "words": [
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi",
+          "meaning": "table",
+          "tone": 1,
+          "art": "image:HomeTable"
+        },
+        {
+          "hanzi": "椅子",
+          "pinyin": "yǐzi",
+          "meaning": "chair",
+          "tone": 3,
+          "art": "image:HomeChair"
+        },
+        {
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "meaning": "bed",
+          "tone": 2,
+          "art": "image:HomeBed"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这是我的床。",
+          "pinyin": "Zhè shì wǒ de chuáng.",
+          "meaning": "This is my bed.",
+          "tokens": [
+            "这",
+            "是",
+            "我的",
+            "床"
+          ],
+          "literal": "this · is · my · bed"
+        }
+      ]
+    },
+    {
+      "id": "home-l02",
+      "kind": "mixed",
+      "title": "Rooms",
+      "trace": "门",
+      "words": [
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "meaning": "room",
+          "tone": 2,
+          "art": "image:HomeRoom"
+        },
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "meaning": "door",
+          "tone": 2,
+          "art": "image:HomeDoor",
+          "hint": "It is a doorway."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我的房间很小。",
+          "pinyin": "Wǒ de fángjiān hěn xiǎo.",
+          "meaning": "My room is small.",
+          "tokens": [
+            "我的",
+            "房间",
+            "很",
+            "小"
+          ],
+          "literal": "my · room · very · small"
+        },
+        {
+          "hanzi": "这是我的房间。",
+          "pinyin": "Zhè shì wǒ de fángjiān.",
+          "meaning": "This is my room.",
+          "tokens": [
+            "这",
+            "是",
+            "我的",
+            "房间"
+          ],
+          "literal": "this · is · my · room"
+        }
+      ]
+    },
+    {
+      "id": "home-l03",
+      "kind": "phrases",
+      "title": "Where is it?",
+      "trace": "上",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "书在哪儿？",
+          "pinyin": "Shū zài nǎr?",
+          "meaning": "Where is the book?",
+          "tokens": [
+            "书",
+            "在",
+            "哪儿"
+          ],
+          "literal": "book · at · where"
+        },
+        {
+          "hanzi": "书在桌子上。",
+          "pinyin": "Shū zài zhuōzi shàng.",
+          "meaning": "The book is on the table.",
+          "tokens": [
+            "书",
+            "在",
+            "桌子",
+            "上"
+          ],
+          "literal": "book · at · table · on"
+        },
+        {
+          "hanzi": "猫在床上。",
+          "pinyin": "Māo zài chuáng shàng.",
+          "meaning": "The cat is on the bed.",
+          "tokens": [
+            "猫",
+            "在",
+            "床",
+            "上"
+          ],
+          "literal": "cat · at · bed · on"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "书在哪儿？",
+          "reply": "书在桌子上。"
+        }
+      ]
+    },
+    {
+      "id": "home-l04",
+      "kind": "phrases",
+      "title": "Inside",
+      "trace": "里",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "手机在房间里。",
+          "pinyin": "Shǒujī zài fángjiān lǐ.",
+          "meaning": "The phone is in the room.",
+          "tokens": [
+            "手机",
+            "在",
+            "房间",
+            "里"
+          ],
+          "literal": "phone · at · room · inside"
+        },
+        {
+          "hanzi": "家里有人吗？",
+          "pinyin": "Jiā lǐ yǒu rén ma?",
+          "meaning": "Is anyone home?",
+          "tokens": [
+            "家",
+            "里",
+            "有",
+            "人",
+            "吗"
+          ],
+          "literal": "home · inside · have · person · ?"
+        },
+        {
+          "hanzi": "家里没有人。",
+          "pinyin": "Jiā lǐ méiyǒu rén.",
+          "meaning": "Nobody is home.",
+          "tokens": [
+            "家",
+            "里",
+            "没有",
+            "人"
+          ],
+          "literal": "home · inside · don’t have · person"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "家里有人吗？",
+          "reply": "家里没有人。"
+        }
+      ]
+    }
+  ]
+}

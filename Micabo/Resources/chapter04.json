@@ -1,0 +1,213 @@
+{
+  "id": "c04",
+  "number": 4,
+  "title": "My family",
+  "hanzi": "第四章",
+  "lessons": [
+    {
+      "id": "fam-l01",
+      "kind": "mixed",
+      "title": "Mum and dad",
+      "trace": "家",
+      "words": [
+        {
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "meaning": "mum",
+          "tone": 1,
+          "art": "image:FamMum"
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bàba",
+          "meaning": "dad",
+          "tone": 4,
+          "art": "image:FamDad"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaning": "home, family",
+          "tone": 1,
+          "art": "image:FamHome"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这是我妈妈。",
+          "pinyin": "Zhè shì wǒ māma.",
+          "meaning": "This is my mum.",
+          "tokens": [
+            "这",
+            "是",
+            "我",
+            "妈妈"
+          ],
+          "literal": "this · is · my · mum"
+        },
+        {
+          "hanzi": "这是我爸爸。",
+          "pinyin": "Zhè shì wǒ bàba.",
+          "meaning": "This is my dad.",
+          "tokens": [
+            "这",
+            "是",
+            "我",
+            "爸爸"
+          ],
+          "literal": "this · is · my · dad"
+        }
+      ]
+    },
+    {
+      "id": "fam-l02",
+      "kind": "mixed",
+      "title": "Brothers and sisters",
+      "trace": "哥",
+      "words": [
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gēge",
+          "meaning": "older brother",
+          "tone": 1,
+          "art": "image:FamBigBro"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiějie",
+          "meaning": "older sister",
+          "tone": 3,
+          "art": "image:FamBigSis"
+        },
+        {
+          "hanzi": "弟弟",
+          "pinyin": "dìdi",
+          "meaning": "younger brother",
+          "tone": 4,
+          "art": "image:FamLittleBro"
+        },
+        {
+          "hanzi": "妹妹",
+          "pinyin": "mèimei",
+          "meaning": "younger sister",
+          "tone": 4,
+          "art": "image:FamLittleSis"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这是我哥哥。",
+          "pinyin": "Zhè shì wǒ gēge.",
+          "meaning": "This is my older brother.",
+          "tokens": [
+            "这",
+            "是",
+            "我",
+            "哥哥"
+          ],
+          "literal": "this · is · my · older brother"
+        }
+      ]
+    },
+    {
+      "id": "fam-l03",
+      "kind": "phrases",
+      "title": "I have…",
+      "trace": "有",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我有一个哥哥。",
+          "pinyin": "Wǒ yǒu yí ge gēge.",
+          "meaning": "I have an older brother.",
+          "tokens": [
+            "我",
+            "有",
+            "一个",
+            "哥哥"
+          ],
+          "literal": "I · have · one · older brother"
+        },
+        {
+          "hanzi": "你有弟弟吗？",
+          "pinyin": "Nǐ yǒu dìdi ma?",
+          "meaning": "Do you have a younger brother?",
+          "tokens": [
+            "你",
+            "有",
+            "弟弟",
+            "吗"
+          ],
+          "literal": "you · have · younger brother · ?"
+        },
+        {
+          "hanzi": "我没有弟弟。",
+          "pinyin": "Wǒ méiyǒu dìdi.",
+          "meaning": "I don’t have a younger brother.",
+          "tokens": [
+            "我",
+            "没有",
+            "弟弟"
+          ],
+          "literal": "I · don’t have · younger brother"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你有弟弟吗？",
+          "reply": "我没有弟弟。"
+        }
+      ]
+    },
+    {
+      "id": "fam-l04",
+      "kind": "phrases",
+      "title": "Who is this?",
+      "trace": "他",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "他是谁？",
+          "pinyin": "Tā shì shéi?",
+          "meaning": "Who is he?",
+          "tokens": [
+            "他",
+            "是",
+            "谁"
+          ],
+          "literal": "he · is · who"
+        },
+        {
+          "hanzi": "他是我爸爸。",
+          "pinyin": "Tā shì wǒ bàba.",
+          "meaning": "He’s my dad.",
+          "tokens": [
+            "他",
+            "是",
+            "我",
+            "爸爸"
+          ],
+          "literal": "he · is · my · dad"
+        },
+        {
+          "hanzi": "她是我姐姐。",
+          "pinyin": "Tā shì wǒ jiějie.",
+          "meaning": "She’s my older sister.",
+          "tokens": [
+            "她",
+            "是",
+            "我",
+            "姐姐"
+          ],
+          "literal": "she · is · my · older sister"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "他是谁？",
+          "reply": "他是我爸爸。"
+        }
+      ]
+    }
+  ]
+}

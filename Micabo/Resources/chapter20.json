@@ -1,0 +1,200 @@
+{
+  "id": "c20",
+  "number": 20,
+  "title": "Meeting up",
+  "hanzi": "第二十章",
+  "lessons": [
+    {
+      "id": "meet-l01",
+      "kind": "phrases",
+      "title": "On the phone",
+      "trace": "话",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "喂，你好！",
+          "pinyin": "Wéi, nǐ hǎo!",
+          "meaning": "Hello? (on the phone)",
+          "tokens": [
+            "喂",
+            "你好"
+          ],
+          "literal": "hello · hello"
+        },
+        {
+          "hanzi": "你是谁？",
+          "pinyin": "Nǐ shì shéi?",
+          "meaning": "Who is this?",
+          "tokens": [
+            "你",
+            "是",
+            "谁"
+          ],
+          "literal": "you · are · who"
+        },
+        {
+          "hanzi": "我是 Mika。",
+          "pinyin": "Wǒ shì Mika.",
+          "meaning": "It’s Mika.",
+          "tokens": [
+            "我",
+            "是",
+            "Mika"
+          ],
+          "literal": "I · am · Mika"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你是谁？",
+          "reply": "我是 Mika。"
+        }
+      ]
+    },
+    {
+      "id": "meet-l02",
+      "kind": "phrases",
+      "title": "Are you free?",
+      "trace": "时",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你今天有时间吗？",
+          "pinyin": "Nǐ jīntiān yǒu shíjiān ma?",
+          "meaning": "Do you have time today?",
+          "tokens": [
+            "你",
+            "今天",
+            "有",
+            "时间",
+            "吗"
+          ],
+          "literal": "you · today · have · time · ?"
+        },
+        {
+          "hanzi": "我今天很忙。",
+          "pinyin": "Wǒ jīntiān hěn máng.",
+          "meaning": "I’m busy today.",
+          "tokens": [
+            "我",
+            "今天",
+            "很",
+            "忙"
+          ],
+          "literal": "I · today · very · busy"
+        },
+        {
+          "hanzi": "我明天有时间。",
+          "pinyin": "Wǒ míngtiān yǒu shíjiān.",
+          "meaning": "I have time tomorrow.",
+          "tokens": [
+            "我",
+            "明天",
+            "有",
+            "时间"
+          ],
+          "literal": "I · tomorrow · have · time"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你今天有时间吗？",
+          "reply": "我今天很忙。"
+        }
+      ]
+    },
+    {
+      "id": "meet-l03",
+      "kind": "phrases",
+      "title": "When and where",
+      "trace": "见",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我们几点见？",
+          "pinyin": "Wǒmen jǐ diǎn jiàn?",
+          "meaning": "What time shall we meet?",
+          "tokens": [
+            "我们",
+            "几",
+            "点",
+            "见"
+          ],
+          "literal": "we · how many · o’clock · meet"
+        },
+        {
+          "hanzi": "我们七点见。",
+          "pinyin": "Wǒmen qī diǎn jiàn.",
+          "meaning": "Let’s meet at seven.",
+          "tokens": [
+            "我们",
+            "七",
+            "点",
+            "见"
+          ],
+          "literal": "we · seven · o’clock · meet"
+        },
+        {
+          "hanzi": "我们在哪儿见？",
+          "pinyin": "Wǒmen zài nǎr jiàn?",
+          "meaning": "Where shall we meet?",
+          "tokens": [
+            "我们",
+            "在",
+            "哪儿",
+            "见"
+          ],
+          "literal": "we · at · where · meet"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "我们几点见？",
+          "reply": "我们七点见。"
+        }
+      ]
+    },
+    {
+      "id": "meet-l04",
+      "kind": "phrases",
+      "title": "See you there",
+      "trace": "来",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我们在学校见。",
+          "pinyin": "Wǒmen zài xuéxiào jiàn.",
+          "meaning": "Let’s meet at the school.",
+          "tokens": [
+            "我们",
+            "在",
+            "学校",
+            "见"
+          ],
+          "literal": "we · at · school · meet"
+        },
+        {
+          "hanzi": "我来了！",
+          "pinyin": "Wǒ lái le!",
+          "meaning": "I’m coming!",
+          "tokens": [
+            "我",
+            "来",
+            "了"
+          ],
+          "literal": "I · come · now"
+        },
+        {
+          "hanzi": "等一下！",
+          "pinyin": "Děng yíxià!",
+          "meaning": "Wait a moment!",
+          "tokens": [
+            "等",
+            "一下"
+          ],
+          "literal": "wait · a moment"
+        }
+      ]
+    }
+  ]
+}
