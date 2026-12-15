@@ -1,0 +1,355 @@
+import SwiftUI
+
+/// One answer in a question step.
+struct Choice {
+    let icon: OptionRow.Icon
+    let title: String
+    var subtitle: String? = nil
+    var badge: String? = nil
+}
+
+/// A vertical list of options bound to a single optional selection.
+private struct SingleChoiceList: View {
+    let choices: [Choice]
+    @Binding var selection: Int?
+
+    var body: some View {
+        VStack(spacing: 10) {
+            ForEach(choices.indices, id: \.self) { index in
+                let choice = choices[index]
+                OptionRow(
+                    icon: choice.icon,
+                    title: choice.title,
+                    subtitle: choice.subtitle,
+                    badge: choice.badge,
+                    selected: selection == index
+                ) {
+                    selection = index
+                }
+            }
+        }
+    }
+}
+
+/// A vertical list of options where several can be picked.
+private struct MultiChoiceList: View {
+    let choices: [Choice]
+    @Binding var selection: Set<Int>
+
+    var body: some View {
+        VStack(spacing: 8) {
+            ForEach(choices.indices, id: \.self) { index in
+                let choice = choices[index]
+                OptionRow(
+                    icon: choice.icon,
+                    title: choice.title,
+                    subtitle: choice.subtitle,
+                    selected: selection.contains(index),
+                    indicator: .checkbox
+                ) {
+                    if selection.contains(index) {
+                        selection.remove(index)
+                    } else {
+                        selection.insert(index)
+                    }
+                }
+            }
+        }
+    }
+}
+
+// MARK: - 5 · Name
+
+struct NameStep: View {
+    @EnvironmentObject private var model: AppModel
+    @EnvironmentObject private var flow: OnboardingState
+    @FocusState private var focused: Bool
+
+    private var isValid: Bool {
+        !model.name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+    }
+
+    var body: some View {
+        OnboardingPage(
+            title: "What should we call you?",
+            subtitle: "We’ll use it to personalise your plan."
+        ) {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("First name")
+                    .font(.mi(13, .heavy))
+                    .foregroundStyle(Color.miInk2)
+                TextField("Alex", text: $model.name)
+                    .font(.mi(20, .heavy))
+                    .foregroundStyle(Color.miInk)
+                    .textContentType(.givenName)
+                    .textInputAutocapitalization(.words)
+                    .autocorrectionDisabled()
+                    .submitLabel(.continue)
+                    .focused($focused)
+                    .onSubmit(advance)
+                    .padding(.horizontal, 18)
+                    .frame(height: 60)
+                    .background(Color.miBlueSoft, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+                    .overlay {
+                        RoundedRectangle(cornerRadius: 18, style: .continuous)
+                            .strokeBorder(focused ? Color.miBlue : Color.miLine, lineWidth: 3)
+                    }
+                    .animation(.easeOut(duration: 0.2), value: focused)
+            }
+        } footer: {
+            PrimaryButton("Continue", action: advance)
+                .disabled(!isValid)
+        }
+        .onAppear {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.55) { focused = true }
+        }
+    }
+
+    private func advance() {
+        guard isValid else { return }
+        focused = false
+        flow.next()
+    }
+}
+
+// MARK: - 6 · Reasons
+
+struct ReasonsStep: View {
+    @EnvironmentObject private var model: AppModel
+    @EnvironmentObject private var flow: OnboardingState
+
+    private let choices = [
+        Choice(icon: .symbol("paperplane"), title: "Travel"),
+        Choice(icon: .symbol("briefcase"), title: "Work"),
+        Choice(icon: .symbol("person.2"), title: "Family & friends"),
+        Choice(icon: .symbol("music.note"), title: "Culture", subtitle: "Food, films, music"),
+        Choice(icon: .symbol("doc.badge.plus"), title: "HSK exam"),
+        Choice(icon: .symbol("sparkle"), title: "Just curious")
+    ]
+
+    var body: some View {
+        OnboardingPage(
+            title: "Why are you learning Chinese, \(model.displayName)?",
+            subtitle: "Pick as many as you like."
+        ) {
+            MultiChoiceList(choices: choices, selection: $flow.reasons)
+        } footer: {
+            PrimaryButton("Continue") { flow.next() }
+                .disabled(flow.reasons.isEmpty)
+        }
+    }
+}
+
+// MARK: - 7 · Languages spoken
+
+struct LanguagesStep: View {
+    @EnvironmentObject private var model: AppModel
+    @EnvironmentObject private var flow: OnboardingState
+
+    private let options: [(number: String, label: String)] = [
+        ("1", "Just one"), ("2", "Two"), ("3", "Three"), ("4+", "Four or more")
+    ]
+
+    var body: some View {
+        OnboardingPage(
+            title: "How many languages do you speak?",
+            subtitle: "Including your first language."
+        ) {
+            VStack(spacing: 20) {
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 12) {
+                    ForEach(options.indices, id: \.self) { index in
+                        numberCard(index)
+                    }
+                }
+                if let selected = flow.languages {
+                    Callout(selected == 0
+                        ? "Great, \(model.displayName). Chinese will be your first new language, and we’ll go step by step."
+                        : "Nice, \(model.displayName). You already know what it takes to learn a new language.")
+                        .transition(.opacity.combined(with: .offset(y: 10)))
+                }
+            }
+            .animation(.miSmooth, value: flow.languages)
+        } footer: {
+            PrimaryButton("Continue") { flow.next() }
+                .disabled(flow.languages == nil)
+        }
+    }
+
+    private func numberCard(_ index: Int) -> some View {
+        let selected = flow.languages == index
+        return Button {
+            Haptics.selection()
+            flow.languages = index
+        } label: {
+            VStack(spacing: 2) {
+                Text(options[index].number)
+                    .font(.mi(34, .black))
+                    .foregroundStyle(selected ? Color.miBlue : Color.miInk)
+                Text(options[index].label)
+                    .font(.mi(13, .heavy))
+                    .foregroundStyle(Color.miMuted)
+            }
+            .frame(maxWidth: .infinity)
+            .frame(height: 104)
+            .background(selected ? Color.miBlueSoft : .white, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+            .overlay {
+                RoundedRectangle(cornerRadius: 20, style: .continuous)
+                    .strokeBorder(selected ? Color.miBlue : Color.miLine, lineWidth: selected ? 3 : 2)
+            }
+            .contentShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+        }
+        .buttonStyle(PressableStyle(scale: 0.97, haptic: false))
+        .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+}
+
+// MARK: - 8 · Tried before
+
+struct TriedStep: View {
+    @EnvironmentObject private var flow: OnboardingState
+
+    private let choices = [
+        Choice(icon: .symbol("pause.fill"), title: "Yes, but I stopped"),
+        Choice(icon: .symbol("checkmark.circle"), title: "Yes, and I speak it now"),
+        Choice(icon: .symbol("leaf"), title: "No, Chinese is my first")
+    ]
+
+    var body: some View {
+        OnboardingPage(title: "Have you tried learning a language before?") {
+            SingleChoiceList(choices: choices, selection: $flow.tried)
+        } footer: {
+            PrimaryButton("Continue") { flow.next() }
+                .disabled(flow.tried == nil)
+        }
+    }
+}
+
+// MARK: - 9 · What got in the way
+
+struct BlockersStep: View {
+    @EnvironmentObject private var flow: OnboardingState
+
+    private let choices = [
+        Choice(icon: .symbol("clock"), title: "No time"),
+        Choice(icon: .symbol("arrow.clockwise"), title: "I forgot everything"),
+        Choice(icon: .symbol("mountain.2"), title: "It felt too hard"),
+        Choice(icon: .symbol("moon"), title: "I got bored")
+    ]
+
+    var body: some View {
+        OnboardingPage(
+            title: "What got in the way?",
+            subtitle: "Be honest. We’ll plan around it."
+        ) {
+            VStack(spacing: 20) {
+                MultiChoiceList(choices: choices, selection: $flow.blockers)
+                if !flow.blockers.isEmpty {
+                    Callout("That’s normal. Micabo brings words back right before you forget them.")
+                        .transition(.opacity.combined(with: .offset(y: 10)))
+                }
+            }
+            .animation(.miSmooth, value: flow.blockers.isEmpty)
+        } footer: {
+            PrimaryButton("Continue") { flow.next() }
+                .disabled(flow.blockers.isEmpty)
+        }
+    }
+}
+
+// MARK: - 10 · Level
+
+struct LevelStep: View {
+    @EnvironmentObject private var flow: OnboardingState
+
+    private let choices = [
+        Choice(icon: .level(1), title: "Brand new", subtitle: "Starting from zero"),
+        Choice(icon: .level(2), title: "I know a few words", subtitle: "nǐ hǎo, xièxie…"),
+        Choice(icon: .level(3), title: "I can have simple chats"),
+        Choice(icon: .level(4), title: "HSK 2 or above", subtitle: "We’ll suggest a quick placement test")
+    ]
+
+    var body: some View {
+        OnboardingPage(title: "How much Chinese do you know?") {
+            SingleChoiceList(choices: choices, selection: $flow.level)
+        } footer: {
+            PrimaryButton("Continue") { flow.next() }
+                .disabled(flow.level == nil)
+        }
+    }
+}
+
+// MARK: - 11 · Priority
+
+struct PriorityStep: View {
+    @EnvironmentObject private var flow: OnboardingState
+
+    private let choices = [
+        Choice(icon: .symbol("mic"), title: "Speaking", subtitle: "Pronunciation and tones"),
+        Choice(icon: .symbol("pencil"), title: "Reading & writing", subtitle: "Recognise and trace characters"),
+        Choice(icon: .symbol("headphones"), title: "Understanding", subtitle: "Follow real conversations")
+    ]
+
+    private let reactions = [
+        "Great choice. Every lesson will have you say the words out loud, tone by tone.",
+        "Great choice. Writing helps characters stick, so every lesson will include tracing.",
+        "Great choice. Every lesson will start with real, natural audio."
+    ]
+
+    var body: some View {
+        OnboardingPage(
+            title: "What matters most to you?",
+            subtitle: "We’ll shape your lessons around it."
+        ) {
+            VStack(spacing: 20) {
+                SingleChoiceList(choices: choices, selection: $flow.priority)
+                if let priority = flow.priority {
+                    Callout(reactions[priority])
+                        .id(priority)
+                        .transition(.opacity.combined(with: .offset(y: 10)))
+                }
+            }
+            .animation(.miSmooth, value: flow.priority)
+        } footer: {
+            PrimaryButton("Continue") { flow.next() }
+                .disabled(flow.priority == nil)
+        }
+    }
+}
+
+// MARK: - 12 · Daily pace
+
+struct PaceStep: View {
+    @EnvironmentObject private var model: AppModel
+    @EnvironmentObject private var flow: OnboardingState
+
+    private let paces: [(minutes: Int, title: String, detail: String, badge: String?)] = [
+        (5, "Casual", "1 short lesson", nil),
+        (10, "Regular", "1 lesson + reviews", "Best start"),
+        (15, "Serious", "2 lessons + reviews", nil),
+        (20, "Intense", "3 lessons + reviews", nil)
+    ]
+
+    var body: some View {
+        OnboardingPage(
+            title: "How much time per day?",
+            subtitle: "You can change this anytime."
+        ) {
+            VStack(spacing: 10) {
+                ForEach(paces.indices, id: \.self) { index in
+                    let pace = paces[index]
+                    OptionRow(
+                        icon: .text("\(pace.minutes)"),
+                        title: "\(pace.title) · \(pace.minutes) min",
+                        subtitle: pace.detail,
+                        badge: pace.badge,
+                        selected: model.dailyMinutes == pace.minutes
+                    ) {
+                        model.dailyMinutes = pace.minutes
+                    }
+                }
+            }
+        } footer: {
+            PrimaryButton("Continue") { flow.next() }
+        }
+    }
+}
