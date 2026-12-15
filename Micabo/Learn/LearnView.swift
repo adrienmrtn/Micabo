@@ -7,6 +7,9 @@ struct LearnView: View {
     @State private var showCheckpoint = false
     @State private var showPaywall = false
     @State private var lockedShakes = 0
+    /// A finished chapter picked for replay. `nil` follows the learner's progress.
+    @State private var browsedChapterID: String?
+    @State private var showChapters = false
 
     var body: some View {
         NavigationStack {
@@ -19,6 +22,7 @@ struct LearnView: View {
                         .appearUp(delay: 0.05)
                     coursePath
                         .padding(.top, 22)
+                        .id(chapter?.id)
                 }
                 .padding(.horizontal, 20)
                 .padding(.bottom, 24)
@@ -56,6 +60,19 @@ struct LearnView: View {
         }
         .fullScreenCover(item: $activeLesson) { lesson in
             LessonFlowView(lesson: lesson)
+        }
+        .sheet(isPresented: $showChapters) {
+            ChapterList(
+                chapters: ContentStore.shared.chapters,
+                completed: model.completedLessons,
+                shownID: chapter?.id,
+                currentID: progressChapter?.id
+            ) { picked in
+                browsedChapterID = picked.id == progressChapter?.id ? nil : picked.id
+                showChapters = false
+            }
+            .presentationDetents([.large])
+            .presentationDragIndicator(.visible)
         }
         .fullScreenCover(isPresented: $showCheckpoint) {
             CheckpointView()
@@ -100,10 +117,20 @@ struct LearnView: View {
 
     // MARK: Progress
 
-    private var chapter: Chapter? {
+    /// The chapter the learner is working through: the first one with a lesson left.
+    private var progressChapter: Chapter? {
         ContentStore.shared.chapters.first { chapter in
             chapter.lessons.contains { !model.completedLessons.contains($0.id) }
         } ?? ContentStore.shared.chapters.last
+    }
+
+    /// The chapter on screen: the one picked for replay, else the one in progress.
+    private var chapter: Chapter? {
+        if let id = browsedChapterID,
+           let picked = ContentStore.shared.chapters.first(where: { $0.id == id }) {
+            return picked
+        }
+        return progressChapter
     }
 
     private var lessons: [Lesson] {
@@ -139,6 +166,16 @@ struct LearnView: View {
     }
 
     private var chapterCard: some View {
+        Button {
+            showChapters = true
+        } label: {
+            chapterCardLabel
+        }
+        .buttonStyle(PressableStyle(scale: 0.98))
+        .accessibilityHint("Shows all chapters")
+    }
+
+    private var chapterCardLabel: some View {
         HStack(spacing: 12) {
             VStack(alignment: .leading, spacing: 4) {
                 (Text("Chapter \(chapter?.number ?? 1) · ") + Text(chapter?.hanzi ?? ""))
@@ -152,6 +189,14 @@ struct LearnView: View {
                     .font(.mi(13, .semibold))
                     .foregroundStyle(Color.miMuted)
                     .contentTransition(.numericText())
+                HStack(spacing: 4) {
+                    Text("All chapters")
+                    Image(systemName: "chevron.right")
+                        .font(.system(size: 10, weight: .black))
+                }
+                .font(.mi(13, .heavy))
+                .foregroundStyle(Color.miBlue)
+                .padding(.top, 4)
             }
             Spacer(minLength: 0)
             Mika(mood: doneCount == lessons.count && !lessons.isEmpty ? .bravo : .happy, width: 84)
@@ -330,6 +375,103 @@ struct LearnView: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(Color.miBlue, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
         .shadow(color: Color.miBlue.opacity(0.25), radius: 14, y: 8)
+    }
+}
+
+/// Every chapter of the course: finished ones can be replayed, later ones are locked.
+private struct ChapterList: View {
+    let chapters: [Chapter]
+    let completed: Set<String>
+    let shownID: String?
+    let currentID: String?
+    let onPick: (Chapter) -> Void
+
+    private func done(_ chapter: Chapter) -> Int {
+        chapter.lessons.filter { completed.contains($0.id) }.count
+    }
+
+    private func isOpen(_ chapter: Chapter) -> Bool {
+        chapter.id == currentID || done(chapter) > 0
+    }
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(spacing: 10) {
+                    ForEach(chapters) { chapter in
+                        row(chapter)
+                    }
+                }
+                .padding(.horizontal, 20)
+                .padding(.vertical, 16)
+            }
+            .background(Color.white)
+            .navigationTitle("Chapters")
+            .navigationBarTitleDisplayMode(.inline)
+        }
+    }
+
+    private func row(_ chapter: Chapter) -> some View {
+        let finished = done(chapter) == chapter.lessons.count && !chapter.lessons.isEmpty
+        let open = isOpen(chapter)
+        let shown = chapter.id == shownID
+        return Button {
+            if open {
+                Haptics.selection()
+                onPick(chapter)
+            } else {
+                Haptics.warning()
+            }
+        } label: {
+            HStack(spacing: 14) {
+                ZStack {
+                    Circle()
+                        .fill(finished ? Color.miGreen : (open ? Color.miBlue : Color.miFill))
+                    if finished {
+                        Image(systemName: "checkmark")
+                            .font(.system(size: 16, weight: .black))
+                            .foregroundStyle(.white)
+                    } else if open {
+                        Text("\(chapter.number)")
+                            .font(.mi(16, .black))
+                            .foregroundStyle(.white)
+                    } else {
+                        Image(systemName: "lock.fill")
+                            .font(.system(size: 14, weight: .semibold))
+                            .foregroundStyle(Color.miFaint)
+                    }
+                }
+                .frame(width: 44, height: 44)
+
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(chapter.title)
+                        .font(.mi(16, .heavy))
+                        .foregroundStyle(open ? Color.miInk : Color.miMuted)
+                    Text(open
+                         ? "Chapter \(chapter.number) · \(done(chapter)) of \(chapter.lessons.count) lessons"
+                         : "Chapter \(chapter.number) · locked")
+                        .font(.mi(13, .semibold))
+                        .foregroundStyle(Color.miMuted)
+                }
+                Spacer(minLength: 0)
+                if finished {
+                    Text("Replay")
+                        .font(.mi(13, .black))
+                        .foregroundStyle(Color.miBlue)
+                }
+            }
+            .padding(.horizontal, 14)
+            .padding(.vertical, 12)
+            .background(shown ? Color.miBlueSoft : .white, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+            .overlay {
+                RoundedRectangle(cornerRadius: 18, style: .continuous)
+                    .strokeBorder(shown ? Color.miBlue : Color.miLine, lineWidth: 2)
+            }
+            .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+        }
+        .buttonStyle(PressableStyle(scale: 0.98, haptic: false))
+        .accessibilityElement(children: .combine)
+        .accessibilityHint(open ? "Opens this chapter" : "Locked. Finish the earlier chapters first.")
     }
 }
 
