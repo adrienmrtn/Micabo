@@ -20,6 +20,10 @@ struct BuildingStep: View {
         VStack(alignment: .leading, spacing: 0) {
             Spacer(minLength: 24)
 
+            Mika(mood: .thinking, width: 104)
+                .padding(.leading, -8)
+                .padding(.bottom, 10)
+
             Text("\(percent)%")
                 .font(.mi(44, .black))
                 .foregroundStyle(Color.miBlue)
@@ -67,7 +71,7 @@ struct BuildingStep: View {
 
             ZStack {
                 if percent >= 100 {
-                    PrimaryButton("See my plan") { flow.next() }
+                    PrimaryButton("See my plan") { flow.flyToPlan(reduceMotion: reduceMotion) }
                         .transition(.opacity.combined(with: .offset(y: 16)))
                 } else {
                     Text("Almost there…")
@@ -128,23 +132,23 @@ struct PlanStep: View {
     }
 
     var body: some View {
-        OnboardingPage(title: "\(model.displayName), your plan is ready") {
+        OnboardingPage(title: "\(model.displayName), your plan is ready", onBlue: true) {
             VStack(alignment: .leading, spacing: 22) {
                 planCard
                     .appearUp(delay: 0.1)
 
                 VStack(alignment: .leading, spacing: 10) {
-                    Eyebrow("Already learned", color: .miMuted)
+                    Eyebrow("Already learned", color: .white)
                     HStack(spacing: 10) {
                         ForEach(Array(["人", "大", "口"].enumerated()), id: \.offset) { index, character in
-                            HanziTile(character: character)
+                            HanziTile(character: character, background: .white, foreground: .miBlue)
                                 .appearPop(delay: 0.4 + Double(index) * 0.1)
                         }
                     }
                 }
             }
         } footer: {
-            PrimaryButton("See my first 30 days") { flow.next() }
+            PrimaryButton("See my first 30 days", kind: .whiteBlue) { flow.next() }
         }
     }
 
@@ -177,9 +181,9 @@ struct PlanStep: View {
                     }
                 }
             }
-            .foregroundStyle(.white)
+            .foregroundStyle(Color.miBlueDeep)
             .padding(18)
-            .background(Color.miBlue)
+            .background(Color.miBlueSoft)
 
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], alignment: .leading, spacing: 16) {
                 fact("Daily", "\(model.dailyMinutes) min", lessons)
@@ -191,7 +195,7 @@ struct PlanStep: View {
             .background(Color.white)
         }
         .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
-        .shadow(color: Color.miBlue.opacity(0.18), radius: 18, y: 8)
+        .shadow(color: Color.miNavy.opacity(0.28), radius: 18, y: 8)
         .cardBorder(radius: 26)
     }
 

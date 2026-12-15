@@ -187,6 +187,16 @@ struct Tone: Identifiable {
     let meaning: String
     let color: Color
 
+    /// Name of the illustration in the asset catalog.
+    var art: String {
+        switch id {
+        case 1: return "ToneMother"
+        case 2: return "ToneHemp"
+        case 3: return "ToneHorse"
+        default: return "ToneScold"
+        }
+    }
+
     static let all = [
         Tone(id: 1, pinyin: "mā", hanzi: "妈", meaning: "mother", color: .miBlue),
         Tone(id: 2, pinyin: "má", hanzi: "麻", meaning: "hemp", color: .miGreen),
@@ -253,6 +263,11 @@ struct TonesStep: View {
             Speaker.shared.say(tone.hanzi)
         } label: {
             VStack(spacing: 4) {
+                Image(tone.art)
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 84, height: 84)
+                    .padding(.bottom, 4)
                 ToneContour(tone: tone.id)
                     .trim(from: 0, to: drawn ? 1 : 0)
                     .stroke(tone.color, style: StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round))
