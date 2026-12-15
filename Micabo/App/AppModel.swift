@@ -76,7 +76,7 @@ final class AppModel: ObservableObject {
     var learnedWords: [Word] {
         ContentStore.shared.lessons
             .filter { completedLessons.contains($0.id) }
-            .flatMap { $0.words }
+            .flatMap { $0.items }
     }
 
     /// Name used in copy. Falls back to a neutral word when the user skipped the name step.

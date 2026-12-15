@@ -59,8 +59,9 @@ The Xcode project uses a synchronized folder, so any file added under `Micabo/` 
 
 ## Content
 
-Lessons are data, not screens. `Micabo/Resources/chapter01.json` holds the words, sentences and traced
-character of each lesson; `Content/LessonEngine.swift` turns a lesson into its exercises. To add a
+Lessons are data, not screens. `Micabo/Resources/chapterNN.json` holds the words, sentences and traced
+character of each lesson. Chapter 1 teaches picture-like characters one by one (`kind: characters`),
+chapter 2 teaches whole phrases (`kind: phrases`), never grammar words on their own; `Content/LessonEngine.swift` turns a lesson into its exercises. To add a
 chapter, add a `chapterNN.json` with the same shape and list it in `ContentStore`.
 
 Stroke outlines and stroke order in `Micabo/Resources/strokes.json` come from
