@@ -45,12 +45,28 @@ final class Speaker {
     static let shared = Speaker()
     var isEnabled = true
     private let synthesizer = AVSpeechSynthesizer()
+    private var sessionReady = false
+
+    /// Lesson audio is the point of the app: it must play even when the ring switch is on silent.
+    private func prepareSession() {
+        guard !sessionReady else { return }
+        let session = AVAudioSession.sharedInstance()
+        do {
+            try session.setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
+            try session.setActive(true)
+            sessionReady = true
+        } catch {
+            sessionReady = false
+        }
+    }
 
     func say(_ text: String, slow: Bool = false) {
         guard isEnabled else { return }
+        prepareSession()
         synthesizer.stopSpeaking(at: .immediate)
         let utterance = AVSpeechUtterance(string: text)
         utterance.voice = AVSpeechSynthesisVoice(language: "zh-CN")
+        utterance.volume = 1
         utterance.rate = slow ? 0.25 : 0.42
         synthesizer.speak(utterance)
     }

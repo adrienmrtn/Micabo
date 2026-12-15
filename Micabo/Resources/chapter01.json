@@ -8,12 +8,38 @@
       "id": "c01-l01",
       "title": "Hello",
       "words": [
-        { "hanzi": "你", "pinyin": "nǐ", "meaning": "you", "tone": 3 },
-        { "hanzi": "好", "pinyin": "hǎo", "meaning": "good", "tone": 3 },
-        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I, me", "tone": 3 }
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaning": "you",
+          "tone": 3,
+          "art": "symbol:hand.point.right.fill"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaning": "good",
+          "tone": 3,
+          "art": "symbol:hand.thumbsup.fill"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "meaning": "I, me",
+          "tone": 3,
+          "art": "symbol:person.fill"
+        }
       ],
       "sentences": [
-        { "hanzi": "你好！", "pinyin": "Nǐ hǎo!", "meaning": "Hello!", "tokens": ["你", "好"] }
+        {
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaning": "Hello!",
+          "tokens": [
+            "你",
+            "好"
+          ]
+        }
       ],
       "trace": "好"
     },
@@ -21,13 +47,50 @@
       "id": "c01-l02",
       "title": "What’s your name?",
       "words": [
-        { "hanzi": "叫", "pinyin": "jiào", "meaning": "to be called", "tone": 4 },
-        { "hanzi": "什么", "pinyin": "shénme", "meaning": "what", "tone": 2 },
-        { "hanzi": "名字", "pinyin": "míngzi", "meaning": "name", "tone": 2 }
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "meaning": "to be called",
+          "tone": 4,
+          "art": "symbol:quote.bubble.fill"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaning": "what",
+          "tone": 2,
+          "art": "symbol:questionmark"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míngzi",
+          "meaning": "name",
+          "tone": 2,
+          "art": "symbol:person.text.rectangle.fill"
+        }
       ],
       "sentences": [
-        { "hanzi": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "meaning": "What’s your name?", "tokens": ["你", "叫", "什么", "名字"] },
-        { "hanzi": "我叫 Mika。", "pinyin": "Wǒ jiào Mika.", "meaning": "My name is Mika.", "tokens": ["我", "叫", "Mika"] }
+        {
+          "hanzi": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "meaning": "What’s your name?",
+          "tokens": [
+            "你",
+            "叫",
+            "什么",
+            "名字"
+          ]
+        },
+        {
+          "hanzi": "我叫 Mika。",
+          "pinyin": "Wǒ jiào Mika.",
+          "meaning": "My name is Mika.",
+          "tokens": [
+            "我",
+            "叫",
+            "Mika"
+          ]
+        }
       ],
       "trace": "叫"
     },
@@ -35,13 +98,49 @@
       "id": "c01-l03",
       "title": "Nice to meet you",
       "words": [
-        { "hanzi": "是", "pinyin": "shì", "meaning": "to be", "tone": 4 },
-        { "hanzi": "很", "pinyin": "hěn", "meaning": "very", "tone": 3 },
-        { "hanzi": "高兴", "pinyin": "gāoxìng", "meaning": "happy, glad", "tone": 1 }
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaning": "to be",
+          "tone": 4,
+          "art": "symbol:equal"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaning": "very",
+          "tone": 3,
+          "art": "symbol:arrow.up"
+        },
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "meaning": "happy, glad",
+          "tone": 1,
+          "art": "mika:happy"
+        }
       ],
       "sentences": [
-        { "hanzi": "我是 Mika。", "pinyin": "Wǒ shì Mika.", "meaning": "I am Mika.", "tokens": ["我", "是", "Mika"] },
-        { "hanzi": "我很高兴。", "pinyin": "Wǒ hěn gāoxìng.", "meaning": "I’m very happy.", "tokens": ["我", "很", "高兴"] }
+        {
+          "hanzi": "我是 Mika。",
+          "pinyin": "Wǒ shì Mika.",
+          "meaning": "I am Mika.",
+          "tokens": [
+            "我",
+            "是",
+            "Mika"
+          ]
+        },
+        {
+          "hanzi": "我很高兴。",
+          "pinyin": "Wǒ hěn gāoxìng.",
+          "meaning": "I’m very happy.",
+          "tokens": [
+            "我",
+            "很",
+            "高兴"
+          ]
+        }
       ],
       "trace": "是"
     },
@@ -49,13 +148,47 @@
       "id": "c01-l04",
       "title": "Thank you",
       "words": [
-        { "hanzi": "谢谢", "pinyin": "xièxie", "meaning": "thank you", "tone": 4 },
-        { "hanzi": "不客气", "pinyin": "bú kèqi", "meaning": "you’re welcome", "tone": 2 },
-        { "hanzi": "再见", "pinyin": "zàijiàn", "meaning": "goodbye", "tone": 4 }
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "meaning": "thank you",
+          "tone": 4,
+          "art": "symbol:heart.fill"
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "meaning": "you’re welcome",
+          "tone": 2,
+          "art": "mika:wink"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "meaning": "goodbye",
+          "tone": 4,
+          "art": "symbol:hand.wave.fill"
+        }
       ],
       "sentences": [
-        { "hanzi": "谢谢你！", "pinyin": "Xièxie nǐ!", "meaning": "Thank you!", "tokens": ["谢谢", "你"] },
-        { "hanzi": "不客气，再见！", "pinyin": "Bú kèqi, zàijiàn!", "meaning": "You’re welcome, goodbye!", "tokens": ["不客气", "再见"] }
+        {
+          "hanzi": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "meaning": "Thank you!",
+          "tokens": [
+            "谢谢",
+            "你"
+          ]
+        },
+        {
+          "hanzi": "不客气，再见！",
+          "pinyin": "Bú kèqi, zàijiàn!",
+          "meaning": "You’re welcome, goodbye!",
+          "tokens": [
+            "不客气",
+            "再见"
+          ]
+        }
       ],
       "trace": "不"
     },
@@ -63,13 +196,50 @@
       "id": "c01-l05",
       "title": "Sorry and please",
       "words": [
-        { "hanzi": "对不起", "pinyin": "duìbuqǐ", "meaning": "sorry", "tone": 4 },
-        { "hanzi": "没关系", "pinyin": "méi guānxi", "meaning": "it’s okay", "tone": 2 },
-        { "hanzi": "请", "pinyin": "qǐng", "meaning": "please", "tone": 3 }
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "meaning": "sorry",
+          "tone": 4,
+          "art": "mika:oops"
+        },
+        {
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "meaning": "it’s okay",
+          "tone": 2,
+          "art": "symbol:checkmark.circle.fill"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "meaning": "please",
+          "tone": 3,
+          "art": "symbol:hand.raised.fill"
+        }
       ],
       "sentences": [
-        { "hanzi": "请叫我 Mika。", "pinyin": "Qǐng jiào wǒ Mika.", "meaning": "Please call me Mika.", "tokens": ["请", "叫", "我", "Mika"] },
-        { "hanzi": "没关系，谢谢你。", "pinyin": "Méi guānxi, xièxie nǐ.", "meaning": "It’s okay, thank you.", "tokens": ["没关系", "谢谢", "你"] }
+        {
+          "hanzi": "请叫我 Mika。",
+          "pinyin": "Qǐng jiào wǒ Mika.",
+          "meaning": "Please call me Mika.",
+          "tokens": [
+            "请",
+            "叫",
+            "我",
+            "Mika"
+          ]
+        },
+        {
+          "hanzi": "没关系，谢谢你。",
+          "pinyin": "Méi guānxi, xièxie nǐ.",
+          "meaning": "It’s okay, thank you.",
+          "tokens": [
+            "没关系",
+            "谢谢",
+            "你"
+          ]
+        }
       ],
       "trace": "对"
     }

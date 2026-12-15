@@ -268,6 +268,9 @@ private struct IntroExercise: View {
     var body: some View {
         ExercisePage(eyebrow: "New word", title: "Meet a new word", action: "Got it", onAction: onContinue) {
             VStack(spacing: 6) {
+                WordArt(word: word, size: 104)
+                    .padding(.bottom, 8)
+                    .appearPop()
                 Text(word.hanzi)
                     .font(.hanzi(word.hanzi.count > 2 ? 64 : 88))
                     .foregroundStyle(Color.miInk)
@@ -363,12 +366,15 @@ private struct ListenExercise: View {
             Haptics.selection()
             selection = option.hanzi
         } label: {
-            Text(option.meaning)
-                .font(.mi(17, .heavy))
-                .foregroundStyle(Color.miInk)
+            HStack(spacing: 12) {
+                WordArt(word: option, size: 42)
+                Text(option.meaning)
+                    .font(.mi(17, .heavy))
+                    .foregroundStyle(Color.miInk)
+            }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, 18)
-                .frame(minHeight: 58)
+                .padding(.horizontal, 12)
+                .frame(minHeight: 62)
                 .background(selected ? Color.miBlueSoft : .white, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
                 .overlay {
                     RoundedRectangle(cornerRadius: 18, style: .continuous)
