@@ -1,9 +1,9 @@
 import SwiftUI
 
-/// Home tab: the course path for the current chapter. All content is placeholder.
+/// Home tab: the course path for the current chapter, driven by `ContentStore` and saved progress.
 struct LearnView: View {
     @EnvironmentObject private var model: AppModel
-    @State private var showLesson = false
+    @State private var activeLesson: Lesson?
     @State private var showCheckpoint = false
     @State private var showPaywall = false
     @State private var lockedShakes = 0
@@ -54,8 +54,8 @@ struct LearnView: View {
                 }
             }
         }
-        .fullScreenCover(isPresented: $showLesson) {
-            LessonFlowView()
+        .fullScreenCover(item: $activeLesson) { lesson in
+            LessonFlowView(lesson: lesson)
         }
         .fullScreenCover(isPresented: $showCheckpoint) {
             CheckpointView()
@@ -98,37 +98,63 @@ struct LearnView: View {
         .accessibilityLabel("Course: Chinese")
     }
 
+    // MARK: Progress
+
+    private var chapter: Chapter? {
+        ContentStore.shared.chapters.first { chapter in
+            chapter.lessons.contains { !model.completedLessons.contains($0.id) }
+        } ?? ContentStore.shared.chapters.last
+    }
+
+    private var lessons: [Lesson] {
+        chapter?.lessons ?? []
+    }
+
+    private var doneCount: Int {
+        lessons.filter { model.completedLessons.contains($0.id) }.count
+    }
+
+    private var currentLesson: Lesson? {
+        lessons.first { !model.completedLessons.contains($0.id) }
+    }
+
+    private var levelFraction: Double {
+        min(1, Double(model.learnedWords.count) / Double(ContentStore.levelWordCount))
+    }
+
     private var levelProgress: some View {
         VStack(spacing: 8) {
             HStack(alignment: .firstTextBaseline) {
                 (Text("HSK 1").font(.mi(15, .black)).foregroundColor(.miInk)
                     + Text(" · Beginner").font(.mi(13, .bold)).foregroundColor(.miMuted))
                 Spacer()
-                Text("42%")
+                Text("\(model.learnedWords.count) of \(ContentStore.levelWordCount) words")
                     .font(.mi(13, .bold))
                     .foregroundStyle(Color.miMuted)
+                    .monospacedDigit()
+                    .contentTransition(.numericText())
             }
-            ProgressBar(value: 0.42, height: 8)
+            ProgressBar(value: levelFraction, height: 8)
         }
     }
 
     private var chapterCard: some View {
         HStack(spacing: 12) {
             VStack(alignment: .leading, spacing: 4) {
-                (Text("Chapter 3 · ") + Text("第三章"))
+                (Text("Chapter \(chapter?.number ?? 1) · ") + Text(chapter?.hanzi ?? ""))
                     .font(.mi(12, .heavy))
                     .tracking(0.7)
                     .foregroundStyle(Color.miBlue)
-                Text("Ordering food")
+                Text(chapter?.title ?? "")
                     .font(.mi(22, .black))
                     .foregroundStyle(Color.miInk)
-                Text("2 of 6 lessons done")
+                Text("\(doneCount) of \(lessons.count) lessons done")
                     .font(.mi(13, .semibold))
                     .foregroundStyle(Color.miMuted)
+                    .contentTransition(.numericText())
             }
             Spacer(minLength: 0)
-            BowlIllustration()
-                .frame(width: 92)
+            Mika(mood: doneCount == lessons.count && !lessons.isEmpty ? .bravo : .happy, width: 84)
         }
         .padding(.horizontal, 18)
         .padding(.vertical, 16)
@@ -140,29 +166,75 @@ struct LearnView: View {
 
     private var coursePath: some View {
         VStack(alignment: .leading, spacing: 14) {
-            pathRow(delay: 0.10) {
-                doneNode
-            } text: {
-                nodeText("Menu words", hanzi: "米饭 · 面条 · 茶")
-            }
-            pathRow(delay: 0.16) {
-                doneNode
-            } text: {
-                nodeText("Numbers 1–100", detail: "Vocabulary · 8 min")
+            ForEach(Array(lessons.enumerated()), id: \.element.id) { index, lesson in
+                lessonRow(lesson, index: index)
             }
 
+            Button {
+                if currentLesson == nil {
+                    showCheckpoint = true
+                } else {
+                    Haptics.warning()
+                    withAnimation(.linear(duration: 0.4)) { lockedShakes += 1 }
+                }
+            } label: {
+                pathRow(delay: 0.1 + Double(lessons.count) * 0.06) {
+                    Image(systemName: "star.fill")
+                        .font(.system(size: 20))
+                        .foregroundStyle(currentLesson == nil ? Color.white : Color.miFaint)
+                        .frame(width: 50, height: 50)
+                        .background(currentLesson == nil ? Color.miYellow : Color.miFill, in: Circle())
+                } text: {
+                    nodeText(
+                        "Checkpoint",
+                        detail: currentLesson == nil ? "Test what you learned in this chapter" : "Finish the \(lessons.count) lessons to unlock",
+                        locked: currentLesson != nil
+                    )
+                }
+            }
+            .buttonStyle(PressableStyle(scale: 0.98, haptic: false))
+        }
+        .background(alignment: .topLeading) {
+            Capsule()
+                .fill(Color.miTrack)
+                .frame(width: 4)
+                .padding(.vertical, 20)
+                .padding(.leading, 23)
+        }
+    }
+
+    private func wordList(_ lesson: Lesson) -> String {
+        lesson.words.map { $0.hanzi }.joined(separator: " · ")
+    }
+
+    @ViewBuilder
+    private func lessonRow(_ lesson: Lesson, index: Int) -> some View {
+        let delay = 0.1 + Double(index) * 0.06
+        if model.completedLessons.contains(lesson.id) {
+            Button {
+                activeLesson = lesson
+            } label: {
+                pathRow(delay: delay) {
+                    doneNode
+                } text: {
+                    nodeText(lesson.title, hanzi: wordList(lesson))
+                }
+            }
+            .buttonStyle(PressableStyle(scale: 0.98))
+            .accessibilityHint("Done. Tap to practise again.")
+        } else if lesson.id == currentLesson?.id {
             HStack(alignment: .top, spacing: 14) {
                 CurrentNode()
                     .padding(.top, 14)
-                currentLessonCard
+                currentLessonCard(lesson, number: index + 1)
             }
-            .appearUp(delay: 0.22)
-
+            .appearUp(delay: delay)
+        } else {
             Button {
                 Haptics.warning()
                 withAnimation(.linear(duration: 0.4)) { lockedShakes += 1 }
             } label: {
-                pathRow(delay: 0.28) {
+                pathRow(delay: delay) {
                     Image(systemName: "lock.fill")
                         .font(.system(size: 17, weight: .semibold))
                         .foregroundStyle(Color.miFaint)
@@ -171,33 +243,11 @@ struct LearnView: View {
                         .overlay { Circle().strokeBorder(Color.miLine, lineWidth: 2) }
                         .shake(trigger: lockedShakes)
                 } text: {
-                    nodeText("Tones at the table", detail: "Pronunciation · 6 min", locked: true)
+                    nodeText(lesson.title, detail: "\(lesson.words.count) new words", locked: true)
                 }
             }
             .buttonStyle(.plain)
             .accessibilityHint("Locked. Finish the current lesson first.")
-
-            Button {
-                showCheckpoint = true
-            } label: {
-                pathRow(delay: 0.34) {
-                    Image(systemName: "star.fill")
-                        .font(.system(size: 20))
-                        .foregroundStyle(.white)
-                        .frame(width: 50, height: 50)
-                        .background(Color.miYellow, in: Circle())
-                } text: {
-                    nodeText("Checkpoint", detail: "Unlock Chapter 4 · At the market")
-                }
-            }
-            .buttonStyle(PressableStyle(scale: 0.98))
-        }
-        .background(alignment: .topLeading) {
-            Capsule()
-                .fill(Color.miTrack)
-                .frame(width: 4)
-                .padding(.vertical, 20)
-                .padding(.leading, 23)
         }
     }
 
@@ -243,25 +293,27 @@ struct LearnView: View {
         .multilineTextAlignment(.leading)
     }
 
-    private var currentLessonCard: some View {
+    private func currentLessonCard(_ lesson: Lesson, number: Int) -> some View {
         VStack(alignment: .leading, spacing: 0) {
-            Text("Lesson 3 · Dialogue")
+            Text("Lesson \(number) · \(lesson.title)")
                 .font(.mi(12, .heavy))
                 .tracking(0.7)
                 .textCase(.uppercase)
                 .opacity(0.85)
-            Text("我要一碗面")
-                .font(.hanzi(24))
-                .padding(.top, 6)
-            Text("Wǒ yào yì wǎn miàn")
-                .font(.mi(14, .bold))
-                .padding(.top, 2)
-            Text("I'd like a bowl of noodles")
-                .font(.mi(13, .semibold))
-                .opacity(0.85)
-                .padding(.top, 2)
+            if let sentence = lesson.sentences.first {
+                Text(sentence.hanzi)
+                    .font(.hanzi(24))
+                    .padding(.top, 6)
+                Text(sentence.pinyin)
+                    .font(.mi(14, .bold))
+                    .padding(.top, 2)
+                Text(sentence.meaning)
+                    .font(.mi(13, .semibold))
+                    .opacity(0.85)
+                    .padding(.top, 2)
+            }
             Button {
-                showLesson = true
+                activeLesson = lesson
             } label: {
                 Text("Start lesson")
                     .font(.mi(16, .black))

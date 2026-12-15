@@ -13,42 +13,38 @@ struct LessonFeedback: Equatable {
     var secondary: String? = nil
 }
 
-/// A sample lesson with three exercise types and a completion screen.
-/// The exercises are hard-coded: replace them with real lesson data.
+/// Plays one lesson: its exercises one after the other, then the completion screen.
 struct LessonFlowView: View {
-    enum Stage: Int { case listen, build, speak, complete }
+    let lesson: Lesson
 
     @Environment(\.dismiss) private var dismiss
     @EnvironmentObject private var model: AppModel
-    @State private var stage: Stage = .listen
+    @State private var steps: [LessonStep]
+    @State private var index = 0
     @State private var feedback: LessonFeedback?
-    @State private var speakAttempts = 0
+    @State private var mistakes = 0
+    @State private var finished = false
     @State private var confirmQuit = false
 
-    private var progress: Double {
-        switch stage {
-        case .listen: return 0.2
-        case .build: return 0.5
-        case .speak: return 0.8
-        case .complete: return 1
-        }
+    init(lesson: Lesson) {
+        self.lesson = lesson
+        _steps = State(initialValue: LessonEngine.steps(for: lesson, known: ContentStore.shared.wordsBefore(lesson)))
     }
 
-    private var counter: String {
-        switch stage {
-        case .listen: return "2/10"
-        case .build: return "5/10"
-        case .speak: return "8/10"
-        case .complete: return "10/10"
-        }
+    private var progress: Double {
+        steps.isEmpty ? 0 : Double(index) / Double(steps.count)
+    }
+
+    private var earned: Int {
+        max(10, 20 - mistakes * 2)
     }
 
     var body: some View {
         ZStack(alignment: .bottom) {
             Color.white.ignoresSafeArea()
 
-            if stage == .complete {
-                LessonCompleteView {
+            if finished || steps.isEmpty {
+                LessonCompleteView(lesson: lesson, earned: earned) {
                     dismiss()
                 }
                 .transition(.opacity.combined(with: .scale(scale: 0.96)))
@@ -56,8 +52,8 @@ struct LessonFlowView: View {
                 VStack(spacing: 0) {
                     header
                     ZStack {
-                        exercise
-                            .id(stage)
+                        exercise(steps[index])
+                            .id(index)
                             .transition(.asymmetric(
                                 insertion: .opacity.combined(with: .offset(x: 44)),
                                 removal: .opacity
@@ -71,7 +67,7 @@ struct LessonFlowView: View {
                 Color.miInk.opacity(0.35)
                     .ignoresSafeArea()
                     .transition(.opacity)
-                FeedbackPanel(feedback: feedback, onPrimary: primaryTapped, onSecondary: secondaryTapped)
+                FeedbackPanel(feedback: feedback, onPrimary: continueTapped, onSecondary: continueTapped)
                     .transition(.move(edge: .bottom))
                     .zIndex(1)
             }
@@ -91,7 +87,7 @@ struct LessonFlowView: View {
                 confirmQuit = true
             }
             ProgressBar(value: progress)
-            Text(counter)
+            Text("\(index + 1)/\(steps.count)")
                 .font(.mi(13, .heavy))
                 .foregroundStyle(Color.miMuted)
                 .monospacedDigit()
@@ -103,52 +99,48 @@ struct LessonFlowView: View {
     }
 
     @ViewBuilder
-    private var exercise: some View {
-        switch stage {
-        case .listen:
-            ListenExercise(onResult: show)
-        case .build:
-            BuildExercise(onResult: show)
-        case .speak:
-            SpeakExercise(attempt: speakAttempts, onResult: show)
-        case .complete:
-            EmptyView()
+    private func exercise(_ step: LessonStep) -> some View {
+        switch step.kind {
+        case .intro(let word):
+            IntroExercise(word: word, onContinue: advance)
+        case .listen(let answer, let options):
+            ListenExercise(answer: answer, options: options, onResult: show)
+        case .match(let words):
+            MatchExercise(words: words, onResult: show)
+        case .build(let sentence, let bank):
+            BuildExercise(sentence: sentence, bank: bank, onResult: show)
+        case .speak(let word):
+            SpeakExercise(word: word, onContinue: advance)
+        case .trace(let character):
+            TraceExercise(character: character, onResult: show)
         }
     }
 
     private func show(_ result: LessonFeedback) {
         switch result.kind {
-        case .correct: Haptics.success()
-        case .almost: Haptics.warning()
-        case .wrong: Haptics.error()
+        case .correct:
+            Haptics.success()
+        case .almost:
+            Haptics.warning()
+        case .wrong:
+            Haptics.error()
+            mistakes += 1
         }
         withAnimation(.miSmooth) { feedback = result }
     }
 
-    private func primaryTapped() {
-        let wasRetry = feedback?.kind == .almost
-        withAnimation(.miSmooth) { feedback = nil }
-        if wasRetry {
-            speakAttempts += 1
-        } else {
-            advance()
-        }
-    }
-
-    private func secondaryTapped() {
+    private func continueTapped() {
         withAnimation(.miSmooth) { feedback = nil }
         advance()
     }
 
     private func advance() {
-        guard let next = Stage(rawValue: stage.rawValue + 1) else { return }
-        withAnimation(.miSmooth) { stage = next }
-        if next == .complete {
+        if index + 1 < steps.count {
+            withAnimation(.miSmooth) { index += 1 }
+        } else {
             Haptics.success()
-            withAnimation(.miSmooth.delay(0.6)) {
-                model.gems += 20
-                model.streak = max(model.streak, 13)
-            }
+            model.complete(lesson, points: earned)
+            withAnimation(.miSmooth) { finished = true }
         }
     }
 }
@@ -267,26 +259,51 @@ private struct ExercisePage<Content: View>: View {
     }
 }
 
-// MARK: - 1 · Listen and choose
+// MARK: - Meet a word
+
+private struct IntroExercise: View {
+    let word: Word
+    let onContinue: () -> Void
+
+    var body: some View {
+        ExercisePage(eyebrow: "New word", title: "Meet a new word", action: "Got it", onAction: onContinue) {
+            VStack(spacing: 6) {
+                Text(word.hanzi)
+                    .font(.hanzi(word.hanzi.count > 2 ? 64 : 88))
+                    .foregroundStyle(Color.miInk)
+                    .minimumScaleFactor(0.5)
+                    .lineLimit(1)
+                    .appearPop(delay: 0.05)
+                Text(word.pinyin)
+                    .font(.mi(26, .black))
+                    .foregroundStyle(Color.miBlue)
+                Text(word.meaning)
+                    .font(.mi(17, .bold))
+                    .foregroundStyle(Color.miInk2)
+                SpeakButton(text: word.hanzi, size: 52, background: .miBlue, foreground: .white)
+                    .padding(.top, 14)
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 30)
+            .padding(.horizontal, 18)
+            .cardBorder(radius: 24, lineWidth: 2)
+        }
+        .onAppear {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) {
+                Speaker.shared.say(word.hanzi)
+            }
+        }
+    }
+}
+
+// MARK: - Listen and choose
 
 private struct ListenExercise: View {
+    let answer: Word
+    let options: [Word]
     let onResult: (LessonFeedback) -> Void
 
-    private struct Option: Identifiable {
-        let id: Int
-        let label: String
-        let symbol: String?
-        let tint: Color
-    }
-
-    private let options = [
-        Option(id: 0, label: "noodles", symbol: nil, tint: .miBlue),
-        Option(id: 1, label: "rice", symbol: "circle.grid.3x3.fill", tint: .miFaint),
-        Option(id: 2, label: "tea", symbol: "cup.and.saucer.fill", tint: .miGreen),
-        Option(id: 3, label: "dumplings", symbol: "takeoutbag.and.cup.and.straw.fill", tint: .miYellow)
-    ]
-
-    @State private var selection: Int? = nil
+    @State private var selection: String? = nil
     @State private var plays = 0
 
     var body: some View {
@@ -328,9 +345,9 @@ private struct ListenExercise: View {
                 }
                 .frame(maxWidth: .infinity)
 
-                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 12) {
+                VStack(spacing: 10) {
                     ForEach(options) { option in
-                        optionCard(option)
+                        optionRow(option)
                     }
                 }
             }
@@ -340,62 +357,154 @@ private struct ListenExercise: View {
         }
     }
 
-    private func optionCard(_ option: Option) -> some View {
-        let selected = selection == option.id
+    private func optionRow(_ option: Word) -> some View {
+        let selected = selection == option.hanzi
         return Button {
             Haptics.selection()
-            selection = option.id
+            selection = option.hanzi
         } label: {
-            VStack(spacing: 8) {
-                Group {
-                    if let symbol = option.symbol {
-                        Image(systemName: symbol)
-                            .font(.system(size: 34))
-                            .foregroundStyle(option.tint)
-                    } else {
-                        BowlIllustration()
-                    }
+            Text(option.meaning)
+                .font(.mi(17, .heavy))
+                .foregroundStyle(Color.miInk)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, 18)
+                .frame(minHeight: 58)
+                .background(selected ? Color.miBlueSoft : .white, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+                .overlay {
+                    RoundedRectangle(cornerRadius: 18, style: .continuous)
+                        .strokeBorder(selected ? Color.miBlue : Color.miLine, lineWidth: selected ? 3 : 2)
                 }
-                .frame(height: 52)
-                Text(option.label)
-                    .font(.mi(16, .heavy))
-                    .foregroundStyle(Color.miInk)
-            }
-            .frame(maxWidth: .infinity)
-            .padding(.vertical, 18)
-            .background(selected ? Color.miBlueSoft : .white, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
-            .overlay {
-                RoundedRectangle(cornerRadius: 20, style: .continuous)
-                    .strokeBorder(selected ? Color.miBlue : Color.miLine, lineWidth: selected ? 3 : 2)
-            }
-            .contentShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+                .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
         }
-        .buttonStyle(PressableStyle(scale: 0.97, haptic: false))
+        .buttonStyle(PressableStyle(scale: 0.98, haptic: false))
         .animation(.miSnappy, value: selected)
         .accessibilityAddTraits(selected ? .isSelected : [])
     }
 
     private func play(slow: Bool) {
         plays += 1
-        Speaker.shared.say("面条", slow: slow)
+        Speaker.shared.say(answer.hanzi, slow: slow)
     }
 
     private func check() {
-        if selection == 0 {
-            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: "面条", pinyin: "miàntiáo", message: "noodles", primary: "Continue"))
+        if selection == answer.hanzi {
+            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: answer.hanzi, pinyin: answer.pinyin, message: answer.meaning, primary: "Continue"))
         } else {
-            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: "面条", pinyin: "miàntiáo", message: "It means noodles. You’ll see it again in Review.", primary: "Got it"))
+            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: answer.hanzi, pinyin: answer.pinyin, message: "It means “\(answer.meaning)”. You’ll see it again.", primary: "Got it"))
         }
     }
 }
 
-// MARK: - 2 · Build the sentence
+// MARK: - Match the pairs
 
-private struct BuildExercise: View {
+private struct MatchExercise: View {
+    let words: [Word]
     let onResult: (LessonFeedback) -> Void
 
-    private let bank = ["碗", "我", "喝", "面", "一", "茶", "要"]
-    private let answer = "我要一碗面"
+    @State private var meanings: [Word]
+    @State private var left: String? = nil
+    @State private var right: String? = nil
+    @State private var matched: Set<String> = []
+    @State private var misses = 0
+    @State private var shakes = 0
+
+    init(words: [Word], onResult: @escaping (LessonFeedback) -> Void) {
+        self.words = words
+        self.onResult = onResult
+        _meanings = State(initialValue: words.shuffled())
+    }
+
+    var body: some View {
+        ExercisePage(eyebrow: "Match", title: "Pair each word with its meaning") {
+            HStack(alignment: .top, spacing: 12) {
+                VStack(spacing: 10) {
+                    ForEach(words) { word in
+                        cell(word.hanzi, key: word.hanzi, selected: left == word.hanzi, hanzi: true) {
+                            Speaker.shared.say(word.hanzi)
+                            left = word.hanzi
+                            resolve()
+                        }
+                    }
+                }
+                VStack(spacing: 10) {
+                    ForEach(meanings) { word in
+                        cell(word.meaning, key: word.hanzi, selected: right == word.hanzi, hanzi: false) {
+                            right = word.hanzi
+                            resolve()
+                        }
+                    }
+                }
+            }
+            .shake(trigger: shakes)
+        }
+    }
+
+    private func cell(_ text: String, key: String, selected: Bool, hanzi: Bool, action: @escaping () -> Void) -> some View {
+        let done = matched.contains(key)
+        return Button {
+            Haptics.selection()
+            action()
+        } label: {
+            Text(text)
+                .font(hanzi ? .hanzi(22) : .mi(15, .heavy))
+                .foregroundStyle(done ? Color.miGreenDeep : Color.miInk)
+                .multilineTextAlignment(.center)
+                .minimumScaleFactor(0.7)
+                .lineLimit(2)
+                .frame(maxWidth: .infinity)
+                .padding(.horizontal, 8)
+                .frame(height: 64)
+                .background(
+                    done ? Color.miGreenSoft : (selected ? Color.miBlueSoft : Color.white),
+                    in: RoundedRectangle(cornerRadius: 18, style: .continuous)
+                )
+                .overlay {
+                    RoundedRectangle(cornerRadius: 18, style: .continuous)
+                        .strokeBorder(done ? Color.miGreen : (selected ? Color.miBlue : Color.miLine), lineWidth: selected || done ? 3 : 2)
+                }
+                .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+        }
+        .buttonStyle(PressableStyle(scale: 0.97, haptic: false))
+        .disabled(done)
+        .animation(.miSnappy, value: selected)
+        .animation(.miSnappy, value: done)
+    }
+
+    private func resolve() {
+        guard let first = left, let second = right else { return }
+        if first == second {
+            Haptics.impact(.medium)
+            matched.insert(first)
+            left = nil
+            right = nil
+            if matched.count == words.count {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
+                    onResult(LessonFeedback(
+                        kind: .correct,
+                        title: misses == 0 ? "All matched!" : "Matched!",
+                        message: misses == 0 ? "No mistakes. Nicely done." : "You got there. These words will come back in Review.",
+                        primary: "Continue"
+                    ))
+                }
+            }
+        } else {
+            Haptics.error()
+            misses += 1
+            withAnimation(.linear(duration: 0.4)) { shakes += 1 }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
+                left = nil
+                right = nil
+            }
+        }
+    }
+}
+
+// MARK: - Build the sentence
+
+private struct BuildExercise: View {
+    let sentence: Sentence
+    let bank: [String]
+    let onResult: (LessonFeedback) -> Void
 
     @State private var chosen: [Int] = []
     @Namespace private var tiles
@@ -410,10 +519,11 @@ private struct BuildExercise: View {
         ) {
             VStack(alignment: .leading, spacing: 22) {
                 HStack(spacing: 12) {
-                    SpeakButton(text: answer, size: 40, background: .miBlue, foreground: .white)
-                    Text("I'd like a bowl of noodles.")
+                    SpeakButton(text: sentence.hanzi, size: 40, background: .miBlue, foreground: .white)
+                    Text(sentence.meaning)
                         .font(.mi(18, .heavy))
                         .foregroundStyle(Color.miInk)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(14)
@@ -435,9 +545,9 @@ private struct BuildExercise: View {
                 FlowLayout(spacing: 8, centered: true) {
                     ForEach(bank.indices, id: \.self) { index in
                         if chosen.contains(index) {
-                            RoundedRectangle(cornerRadius: 14, style: .continuous)
-                                .fill(Color.miFill)
-                                .frame(width: 52, height: 48)
+                            tileLabel(index)
+                                .hidden()
+                                .background(Color.miFill, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
                         } else {
                             tile(index, placed: false)
                         }
@@ -448,10 +558,23 @@ private struct BuildExercise: View {
         }
     }
 
+    private func isLatin(_ text: String) -> Bool {
+        text.unicodeScalars.allSatisfy { $0.isASCII }
+    }
+
+    private func tileLabel(_ index: Int) -> some View {
+        Text(bank[index])
+            .font(isLatin(bank[index]) ? .mi(18, .heavy) : .hanzi(22))
+            .foregroundStyle(Color.miInk)
+            .padding(.horizontal, 14)
+            .frame(minWidth: 52)
+            .frame(height: 48)
+    }
+
     private func tile(_ index: Int, placed: Bool) -> some View {
         Button {
             Haptics.impact(.light)
-            Speaker.shared.say(bank[index])
+            if !isLatin(bank[index]) { Speaker.shared.say(bank[index]) }
             withAnimation(.miSnappy) {
                 if placed {
                     chosen.removeAll { $0 == index }
@@ -460,10 +583,7 @@ private struct BuildExercise: View {
                 }
             }
         } label: {
-            Text(bank[index])
-                .font(.hanzi(22))
-                .foregroundStyle(Color.miInk)
-                .frame(width: 52, height: 48)
+            tileLabel(index)
                 .background(.white, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
                 .overlay {
                     RoundedRectangle(cornerRadius: 14, style: .continuous)
@@ -477,176 +597,187 @@ private struct BuildExercise: View {
 
     private func check() {
         let built = chosen.map { bank[$0] }.joined()
-        if built == answer {
+        if built == sentence.tokens.joined() {
             onResult(LessonFeedback(
                 kind: .correct,
                 title: "Correct!",
-                phrase: "我要一碗面。",
-                pinyin: "Wǒ yào yì wǎn miàn",
-                message: "Tip: 碗 wǎn is a measure word, like “a bowl of”.",
+                phrase: sentence.hanzi,
+                pinyin: sentence.pinyin,
+                message: sentence.meaning,
                 primary: "Continue"
             ))
         } else {
             onResult(LessonFeedback(
                 kind: .wrong,
                 title: "Not quite",
-                phrase: "我要一碗面。",
-                pinyin: "Wǒ yào yì wǎn miàn",
-                message: "Word order: I · want · one · bowl · noodles.",
+                phrase: sentence.hanzi,
+                pinyin: sentence.pinyin,
+                message: "Word by word: " + sentence.tokens.joined(separator: " · "),
                 primary: "Got it"
             ))
         }
     }
 }
 
-// MARK: - 3 · Say the tone
+// MARK: - Listen and repeat
 
+/// No microphone yet: the learner listens, repeats out loud and moves on. Nothing is graded.
 private struct SpeakExercise: View {
-    /// Number of tries so far. The first try is "almost", the next one passes (mock scoring).
-    let attempt: Int
-    let onResult: (LessonFeedback) -> Void
+    let word: Word
+    let onContinue: () -> Void
 
-    @State private var recording = false
-    @State private var heard = false
-    @State private var ripple = false
+    @State private var plays = 0
+    @State private var drawn = false
+
+    private var toneName: String {
+        switch word.tone {
+        case 1: return "1st tone · high and flat"
+        case 2: return "2nd tone · rising"
+        case 3: return "3rd tone · dips, then rises"
+        case 4: return "4th tone · falling"
+        default: return "neutral tone · light and short"
+        }
+    }
 
     var body: some View {
-        ExercisePage(eyebrow: "Speaking", title: "Say it out loud") {
+        ExercisePage(
+            eyebrow: "Speaking",
+            title: "Listen, then say it out loud",
+            action: "I said it",
+            actionEnabled: plays > 0,
+            onAction: onContinue
+        ) {
             VStack(spacing: 28) {
                 VStack(spacing: 4) {
-                    Text("碗")
-                        .font(.hanzi(72))
+                    Text(word.hanzi)
+                        .font(.hanzi(word.hanzi.count > 2 ? 52 : 72))
                         .foregroundStyle(Color.miInk)
-                    Text("wǎn")
+                        .minimumScaleFactor(0.5)
+                        .lineLimit(1)
+                    Text(word.pinyin)
                         .font(.mi(24, .black))
                         .foregroundStyle(Color.miInk)
-                    Text("bowl · 3rd tone")
+                    Text("\(word.meaning) · \(toneName)")
                         .font(.mi(14, .bold))
                         .foregroundStyle(Color.miMuted)
-                    toneChart
-                        .padding(.top, 10)
-                    HStack(spacing: 16) {
-                        legend("Target", .miBlue)
-                        legend("You", .miOrange)
+                        .multilineTextAlignment(.center)
+                    if (1...4).contains(word.tone) {
+                        ToneContour(tone: word.tone)
+                            .trim(from: 0, to: drawn ? 1 : 0)
+                            .stroke(Color.miBlue, style: StrokeStyle(lineWidth: 6, lineCap: .round, lineJoin: .round))
+                            .frame(width: 128, height: 52)
+                            .padding(.top, 12)
+                            .accessibilityHidden(true)
                     }
-                    .padding(.top, 4)
                 }
                 .padding(18)
                 .frame(maxWidth: .infinity)
                 .cardBorder(radius: 24, lineWidth: 2)
 
-                recordButton
-            }
-        }
-        .onChange(of: attempt) { _, _ in
-            withAnimation(.easeOut(duration: 0.2)) { heard = false }
-        }
-    }
-
-    private var toneChart: some View {
-        ZStack {
-            DesignShape(designSize: CGSize(width: 300, height: 96)) { path in
-                for y in [20.0, 48.0, 76.0] {
-                    path.move(to: CGPoint(x: 10, y: y))
-                    path.addLine(to: CGPoint(x: 290, y: y))
-                }
-            }
-            .stroke(Color(hex: 0xEEF2F5), lineWidth: 2)
-
-            DesignShape(designSize: CGSize(width: 300, height: 96)) { path in
-                path.move(to: CGPoint(x: 30, y: 40))
-                path.addQuadCurve(to: CGPoint(x: 160, y: 80), control: CGPoint(x: 110, y: 92))
-                path.addQuadCurve(to: CGPoint(x: 270, y: 22), control: CGPoint(x: 210, y: 68))
-            }
-            .stroke(Color.miBlue, style: StrokeStyle(lineWidth: 5, lineCap: .round))
-
-            DesignShape(designSize: CGSize(width: 300, height: 96)) { path in
-                path.move(to: CGPoint(x: 30, y: 34))
-                path.addQuadCurve(to: CGPoint(x: 170, y: 70), control: CGPoint(x: 120, y: 52))
-                path.addQuadCurve(to: CGPoint(x: 270, y: 86), control: CGPoint(x: 220, y: 88))
-            }
-            .trim(from: 0, to: heard ? 1 : 0)
-            .stroke(Color.miOrange, style: StrokeStyle(lineWidth: 5, lineCap: .round, dash: [2, 9]))
-        }
-        .aspectRatio(300 / 96, contentMode: .fit)
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Target tone dips then rises")
-    }
-
-    private func legend(_ title: String, _ color: Color) -> some View {
-        HStack(spacing: 6) {
-            Capsule().fill(color).frame(width: 18, height: 4)
-            Text(title)
-                .font(.mi(12, .bold))
-                .foregroundStyle(Color.miMuted)
-        }
-    }
-
-    private var recordButton: some View {
-        VStack(spacing: 10) {
-            Button(action: record) {
-                Image(systemName: recording ? "waveform" : "mic.fill")
-                    .font(.system(size: 30, weight: .semibold))
-                    .foregroundStyle(.white)
-                    .symbolEffect(.variableColor.iterative, isActive: recording)
-                    .contentTransition(.symbolEffect(.replace))
-                    .frame(width: 80, height: 80)
-                    .background(recording ? Color.miRed : Color.miBlue, in: Circle())
-                    .background {
-                        Circle()
-                            .fill(Color.miRed.opacity(0.25))
-                            .scaleEffect(ripple ? 1.7 : 1)
-                            .opacity(ripple ? 0 : (recording ? 1 : 0))
+                VStack(spacing: 10) {
+                    Button {
+                        play()
+                    } label: {
+                        Image(systemName: "speaker.wave.2.fill")
+                            .font(.system(size: 30, weight: .semibold))
+                            .foregroundStyle(.white)
+                            .symbolEffect(.bounce, value: plays)
+                            .frame(width: 80, height: 80)
+                            .background(Color.miBlue, in: Circle())
                     }
-            }
-            .buttonStyle(PressableStyle(scale: 0.92, haptic: false))
-            .disabled(recording)
-            .accessibilityLabel("Record")
+                    .buttonStyle(PressableStyle(scale: 0.92))
+                    .accessibilityLabel("Play \(word.pinyin)")
 
-            Text(recording ? "Listening…" : "Tap to speak")
-                .font(.mi(13, .heavy))
-                .foregroundStyle(Color.miMuted)
+                    Text(plays == 0 ? "Tap to listen" : "Now say it, then tap again to compare")
+                        .font(.mi(13, .heavy))
+                        .foregroundStyle(Color.miMuted)
+                        .multilineTextAlignment(.center)
+                }
+                .frame(maxWidth: .infinity)
+            }
         }
-        .frame(maxWidth: .infinity)
+        .onAppear {
+            withAnimation(.easeOut(duration: 0.8).delay(0.3)) { drawn = true }
+        }
     }
 
-    /// Mock recording: no microphone access yet. Plays a short "listening" state, then scores.
-    private func record() {
-        Haptics.impact(.medium)
-        heard = false
-        withAnimation(.miSnappy) { recording = true }
-        withAnimation(.easeOut(duration: 1).repeatForever(autoreverses: false)) { ripple = true }
-
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.8) {
-            withAnimation(.miSnappy) {
-                recording = false
-                ripple = false
-            }
-            if attempt == 0 {
-                withAnimation(.easeOut(duration: 0.7)) { heard = true }
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
-                    onResult(LessonFeedback(
-                        kind: .almost,
-                        title: "Almost!",
-                        message: "Your voice went down. The 3rd tone dips low, then comes back up — like asking “huh?”",
-                        primary: "Try again",
-                        secondary: "Skip for now"
-                    ))
-                }
-            } else {
-                onResult(LessonFeedback(
-                    kind: .correct,
-                    title: "That’s it!",
-                    phrase: "碗",
-                    pinyin: "wǎn",
-                    message: "Down, then back up. Nicely done.",
-                    primary: "Continue"
-                ))
-            }
-        }
+    private func play() {
+        plays += 1
+        Speaker.shared.say(word.hanzi, slow: plays % 2 == 0)
     }
 }
 
-#Preview {
-    LessonFlowView().environmentObject(AppModel())
+// MARK: - Trace a character
+
+private struct TraceExercise: View {
+    let character: String
+    let onResult: (LessonFeedback) -> Void
+
+    @State private var strokes: [[CGPoint]] = []
+    @State private var demo = 0
+
+    private var expected: Int {
+        StrokeStore.shared.strokes(for: character)?.count ?? 1
+    }
+
+    var body: some View {
+        ExercisePage(
+            eyebrow: "Writing",
+            title: "Trace \(character)",
+            action: "Done",
+            actionEnabled: strokes.count >= expected,
+            onAction: finish
+        ) {
+            VStack(spacing: 14) {
+                Text("\(expected) strokes · \(min(strokes.count, expected)) drawn")
+                    .font(.mi(14, .bold))
+                    .foregroundStyle(Color.miMuted)
+                    .monospacedDigit()
+                    .contentTransition(.numericText())
+                    .animation(.miSnappy, value: strokes.count)
+                TraceBoard(character: character, strokes: $strokes, demoTrigger: demo)
+                    .frame(maxWidth: 300)
+                HStack(spacing: 10) {
+                    Button {
+                        Haptics.tap()
+                        demo += 1
+                    } label: {
+                        Label("Show me", systemImage: "play.fill")
+                            .font(.mi(14, .black))
+                            .foregroundStyle(Color.miBlue)
+                            .padding(.horizontal, 16)
+                            .frame(height: 44)
+                            .background(Color.miBlueSoft, in: Capsule())
+                    }
+                    .buttonStyle(PressableStyle(scale: 0.95, haptic: false))
+                    Button {
+                        Haptics.tap()
+                        strokes = []
+                    } label: {
+                        Label("Clear", systemImage: "arrow.counterclockwise")
+                            .font(.mi(14, .black))
+                            .foregroundStyle(Color.miMuted)
+                            .padding(.horizontal, 16)
+                            .frame(height: 44)
+                            .background(Color.miFill, in: Capsule())
+                    }
+                    .buttonStyle(PressableStyle(scale: 0.95, haptic: false))
+                    .disabled(strokes.isEmpty)
+                }
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .onAppear {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { demo += 1 }
+        }
+    }
+
+    private func finish() {
+        onResult(LessonFeedback(
+            kind: .correct,
+            title: "Nicely traced!",
+            message: "\(character) has \(expected) strokes. Stroke order makes characters easier to remember.",
+            primary: "Continue"
+        ))
+    }
 }

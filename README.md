@@ -52,7 +52,17 @@ The Xcode project uses a synchronized folder, so any file added under `Micabo/` 
 - Lesson, review and character content is hard-coded sample data.
 - Sign in (Apple, Google, email) only moves to the next screen.
 - Purchases are not wired to StoreKit; prices show "—".
-- Speaking exercises are scored by a mock, the microphone is not used.
+- Speaking exercises are listen-and-repeat: the microphone is not used and nothing is graded.
 - Tracing collects strokes but does not check them against the character.
-- Light appearance only. No app icon yet.
+- Light appearance only.
 - Text face is SF Rounded; change `Font.mi` in `DesignSystem/Theme.swift` to use another font.
+
+## Content
+
+Lessons are data, not screens. `Micabo/Resources/chapter01.json` holds the words, sentences and traced
+character of each lesson; `Content/LessonEngine.swift` turns a lesson into its exercises. To add a
+chapter, add a `chapterNN.json` with the same shape and list it in `ContentStore`.
+
+Stroke outlines and stroke order in `Micabo/Resources/strokes.json` come from
+[Make Me a Hanzi](https://github.com/skishore/makemeahanzi), derived from Arphic fonts and distributed
+under the Arphic Public License (`Micabo/Resources/strokes-LICENSE.txt`).
