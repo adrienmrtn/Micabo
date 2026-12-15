@@ -33,9 +33,16 @@ final class AppModel: ObservableObject {
         didSet { defaults.set(reminderTime.timeIntervalSince1970, forKey: Keys.reminderTime) }
     }
 
+    /// Ids of the lessons finished at least once.
+    @Published var completedLessons: Set<String> {
+        didSet { defaults.set(Array(completedLessons), forKey: Keys.completedLessons) }
+    }
+    @Published var gems: Int {
+        didSet { defaults.set(gems, forKey: Keys.gems) }
+    }
+
     // Placeholder progress shown across the app.
     @Published var streak = 12
-    @Published var gems = 340
     @Published var isPremium = false
 
     init() {
@@ -53,8 +60,23 @@ final class AppModel: ObservableObject {
         reminderTime = stored > 0
             ? Date(timeIntervalSince1970: stored)
             : (Calendar.current.date(bySettingHour: 19, minute: 0, second: 0, of: Date()) ?? Date())
+        completedLessons = Set(defaults.stringArray(forKey: Keys.completedLessons) ?? [])
+        gems = defaults.integer(forKey: Keys.gems)
         Haptics.isEnabled = haptics
         Speaker.shared.isEnabled = sound
+    }
+
+    /// Records a finished lesson and its points.
+    func complete(_ lesson: Lesson, points: Int) {
+        completedLessons.insert(lesson.id)
+        gems += points
+    }
+
+    /// Words taught by the lessons finished so far.
+    var learnedWords: [Word] {
+        ContentStore.shared.lessons
+            .filter { completedLessons.contains($0.id) }
+            .flatMap { $0.words }
     }
 
     /// Name used in copy. Falls back to a neutral word when the user skipped the name step.
@@ -79,5 +101,7 @@ final class AppModel: ObservableObject {
         static let sound = "soundEnabled"
         static let reminders = "remindersEnabled"
         static let reminderTime = "reminderTime"
+        static let completedLessons = "completedLessons"
+        static let gems = "gems"
     }
 }

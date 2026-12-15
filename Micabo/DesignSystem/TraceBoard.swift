@@ -44,39 +44,86 @@ struct TianGrid: View {
     }
 }
 
-/// Finger-tracing surface: grid, ghost character, a "show me" reveal and the user's ink.
-/// Stroke recognition is not wired yet; strokes are simply collected.
+/// Plays the strokes of a character one after the other, in writing order.
+struct StrokeDemo: View, Animatable {
+    let data: CharacterStrokes
+    let side: CGFloat
+    /// 0 = nothing drawn, `data.count` = every stroke drawn.
+    var progress: CGFloat
+
+    var animatableData: CGFloat {
+        get { progress }
+        set { progress = newValue }
+    }
+
+    var body: some View {
+        ZStack {
+            ForEach(0..<data.count, id: \.self) { index in
+                let amount = min(max(progress - CGFloat(index), 0), 1)
+                if amount > 0 {
+                    data.median(index, side: side)
+                        .trim(from: 0, to: amount)
+                        .stroke(Color.miBlue, style: StrokeStyle(lineWidth: side * 0.18, lineCap: .round, lineJoin: .round))
+                        .mask { data.outline(index, side: side) }
+                }
+            }
+        }
+        .frame(width: side, height: side)
+    }
+}
+
+/// Finger-tracing surface: grid, ghost character, a "show me" demo and the user's ink.
+/// When stroke data exists for the character, the demo follows the real stroke order;
+/// otherwise it falls back to a simple reveal. Strokes are counted, not graded.
 struct TraceBoard: View {
     let character: String
     var showGuide = true
     @Binding var strokes: [[CGPoint]]
-    /// Increment to play the reveal animation.
+    /// Increment to play the demo.
     var demoTrigger = 0
 
     @State private var current: [CGPoint] = []
     @State private var reveal: CGFloat = 0
+    @State private var demoProgress: CGFloat = 0
+    @State private var demoOpacity: Double = 0
+
+    private var data: CharacterStrokes? {
+        StrokeStore.shared.strokes(for: character)
+    }
 
     var body: some View {
         GeometryReader { proxy in
             let side = proxy.size.width
+            let inner = side * 0.86
             ZStack {
                 RoundedRectangle(cornerRadius: 20, style: .continuous)
                     .fill(Color.miPaper)
                 TianGrid()
                     .padding(side * 0.05)
-                if showGuide {
+                if let data {
+                    if showGuide {
+                        data.fullOutline(side: inner)
+                            .fill(Color(hex: 0xE4E8EC))
+                            .frame(width: inner, height: inner)
+                            .transition(.opacity)
+                    }
+                    StrokeDemo(data: data, side: inner, progress: demoProgress)
+                        .opacity(demoOpacity)
+                } else {
+                    if showGuide {
+                        Text(character)
+                            .font(.hanzi(side * 0.75))
+                            .foregroundStyle(Color(hex: 0xE4E8EC))
+                            .transition(.opacity)
+                    }
                     Text(character)
                         .font(.hanzi(side * 0.75))
-                        .foregroundStyle(Color(hex: 0xE4E8EC))
-                        .transition(.opacity)
+                        .foregroundStyle(Color.miBlue)
+                        .frame(width: side, height: side)
+                        .mask(alignment: .leading) {
+                            Rectangle().frame(width: side * reveal)
+                        }
                 }
-                Text(character)
-                    .font(.hanzi(side * 0.75))
-                    .foregroundStyle(Color.miBlue)
-                    .frame(width: side, height: side)
-                    .mask(alignment: .leading) {
-                        Rectangle().frame(width: side * reveal)
-                    }
                 Canvas { context, _ in
                     let style = StrokeStyle(lineWidth: side * 0.045, lineCap: .round, lineJoin: .round)
                     for stroke in strokes + [current] where !stroke.isEmpty {
@@ -91,6 +138,7 @@ struct TraceBoard: View {
                     }
                 }
             }
+            .frame(width: side, height: side)
             .contentShape(Rectangle())
             .gesture(
                 DragGesture(minimumDistance: 0)
@@ -114,10 +162,21 @@ struct TraceBoard: View {
     }
 
     private func playDemo() {
-        reveal = 0
-        withAnimation(.easeInOut(duration: 1.4)) { reveal = 1 }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 2.4) {
-            withAnimation(.easeOut(duration: 0.4)) { reveal = 0 }
+        guard let data else {
+            reveal = 0
+            withAnimation(.easeInOut(duration: 1.4)) { reveal = 1 }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 2.4) {
+                withAnimation(.easeOut(duration: 0.4)) { reveal = 0 }
+            }
+            return
+        }
+        let total = CGFloat(data.count)
+        let duration = 0.45 * Double(data.count)
+        demoProgress = 0
+        demoOpacity = 1
+        withAnimation(.linear(duration: duration)) { demoProgress = total }
+        DispatchQueue.main.asyncAfter(deadline: .now() + duration + 1.0) {
+            withAnimation(.easeOut(duration: 0.4)) { demoOpacity = 0 }
         }
     }
 }

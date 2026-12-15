@@ -83,7 +83,11 @@ struct ReviewView: View {
             }
         }
         .fullScreenCover(isPresented: $showReview) {
-            LessonFlowView()
+            // Until spaced repetition is wired, a review replays the latest finished lesson.
+            let lessons = ContentStore.shared.lessons
+            if let lesson = lessons.last(where: { model.completedLessons.contains($0.id) }) ?? lessons.first {
+                LessonFlowView(lesson: lesson)
+            }
         }
     }
 

@@ -2,16 +2,16 @@ import SwiftUI
 
 /// End of lesson: rewards, streak and the words just learned.
 struct LessonCompleteView: View {
+    let lesson: Lesson
+    let earned: Int
     let onContinue: () -> Void
 
     @EnvironmentObject private var model: AppModel
     @State private var points = 0
 
-    private let words: [(hanzi: String, pinyin: String, note: String)] = [
-        ("面", "miàn", "noodles"),
-        ("碗", "wǎn", "bowl · review tomorrow"),
-        ("要", "yào", "to want")
-    ]
+    private var words: [(hanzi: String, pinyin: String, note: String)] {
+        lesson.words.map { (hanzi: $0.hanzi, pinyin: $0.pinyin, note: $0.meaning) }
+    }
 
     var body: some View {
         ScrollView {
@@ -47,9 +47,9 @@ struct LessonCompleteView: View {
                         let word = words[index]
                         HStack(spacing: 12) {
                             Text(word.hanzi)
-                                .font(.hanzi(24))
+                                .font(.hanzi(22))
                                 .foregroundStyle(Color.miInk)
-                                .frame(width: 32)
+                                .frame(minWidth: 66, alignment: .leading)
                             VStack(alignment: .leading, spacing: 0) {
                                 Text(word.pinyin)
                                     .font(.mi(15, .heavy))
@@ -64,7 +64,7 @@ struct LessonCompleteView: View {
                         .padding(.horizontal, 14)
                         .frame(minHeight: 60)
                         if index < words.count - 1 {
-                            Divider().overlay(Color.miLine).padding(.leading, 58)
+                            Divider().overlay(Color.miLine).padding(.leading, 14)
                         }
                     }
                 }
@@ -89,7 +89,7 @@ struct LessonCompleteView: View {
                 .background(Color.white)
         }
         .onAppear {
-            withAnimation(.easeOut(duration: 0.9).delay(0.5)) { points = 20 }
+            withAnimation(.easeOut(duration: 0.9).delay(0.5)) { points = earned }
         }
     }
 
