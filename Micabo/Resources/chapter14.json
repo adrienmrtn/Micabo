@@ -1,0 +1,189 @@
+{
+  "id": "c14",
+  "number": 14,
+  "title": "Colours",
+  "hanzi": "第十四章",
+  "lessons": [
+    {
+      "id": "col-l01",
+      "kind": "mixed",
+      "title": "Red, blue, yellow",
+      "trace": "红",
+      "words": [
+        {
+          "hanzi": "红色",
+          "pinyin": "hóngsè",
+          "meaning": "red",
+          "tone": 2,
+          "art": "color:E0483A"
+        },
+        {
+          "hanzi": "蓝色",
+          "pinyin": "lánsè",
+          "meaning": "blue",
+          "tone": 2,
+          "art": "color:1376E8"
+        },
+        {
+          "hanzi": "黄色",
+          "pinyin": "huángsè",
+          "meaning": "yellow",
+          "tone": 2,
+          "art": "color:F5C043"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我喜欢红色。",
+          "pinyin": "Wǒ xǐhuan hóngsè.",
+          "meaning": "I like red.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "红色"
+          ],
+          "literal": "I · like · red"
+        }
+      ]
+    },
+    {
+      "id": "col-l02",
+      "kind": "mixed",
+      "title": "Black, white, green",
+      "trace": "白",
+      "words": [
+        {
+          "hanzi": "黑色",
+          "pinyin": "hēisè",
+          "meaning": "black",
+          "tone": 1,
+          "art": "color:252B2F"
+        },
+        {
+          "hanzi": "白色",
+          "pinyin": "báisè",
+          "meaning": "white",
+          "tone": 2,
+          "art": "color:FFFFFF"
+        },
+        {
+          "hanzi": "绿色",
+          "pinyin": "lǜsè",
+          "meaning": "green",
+          "tone": 4,
+          "art": "color:3F9B5C"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "茶是绿色的。",
+          "pinyin": "Chá shì lǜsè de.",
+          "meaning": "The tea is green.",
+          "tokens": [
+            "茶",
+            "是",
+            "绿色",
+            "的"
+          ],
+          "literal": "tea · is · green · one"
+        }
+      ]
+    },
+    {
+      "id": "col-l03",
+      "kind": "phrases",
+      "title": "What colour?",
+      "trace": "色",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "这是什么颜色？",
+          "pinyin": "Zhè shì shénme yánsè?",
+          "meaning": "What colour is this?",
+          "tokens": [
+            "这",
+            "是",
+            "什么",
+            "颜色"
+          ],
+          "literal": "this · is · what · colour"
+        },
+        {
+          "hanzi": "这是蓝色。",
+          "pinyin": "Zhè shì lánsè.",
+          "meaning": "It’s blue.",
+          "tokens": [
+            "这",
+            "是",
+            "蓝色"
+          ],
+          "literal": "this · is · blue"
+        },
+        {
+          "hanzi": "你喜欢什么颜色？",
+          "pinyin": "Nǐ xǐhuan shénme yánsè?",
+          "meaning": "What colour do you like?",
+          "tokens": [
+            "你",
+            "喜欢",
+            "什么",
+            "颜色"
+          ],
+          "literal": "you · like · what · colour"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "这是什么颜色？",
+          "reply": "这是蓝色。"
+        }
+      ]
+    },
+    {
+      "id": "col-l04",
+      "kind": "phrases",
+      "title": "The red one",
+      "trace": "的",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我要红色的。",
+          "pinyin": "Wǒ yào hóngsè de.",
+          "meaning": "I want the red one.",
+          "tokens": [
+            "我",
+            "要",
+            "红色",
+            "的"
+          ],
+          "literal": "I · want · red · one"
+        },
+        {
+          "hanzi": "我的衣服是黑色的。",
+          "pinyin": "Wǒ de yīfu shì hēisè de.",
+          "meaning": "My clothes are black.",
+          "tokens": [
+            "我的",
+            "衣服",
+            "是",
+            "黑色",
+            "的"
+          ],
+          "literal": "my · clothes · are · black · one"
+        },
+        {
+          "hanzi": "白色的很漂亮。",
+          "pinyin": "Báisè de hěn piàoliang.",
+          "meaning": "The white one is pretty.",
+          "tokens": [
+            "白色",
+            "的",
+            "很",
+            "漂亮"
+          ],
+          "literal": "white · one · very · pretty"
+        }
+      ]
+    }
+  ]
+}

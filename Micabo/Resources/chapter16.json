@@ -1,0 +1,196 @@
+{
+  "id": "c16",
+  "number": 16,
+  "title": "Body and health",
+  "hanzi": "第十六章",
+  "lessons": [
+    {
+      "id": "body-l01",
+      "kind": "mixed",
+      "title": "Head, hand, eye",
+      "trace": "手",
+      "words": [
+        {
+          "hanzi": "头",
+          "pinyin": "tóu",
+          "meaning": "head",
+          "tone": 2,
+          "art": "image:BodyHead"
+        },
+        {
+          "hanzi": "手",
+          "pinyin": "shǒu",
+          "meaning": "hand",
+          "tone": 3,
+          "art": "image:BodyHand",
+          "hint": "A hand with its fingers."
+        },
+        {
+          "hanzi": "眼睛",
+          "pinyin": "yǎnjing",
+          "meaning": "eye",
+          "tone": 3,
+          "art": "image:BodyEye"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我的手很大。",
+          "pinyin": "Wǒ de shǒu hěn dà.",
+          "meaning": "My hands are big.",
+          "tokens": [
+            "我的",
+            "手",
+            "很",
+            "大"
+          ],
+          "literal": "my · hand · very · big"
+        }
+      ]
+    },
+    {
+      "id": "body-l02",
+      "kind": "phrases",
+      "title": "What’s wrong?",
+      "trace": "头",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你怎么了？",
+          "pinyin": "Nǐ zěnme le?",
+          "meaning": "What’s wrong?",
+          "tokens": [
+            "你",
+            "怎么了"
+          ],
+          "literal": "you · what happened"
+        },
+        {
+          "hanzi": "我头疼。",
+          "pinyin": "Wǒ tóu téng.",
+          "meaning": "I have a headache.",
+          "tokens": [
+            "我",
+            "头",
+            "疼"
+          ],
+          "literal": "I · head · hurts"
+        },
+        {
+          "hanzi": "我很累。",
+          "pinyin": "Wǒ hěn lèi.",
+          "meaning": "I’m tired.",
+          "tokens": [
+            "我",
+            "很",
+            "累"
+          ],
+          "literal": "I · very · tired"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你怎么了？",
+          "reply": "我头疼。"
+        }
+      ]
+    },
+    {
+      "id": "body-l03",
+      "kind": "mixed",
+      "title": "At the doctor",
+      "trace": "医",
+      "words": [
+        {
+          "hanzi": "医生",
+          "pinyin": "yīshēng",
+          "meaning": "doctor",
+          "tone": 1,
+          "art": "image:BodyDoctor"
+        },
+        {
+          "hanzi": "药",
+          "pinyin": "yào",
+          "meaning": "medicine",
+          "tone": 4,
+          "art": "image:BodyMedicine"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我生病了。",
+          "pinyin": "Wǒ shēngbìng le.",
+          "meaning": "I’m sick.",
+          "tokens": [
+            "我",
+            "生病",
+            "了"
+          ],
+          "literal": "I · sick · now"
+        },
+        {
+          "hanzi": "我去看医生。",
+          "pinyin": "Wǒ qù kàn yīshēng.",
+          "meaning": "I’m going to see a doctor.",
+          "tokens": [
+            "我",
+            "去",
+            "看",
+            "医生"
+          ],
+          "literal": "I · go · see · doctor"
+        }
+      ]
+    },
+    {
+      "id": "body-l04",
+      "kind": "phrases",
+      "title": "Get well soon",
+      "trace": "多",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "多喝水。",
+          "pinyin": "Duō hē shuǐ.",
+          "meaning": "Drink more water.",
+          "tokens": [
+            "多",
+            "喝",
+            "水"
+          ],
+          "literal": "more · drink · water"
+        },
+        {
+          "hanzi": "你好一点了吗？",
+          "pinyin": "Nǐ hǎo yìdiǎn le ma?",
+          "meaning": "Are you a bit better?",
+          "tokens": [
+            "你",
+            "好",
+            "一点",
+            "了吗"
+          ],
+          "literal": "you · good · a little · now?"
+        },
+        {
+          "hanzi": "我好多了。",
+          "pinyin": "Wǒ hǎo duō le.",
+          "meaning": "I’m much better.",
+          "tokens": [
+            "我",
+            "好",
+            "多",
+            "了"
+          ],
+          "literal": "I · good · much · now"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你好一点了吗？",
+          "reply": "我好多了。"
+        }
+      ]
+    }
+  ]
+}

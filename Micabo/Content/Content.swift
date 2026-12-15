@@ -78,7 +78,7 @@ final class ContentStore {
     let chapters: [Chapter]
 
     private init() {
-        let names = (1...12).map { String(format: "chapter%02d", $0) }
+        let names = (1...22).map { String(format: "chapter%02d", $0) }
         chapters = names.compactMap { name -> Chapter? in
             guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
                   let data = try? Data(contentsOf: url) else { return nil }

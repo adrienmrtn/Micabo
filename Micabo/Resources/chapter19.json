@@ -1,0 +1,200 @@
+{
+  "id": "c19",
+  "number": 19,
+  "title": "Hobbies",
+  "hanzi": "第十九章",
+  "lessons": [
+    {
+      "id": "hob-l01",
+      "kind": "mixed",
+      "title": "Sing and dance",
+      "trace": "唱",
+      "words": [
+        {
+          "hanzi": "唱歌",
+          "pinyin": "chànggē",
+          "meaning": "to sing",
+          "tone": 4,
+          "art": "image:HobbySing"
+        },
+        {
+          "hanzi": "跳舞",
+          "pinyin": "tiàowǔ",
+          "meaning": "to dance",
+          "tone": 4,
+          "art": "image:HobbyDance"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我喜欢唱歌。",
+          "pinyin": "Wǒ xǐhuan chànggē.",
+          "meaning": "I like singing.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "唱歌"
+          ],
+          "literal": "I · like · sing"
+        },
+        {
+          "hanzi": "我不会跳舞。",
+          "pinyin": "Wǒ bú huì tiàowǔ.",
+          "meaning": "I can’t dance.",
+          "tokens": [
+            "我",
+            "不会",
+            "跳舞"
+          ],
+          "literal": "I · can’t · dance"
+        }
+      ]
+    },
+    {
+      "id": "hob-l02",
+      "kind": "mixed",
+      "title": "Sport",
+      "trace": "跑",
+      "words": [
+        {
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "meaning": "to swim",
+          "tone": 2,
+          "art": "image:HobbySwim"
+        },
+        {
+          "hanzi": "跑步",
+          "pinyin": "pǎobù",
+          "meaning": "to run",
+          "tone": 3,
+          "art": "image:HobbyRun"
+        },
+        {
+          "hanzi": "打篮球",
+          "pinyin": "dǎ lánqiú",
+          "meaning": "to play basketball",
+          "tone": 3,
+          "art": "image:HobbyBasketball"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我每天跑步。",
+          "pinyin": "Wǒ měitiān pǎobù.",
+          "meaning": "I run every day.",
+          "tokens": [
+            "我",
+            "每天",
+            "跑步"
+          ],
+          "literal": "I · every day · run"
+        }
+      ]
+    },
+    {
+      "id": "hob-l03",
+      "kind": "phrases",
+      "title": "What do you like doing?",
+      "trace": "打",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你喜欢做什么？",
+          "pinyin": "Nǐ xǐhuan zuò shénme?",
+          "meaning": "What do you like doing?",
+          "tokens": [
+            "你",
+            "喜欢",
+            "做",
+            "什么"
+          ],
+          "literal": "you · like · do · what"
+        },
+        {
+          "hanzi": "我喜欢游泳。",
+          "pinyin": "Wǒ xǐhuan yóuyǒng.",
+          "meaning": "I like swimming.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "游泳"
+          ],
+          "literal": "I · like · swim"
+        },
+        {
+          "hanzi": "我喜欢看电影。",
+          "pinyin": "Wǒ xǐhuan kàn diànyǐng.",
+          "meaning": "I like watching films.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "看",
+            "电影"
+          ],
+          "literal": "I · like · watch · film"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你喜欢做什么？",
+          "reply": "我喜欢游泳。"
+        }
+      ]
+    },
+    {
+      "id": "hob-l04",
+      "kind": "phrases",
+      "title": "Together",
+      "trace": "电",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你会打篮球吗？",
+          "pinyin": "Nǐ huì dǎ lánqiú ma?",
+          "meaning": "Can you play basketball?",
+          "tokens": [
+            "你",
+            "会",
+            "打篮球",
+            "吗"
+          ],
+          "literal": "you · can · play basketball · ?"
+        },
+        {
+          "hanzi": "我会，我们一起打吧！",
+          "pinyin": "Wǒ huì, wǒmen yìqǐ dǎ ba!",
+          "meaning": "I can, let’s play together!",
+          "tokens": [
+            "我",
+            "会",
+            "我们",
+            "一起",
+            "打",
+            "吧"
+          ],
+          "literal": "I · can · we · together · play · let’s"
+        },
+        {
+          "hanzi": "我们去看电影吧！",
+          "pinyin": "Wǒmen qù kàn diànyǐng ba!",
+          "meaning": "Let’s go see a film!",
+          "tokens": [
+            "我们",
+            "去",
+            "看",
+            "电影",
+            "吧"
+          ],
+          "literal": "we · go · watch · film · let’s"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你会打篮球吗？",
+          "reply": "我会，我们一起打吧！"
+        }
+      ]
+    }
+  ]
+}

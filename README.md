@@ -60,7 +60,7 @@ The Xcode project uses a synchronized folder, so any file added under `Micabo/` 
 ## Content
 
 Lessons are data, not screens. `Micabo/Resources/chapterNN.json` holds the words, sentences and traced
-character of each lesson. There are twelve chapters. A lesson is `characters` (picture-like characters, then combined),
+character of each lesson. There are twenty-two chapters. A lesson is `characters` (picture-like characters, then combined),
 `phrases` (whole sentences, never grammar words on their own) or `mixed` (pictured words, then sentences); `Content/LessonEngine.swift` turns a lesson into its exercises. To add a
 chapter, add a `chapterNN.json` with the same shape and list it in `ContentStore`.
 

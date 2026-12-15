@@ -1,0 +1,178 @@
+{
+  "id": "c18",
+  "number": 18,
+  "title": "Eating out",
+  "hanzi": "第十八章",
+  "lessons": [
+    {
+      "id": "eat-l01",
+      "kind": "mixed",
+      "title": "On the menu",
+      "trace": "肉",
+      "words": [
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "meaning": "dish, vegetables",
+          "tone": 4,
+          "art": "image:EatVeg"
+        },
+        {
+          "hanzi": "肉",
+          "pinyin": "ròu",
+          "meaning": "meat",
+          "tone": 4,
+          "art": "image:EatMeat"
+        },
+        {
+          "hanzi": "鸡蛋",
+          "pinyin": "jīdàn",
+          "meaning": "egg",
+          "tone": 1,
+          "art": "image:EatEgg"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我不吃肉。",
+          "pinyin": "Wǒ bù chī ròu.",
+          "meaning": "I don’t eat meat.",
+          "tokens": [
+            "我",
+            "不",
+            "吃",
+            "肉"
+          ],
+          "literal": "I · not · eat · meat"
+        }
+      ]
+    },
+    {
+      "id": "eat-l02",
+      "kind": "phrases",
+      "title": "Hungry and thirsty",
+      "trace": "了",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我饿了。",
+          "pinyin": "Wǒ è le.",
+          "meaning": "I’m hungry.",
+          "tokens": [
+            "我",
+            "饿",
+            "了"
+          ],
+          "literal": "I · hungry · now"
+        },
+        {
+          "hanzi": "我渴了。",
+          "pinyin": "Wǒ kě le.",
+          "meaning": "I’m thirsty.",
+          "tokens": [
+            "我",
+            "渴",
+            "了"
+          ],
+          "literal": "I · thirsty · now"
+        },
+        {
+          "hanzi": "我们去吃饭吧！",
+          "pinyin": "Wǒmen qù chīfàn ba!",
+          "meaning": "Let’s go eat!",
+          "tokens": [
+            "我们",
+            "去",
+            "吃饭",
+            "吧"
+          ],
+          "literal": "we · go · eat · let’s"
+        }
+      ]
+    },
+    {
+      "id": "eat-l03",
+      "kind": "phrases",
+      "title": "Ordering",
+      "trace": "菜",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "服务员！",
+          "pinyin": "Fúwùyuán!",
+          "meaning": "Waiter!",
+          "tokens": [
+            "服务员"
+          ]
+        },
+        {
+          "hanzi": "我们要点菜。",
+          "pinyin": "Wǒmen yào diǎn cài.",
+          "meaning": "We’d like to order.",
+          "tokens": [
+            "我们",
+            "要",
+            "点",
+            "菜"
+          ],
+          "literal": "we · want · order · dishes"
+        },
+        {
+          "hanzi": "我要这个菜。",
+          "pinyin": "Wǒ yào zhège cài.",
+          "meaning": "I’d like this dish.",
+          "tokens": [
+            "我",
+            "要",
+            "这个",
+            "菜"
+          ],
+          "literal": "I · want · this · dish"
+        }
+      ]
+    },
+    {
+      "id": "eat-l04",
+      "kind": "phrases",
+      "title": "The bill",
+      "trace": "单",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "好吃吗？",
+          "pinyin": "Hǎochī ma?",
+          "meaning": "Is it good?",
+          "tokens": [
+            "好吃",
+            "吗"
+          ],
+          "literal": "tasty · ?"
+        },
+        {
+          "hanzi": "非常好吃！",
+          "pinyin": "Fēicháng hǎochī!",
+          "meaning": "Really delicious!",
+          "tokens": [
+            "非常",
+            "好吃"
+          ],
+          "literal": "extremely · tasty"
+        },
+        {
+          "hanzi": "买单！",
+          "pinyin": "Mǎidān!",
+          "meaning": "The bill, please!",
+          "tokens": [
+            "买单"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "好吃吗？",
+          "reply": "非常好吃！"
+        }
+      ]
+    }
+  ]
+}

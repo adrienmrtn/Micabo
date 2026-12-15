@@ -1,0 +1,195 @@
+{
+  "id": "c15",
+  "number": 15,
+  "title": "Animals",
+  "hanzi": "第十五章",
+  "lessons": [
+    {
+      "id": "ani-l01",
+      "kind": "mixed",
+      "title": "Cat and dog",
+      "trace": "狗",
+      "words": [
+        {
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "meaning": "cat",
+          "tone": 1,
+          "art": "image:AnimalCat"
+        },
+        {
+          "hanzi": "狗",
+          "pinyin": "gǒu",
+          "meaning": "dog",
+          "tone": 3,
+          "art": "image:AnimalDog"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我有一只猫。",
+          "pinyin": "Wǒ yǒu yì zhī māo.",
+          "meaning": "I have a cat.",
+          "tokens": [
+            "我",
+            "有",
+            "一只",
+            "猫"
+          ],
+          "literal": "I · have · one · cat"
+        },
+        {
+          "hanzi": "我喜欢狗。",
+          "pinyin": "Wǒ xǐhuan gǒu.",
+          "meaning": "I like dogs.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "狗"
+          ],
+          "literal": "I · like · dog"
+        }
+      ]
+    },
+    {
+      "id": "ani-l02",
+      "kind": "mixed",
+      "title": "Bird, fish, horse",
+      "trace": "马",
+      "words": [
+        {
+          "hanzi": "鸟",
+          "pinyin": "niǎo",
+          "meaning": "bird",
+          "tone": 3,
+          "art": "image:AnimalBird",
+          "hint": "A bird with its head, wing and tail."
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "meaning": "fish",
+          "tone": 2,
+          "art": "image:AnimalFish",
+          "hint": "A fish: head on top, tail at the bottom."
+        },
+        {
+          "hanzi": "马",
+          "pinyin": "mǎ",
+          "meaning": "horse",
+          "tone": 3,
+          "art": "image:AnimalHorse",
+          "hint": "A galloping horse with its mane."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "鱼在水里。",
+          "pinyin": "Yú zài shuǐ lǐ.",
+          "meaning": "The fish is in the water.",
+          "tokens": [
+            "鱼",
+            "在",
+            "水",
+            "里"
+          ],
+          "literal": "fish · at · water · inside"
+        }
+      ]
+    },
+    {
+      "id": "ani-l03",
+      "kind": "phrases",
+      "title": "Do you have a pet?",
+      "trace": "只",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你有狗吗？",
+          "pinyin": "Nǐ yǒu gǒu ma?",
+          "meaning": "Do you have a dog?",
+          "tokens": [
+            "你",
+            "有",
+            "狗",
+            "吗"
+          ],
+          "literal": "you · have · dog · ?"
+        },
+        {
+          "hanzi": "我没有狗。",
+          "pinyin": "Wǒ méiyǒu gǒu.",
+          "meaning": "I don’t have a dog.",
+          "tokens": [
+            "我",
+            "没有",
+            "狗"
+          ],
+          "literal": "I · don’t have · dog"
+        },
+        {
+          "hanzi": "我有两只猫。",
+          "pinyin": "Wǒ yǒu liǎng zhī māo.",
+          "meaning": "I have two cats.",
+          "tokens": [
+            "我",
+            "有",
+            "两只",
+            "猫"
+          ],
+          "literal": "I · have · two · cat"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你有狗吗？",
+          "reply": "我没有狗。"
+        }
+      ]
+    },
+    {
+      "id": "ani-l04",
+      "kind": "phrases",
+      "title": "Big dog, small cat",
+      "trace": "猫",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我的狗很大。",
+          "pinyin": "Wǒ de gǒu hěn dà.",
+          "meaning": "My dog is big.",
+          "tokens": [
+            "我的",
+            "狗",
+            "很",
+            "大"
+          ],
+          "literal": "my · dog · very · big"
+        },
+        {
+          "hanzi": "这只猫很小。",
+          "pinyin": "Zhè zhī māo hěn xiǎo.",
+          "meaning": "This cat is small.",
+          "tokens": [
+            "这只",
+            "猫",
+            "很",
+            "小"
+          ],
+          "literal": "this · cat · very · small"
+        },
+        {
+          "hanzi": "它很漂亮。",
+          "pinyin": "Tā hěn piàoliang.",
+          "meaning": "It’s pretty.",
+          "tokens": [
+            "它",
+            "很",
+            "漂亮"
+          ],
+          "literal": "it · very · pretty"
+        }
+      ]
+    }
+  ]
+}
