@@ -204,7 +204,7 @@ struct LearnView: View {
     }
 
     private func wordList(_ lesson: Lesson) -> String {
-        lesson.words.map { $0.hanzi }.joined(separator: " · ")
+        lesson.items.map { $0.hanzi }.joined(separator: " · ")
     }
 
     @ViewBuilder
@@ -243,7 +243,7 @@ struct LearnView: View {
                         .overlay { Circle().strokeBorder(Color.miLine, lineWidth: 2) }
                         .shake(trigger: lockedShakes)
                 } text: {
-                    nodeText(lesson.title, detail: "\(lesson.words.count) new words", locked: true)
+                    nodeText(lesson.title, detail: "\(lesson.items.count) new \(lesson.isCharacters ? "characters" : "phrases")", locked: true)
                 }
             }
             .buttonStyle(.plain)

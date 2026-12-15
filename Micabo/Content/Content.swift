@@ -10,6 +10,8 @@ struct Word: Codable, Hashable, Identifiable {
     let tone: Int
     /// Picture that hints at the meaning: "symbol:<SF Symbol name>" or "mika:<mood>". Optional.
     var art: String? = nil
+    /// One line on where the character's shape comes from. Optional.
+    var hint: String? = nil
 
     var id: String { hanzi }
 }
@@ -20,6 +22,13 @@ struct Sentence: Codable, Hashable {
     let pinyin: String
     let meaning: String
     let tokens: [String]
+    /// Word-by-word reading, shown under the natural translation. Optional.
+    var literal: String? = nil
+
+    /// The sentence as a single item, for exercises that work on words.
+    var asWord: Word {
+        Word(hanzi: hanzi, pinyin: pinyin, meaning: meaning, tone: 0)
+    }
 }
 
 /// A lesson is only words and sentences: the exercises are built from them by `LessonEngine`.
@@ -30,6 +39,15 @@ struct Lesson: Codable, Hashable, Identifiable {
     let sentences: [Sentence]
     /// The character traced at the end of the lesson.
     let trace: String
+    /// "characters": picture-like characters taught one by one. "phrases": whole sentences.
+    var kind: String? = nil
+
+    var isCharacters: Bool { kind == "characters" }
+
+    /// What the learner takes away: the characters, or the phrases when there are no single words.
+    var items: [Word] {
+        words.isEmpty ? sentences.map { $0.asWord } : words
+    }
 }
 
 struct Chapter: Codable, Identifiable {
@@ -53,7 +71,7 @@ final class ContentStore {
     let chapters: [Chapter]
 
     private init() {
-        let names = ["chapter01"]
+        let names = ["chapter01", "chapter02"]
         chapters = names.compactMap { name -> Chapter? in
             guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
                   let data = try? Data(contentsOf: url) else { return nil }
@@ -65,12 +83,12 @@ final class ContentStore {
         chapters.flatMap { $0.lessons }
     }
 
-    /// Every word taught before this lesson, oldest first.
-    func wordsBefore(_ lesson: Lesson) -> [Word] {
-        var result: [Word] = []
+    /// The lessons that come before this one, oldest first.
+    func lessonsBefore(_ lesson: Lesson) -> [Lesson] {
+        var result: [Lesson] = []
         for item in lessons {
             if item.id == lesson.id { break }
-            result.append(contentsOf: item.words)
+            result.append(item)
         }
         return result
     }

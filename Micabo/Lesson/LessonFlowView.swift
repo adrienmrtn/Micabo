@@ -28,7 +28,7 @@ struct LessonFlowView: View {
 
     init(lesson: Lesson) {
         self.lesson = lesson
-        _steps = State(initialValue: LessonEngine.steps(for: lesson, known: ContentStore.shared.wordsBefore(lesson)))
+        _steps = State(initialValue: LessonEngine.steps(for: lesson, before: ContentStore.shared.lessonsBefore(lesson)))
     }
 
     private var progress: Double {
@@ -103,12 +103,16 @@ struct LessonFlowView: View {
         switch step.kind {
         case .intro(let word):
             IntroExercise(word: word, onContinue: advance)
+        case .phrase(let sentence):
+            PhraseExercise(sentence: sentence, onContinue: advance)
+        case .picture(let answer, let options):
+            PictureExercise(answer: answer, options: options, onResult: show)
         case .listen(let answer, let options):
             ListenExercise(answer: answer, options: options, onResult: show)
         case .match(let words):
             MatchExercise(words: words, onResult: show)
-        case .build(let sentence, let bank):
-            BuildExercise(sentence: sentence, bank: bank, onResult: show)
+        case .build(let sentence, let bank, let combine):
+            BuildExercise(sentence: sentence, bank: bank, combine: combine, onResult: show)
         case .speak(let word):
             SpeakExercise(word: word, onContinue: advance)
         case .trace(let character):
@@ -266,10 +270,10 @@ private struct IntroExercise: View {
     let onContinue: () -> Void
 
     var body: some View {
-        ExercisePage(eyebrow: "New word", title: "Meet a new word", action: "Got it", onAction: onContinue) {
+        ExercisePage(eyebrow: "New character", title: "It started as a picture", action: "Got it", onAction: onContinue) {
             VStack(spacing: 6) {
-                WordArt(word: word, size: 104)
-                    .padding(.bottom, 8)
+                WordArt(word: word, size: 150)
+                    .padding(.bottom, 4)
                     .appearPop()
                 Text(word.hanzi)
                     .font(.hanzi(word.hanzi.count > 2 ? 64 : 88))
@@ -283,11 +287,23 @@ private struct IntroExercise: View {
                 Text(word.meaning)
                     .font(.mi(17, .bold))
                     .foregroundStyle(Color.miInk2)
+                if let hint = word.hint {
+                    Text(hint)
+                        .font(.mi(15, .semibold))
+                        .foregroundStyle(Color.miInk2)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.horizontal, 14)
+                        .padding(.vertical, 10)
+                        .frame(maxWidth: .infinity)
+                        .background(Color.miBlueSoft, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                        .padding(.top, 10)
+                }
                 SpeakButton(text: word.hanzi, size: 52, background: .miBlue, foreground: .white)
                     .padding(.top, 14)
             }
             .frame(maxWidth: .infinity)
-            .padding(.vertical, 30)
+            .padding(.vertical, 22)
             .padding(.horizontal, 18)
             .cardBorder(radius: 24, lineWidth: 2)
         }
@@ -295,6 +311,140 @@ private struct IntroExercise: View {
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) {
                 Speaker.shared.say(word.hanzi)
             }
+        }
+    }
+}
+
+// MARK: - Meet a phrase
+
+/// A whole phrase, said by Mika: the natural meaning first, the word-by-word reading under it.
+private struct PhraseExercise: View {
+    let sentence: Sentence
+    let onContinue: () -> Void
+
+    var body: some View {
+        ExercisePage(eyebrow: "New phrase", title: "Mika says…", action: "Got it", onAction: onContinue) {
+            VStack(spacing: 14) {
+                Mika(mood: .happy, width: 96)
+                    .appearPop()
+                VStack(spacing: 6) {
+                    Text(sentence.hanzi)
+                        .font(.hanzi(40))
+                        .foregroundStyle(Color.miInk)
+                        .minimumScaleFactor(0.5)
+                        .lineLimit(1)
+                    Text(sentence.pinyin)
+                        .font(.mi(20, .black))
+                        .foregroundStyle(Color.miBlue)
+                        .multilineTextAlignment(.center)
+                    Text(sentence.meaning)
+                        .font(.mi(20, .heavy))
+                        .foregroundStyle(Color.miInk)
+                        .multilineTextAlignment(.center)
+                        .padding(.top, 6)
+                    if let literal = sentence.literal {
+                        Text("Word by word: \(literal)")
+                            .font(.mi(14, .semibold))
+                            .foregroundStyle(Color.miMuted)
+                            .multilineTextAlignment(.center)
+                    }
+                    SpeakButton(text: sentence.hanzi, size: 52, background: .miBlue, foreground: .white)
+                        .padding(.top, 12)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 24)
+                .padding(.horizontal, 16)
+                .cardBorder(radius: 24, lineWidth: 2)
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .onAppear {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) {
+                Speaker.shared.say(sentence.hanzi)
+            }
+        }
+    }
+}
+
+// MARK: - Pick the picture
+
+private struct PictureExercise: View {
+    let answer: Word
+    let options: [Word]
+    let onResult: (LessonFeedback) -> Void
+
+    @State private var selection: String? = nil
+
+    var body: some View {
+        ExercisePage(
+            eyebrow: "Characters",
+            title: "Which picture is it?",
+            action: "Check",
+            actionEnabled: selection != nil,
+            onAction: check
+        ) {
+            VStack(spacing: 20) {
+                HStack(spacing: 14) {
+                    Text(answer.hanzi)
+                        .font(.hanzi(72))
+                        .foregroundStyle(Color.miInk)
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text(answer.pinyin)
+                            .font(.mi(22, .black))
+                            .foregroundStyle(Color.miBlue)
+                        SpeakButton(text: answer.hanzi, size: 40, background: .miBlue, foreground: .white)
+                    }
+                }
+                .frame(maxWidth: .infinity)
+
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
+                    ForEach(options) { option in
+                        tile(option)
+                    }
+                }
+            }
+        }
+        .onAppear {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) {
+                Speaker.shared.say(answer.hanzi)
+            }
+        }
+    }
+
+    private func tile(_ option: Word) -> some View {
+        let selected = selection == option.hanzi
+        return Button {
+            Haptics.selection()
+            selection = option.hanzi
+        } label: {
+            VStack(spacing: 4) {
+                WordArt(word: option, size: 96)
+                Text(option.meaning)
+                    .font(.mi(15, .heavy))
+                    .foregroundStyle(Color.miInk)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 12)
+            .background(selected ? Color.miBlueSoft : .white, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+            .overlay {
+                RoundedRectangle(cornerRadius: 20, style: .continuous)
+                    .strokeBorder(selected ? Color.miBlue : Color.miLine, lineWidth: selected ? 3 : 2)
+            }
+            .contentShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+        }
+        .buttonStyle(PressableStyle(scale: 0.97, haptic: false))
+        .animation(.miSnappy, value: selected)
+        .accessibilityLabel(option.meaning)
+        .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+
+    private func check() {
+        if selection == answer.hanzi {
+            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: answer.hanzi, pinyin: answer.pinyin, message: answer.meaning, primary: "Continue"))
+        } else {
+            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: answer.hanzi, pinyin: answer.pinyin, message: "It means “\(answer.meaning)”. \(answer.hint ?? "You’ll see it again.")", primary: "Got it"))
         }
     }
 }
@@ -510,6 +660,7 @@ private struct MatchExercise: View {
 private struct BuildExercise: View {
     let sentence: Sentence
     let bank: [String]
+    var combine = false
     let onResult: (LessonFeedback) -> Void
 
     @State private var chosen: [Int] = []
@@ -517,8 +668,8 @@ private struct BuildExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Build the sentence",
-            title: "Translate this",
+            eyebrow: combine ? "Combine" : "Build the phrase",
+            title: combine ? "Two characters make a word" : "Say it in Chinese",
             action: "Check",
             actionEnabled: !chosen.isEmpty,
             onAction: check
@@ -526,10 +677,17 @@ private struct BuildExercise: View {
             VStack(alignment: .leading, spacing: 22) {
                 HStack(spacing: 12) {
                     SpeakButton(text: sentence.hanzi, size: 40, background: .miBlue, foreground: .white)
-                    Text(sentence.meaning)
-                        .font(.mi(18, .heavy))
-                        .foregroundStyle(Color.miInk)
-                        .fixedSize(horizontal: false, vertical: true)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(sentence.meaning)
+                            .font(.mi(18, .heavy))
+                            .foregroundStyle(Color.miInk)
+                            .fixedSize(horizontal: false, vertical: true)
+                        if let literal = sentence.literal {
+                            Text(literal)
+                                .font(.mi(14, .bold))
+                                .foregroundStyle(Color.miBlue)
+                        }
+                    }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(14)
@@ -635,6 +793,10 @@ private struct SpeakExercise: View {
     @State private var plays = 0
     @State private var drawn = false
 
+    private var caption: String {
+        word.tone == 0 ? word.meaning : "\(word.meaning) · \(toneName)"
+    }
+
     private var toneName: String {
         switch word.tone {
         case 1: return "1st tone · high and flat"
@@ -663,7 +825,7 @@ private struct SpeakExercise: View {
                     Text(word.pinyin)
                         .font(.mi(24, .black))
                         .foregroundStyle(Color.miInk)
-                    Text("\(word.meaning) · \(toneName)")
+                    Text(caption)
                         .font(.mi(14, .bold))
                         .foregroundStyle(Color.miMuted)
                         .multilineTextAlignment(.center)

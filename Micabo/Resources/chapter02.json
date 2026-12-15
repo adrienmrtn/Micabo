@@ -1,0 +1,156 @@
+{
+  "id": "c02",
+  "number": 2,
+  "title": "Say hello",
+  "hanzi": "第二章",
+  "lessons": [
+    {
+      "id": "hello-l01",
+      "kind": "phrases",
+      "title": "Hello and goodbye",
+      "trace": "你",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaning": "Hello!",
+          "tokens": [
+            "你",
+            "好"
+          ],
+          "literal": "you · good"
+        },
+        {
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!",
+          "meaning": "Thank you!",
+          "tokens": [
+            "谢谢"
+          ]
+        },
+        {
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!",
+          "meaning": "Goodbye!",
+          "tokens": [
+            "再",
+            "见"
+          ],
+          "literal": "again · see"
+        }
+      ]
+    },
+    {
+      "id": "hello-l02",
+      "kind": "phrases",
+      "title": "My name is…",
+      "trace": "叫",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我叫 Mika。",
+          "pinyin": "Wǒ jiào Mika.",
+          "meaning": "My name is Mika.",
+          "tokens": [
+            "我",
+            "叫",
+            "Mika"
+          ],
+          "literal": "I · am called · Mika"
+        },
+        {
+          "hanzi": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "meaning": "What’s your name?",
+          "tokens": [
+            "你",
+            "叫",
+            "什么",
+            "名字"
+          ],
+          "literal": "you · are called · what · name"
+        }
+      ]
+    },
+    {
+      "id": "hello-l03",
+      "kind": "phrases",
+      "title": "How I feel",
+      "trace": "我",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我很好。",
+          "pinyin": "Wǒ hěn hǎo.",
+          "meaning": "I’m fine.",
+          "tokens": [
+            "我",
+            "很",
+            "好"
+          ],
+          "literal": "I · very · good"
+        },
+        {
+          "hanzi": "我很高兴。",
+          "pinyin": "Wǒ hěn gāoxìng.",
+          "meaning": "I’m happy.",
+          "tokens": [
+            "我",
+            "很",
+            "高兴"
+          ],
+          "literal": "I · very · happy"
+        },
+        {
+          "hanzi": "你好吗？",
+          "pinyin": "Nǐ hǎo ma?",
+          "meaning": "How are you?",
+          "tokens": [
+            "你",
+            "好",
+            "吗"
+          ],
+          "literal": "you · good · ?"
+        }
+      ]
+    },
+    {
+      "id": "hello-l04",
+      "kind": "phrases",
+      "title": "Being polite",
+      "trace": "不",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "对不起！",
+          "pinyin": "Duìbuqǐ!",
+          "meaning": "Sorry!",
+          "tokens": [
+            "对不起"
+          ]
+        },
+        {
+          "hanzi": "没关系。",
+          "pinyin": "Méi guānxi.",
+          "meaning": "It’s okay.",
+          "tokens": [
+            "没",
+            "关系"
+          ],
+          "literal": "no · problem"
+        },
+        {
+          "hanzi": "不客气。",
+          "pinyin": "Bú kèqi.",
+          "meaning": "You’re welcome.",
+          "tokens": [
+            "不",
+            "客气"
+          ],
+          "literal": "not · polite"
+        }
+      ]
+    }
+  ]
+}

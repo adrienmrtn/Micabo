@@ -10,7 +10,7 @@ struct LessonCompleteView: View {
     @State private var points = 0
 
     private var words: [(hanzi: String, pinyin: String, note: String)] {
-        lesson.words.map { (hanzi: $0.hanzi, pinyin: $0.pinyin, note: $0.meaning) }
+        lesson.items.map { (hanzi: $0.hanzi, pinyin: $0.pinyin, note: $0.meaning) }
     }
 
     var body: some View {

@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// A small picture that hints at what a word means, so the learner does not rely on the
-/// translation alone. Drawn from system symbols or Mika, so it costs no extra assets.
+/// translation alone. `art` is "image:<asset>", "symbol:<SF Symbol>" or "mika:<mood>".
 struct WordArt: View {
     let word: Word
     var size: CGFloat = 96
@@ -27,9 +27,14 @@ struct WordArt: View {
     var body: some View {
         if let parts {
             ZStack {
-                RoundedRectangle(cornerRadius: size * 0.28, style: .continuous)
-                    .fill(Color.miBlueSoft)
-                if parts.kind == "mika" {
+                RoundedRectangle(cornerRadius: size * 0.24, style: .continuous)
+                    .fill(parts.kind == "image" ? Color.white : Color.miBlueSoft)
+                if parts.kind == "image" {
+                    Image(parts.name)
+                        .resizable()
+                        .scaledToFit()
+                        .padding(size * 0.06)
+                } else if parts.kind == "mika" {
                     Mika(mood: mood, width: size * 0.7)
                 } else {
                     Image(systemName: parts.name)
