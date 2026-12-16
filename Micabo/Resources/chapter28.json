@@ -15,14 +15,14 @@
           "pinyin": "qiánmiàn",
           "meaning": "in front",
           "tone": 2,
-          "art": "symbol:arrow.up"
+          "art": "image:PlaceFront"
         },
         {
           "hanzi": "后面",
           "pinyin": "hòumiàn",
           "meaning": "behind",
           "tone": 4,
-          "art": "symbol:arrow.down"
+          "art": "image:PlaceBehind"
         }
       ],
       "sentences": [
@@ -108,7 +108,7 @@
           "pinyin": "kāi",
           "meaning": "to open, to drive",
           "tone": 1,
-          "art": "symbol:door.left.hand.open"
+          "art": "image:VerbOpen"
         }
       ],
       "sentences": [

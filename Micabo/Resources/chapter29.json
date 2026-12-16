@@ -15,7 +15,7 @@
           "pinyin": "xiānsheng",
           "meaning": "Mr, sir",
           "tone": 1,
-          "art": "emoji:👨‍💼",
+          "art": "image:PersonMr",
           "hint": "Goes after the family name: 王先生."
         },
         {
@@ -23,7 +23,7 @@
           "pinyin": "xiǎojiě",
           "meaning": "Miss",
           "tone": 3,
-          "art": "emoji:👩‍💼",
+          "art": "image:PersonMiss",
           "hint": "After a family name: 李小姐. On its own it can sound rude today."
         }
       ],

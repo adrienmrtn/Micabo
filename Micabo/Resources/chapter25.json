@@ -15,14 +15,14 @@
           "pinyin": "dú",
           "meaning": "to read aloud, to study",
           "tone": 2,
-          "art": "symbol:book.fill"
+          "art": "image:VerbRead"
         },
         {
           "hanzi": "写",
           "pinyin": "xiě",
           "meaning": "to write",
           "tone": 3,
-          "art": "symbol:pencil"
+          "art": "image:VerbWrite"
         },
         {
           "hanzi": "字",
@@ -80,7 +80,7 @@
           "pinyin": "tóngxué",
           "meaning": "classmate",
           "tone": 2,
-          "art": "symbol:person.2.fill",
+          "art": "image:FriendClassmates",
           "hint": "同 is same, 学 is study: someone who studies with you."
         },
         {
