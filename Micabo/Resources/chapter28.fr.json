@@ -1,0 +1,270 @@
+{
+  "id": "c28",
+  "number": 28,
+  "title": "C’est où ?",
+  "hanzi": "第二十八章",
+  "lessons": [
+    {
+      "id": "place-l01",
+      "kind": "mixed",
+      "title": "Devant, derrière",
+      "trace": "后",
+      "words": [
+        {
+          "hanzi": "前面",
+          "pinyin": "qiánmiàn",
+          "meaning": "devant",
+          "tone": 2,
+          "art": "image:PlaceFront"
+        },
+        {
+          "hanzi": "后面",
+          "pinyin": "hòumiàn",
+          "meaning": "derrière",
+          "tone": 4,
+          "art": "image:PlaceBehind"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "商店在学校前面。",
+          "pinyin": "Shāngdiàn zài xuéxiào qiánmiàn.",
+          "meaning": "Le magasin est devant l’école.",
+          "tokens": [
+            "商店",
+            "在",
+            "学校",
+            "前面"
+          ],
+          "literal": "magasin · à · école · devant"
+        },
+        {
+          "hanzi": "医院在饭店后面。",
+          "pinyin": "Yīyuàn zài fàndiàn hòumiàn.",
+          "meaning": "L’hôpital est derrière le restaurant.",
+          "tokens": [
+            "医院",
+            "在",
+            "饭店",
+            "后面"
+          ],
+          "literal": "hôpital · à · restaurant · derrière"
+        }
+      ]
+    },
+    {
+      "id": "place-l02",
+      "kind": "phrases",
+      "title": "Sur, sous, dans",
+      "trace": "下",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "书在桌子上。",
+          "pinyin": "Shū zài zhuōzi shang.",
+          "meaning": "Le livre est sur la table.",
+          "tokens": [
+            "书",
+            "在",
+            "桌子",
+            "上"
+          ],
+          "literal": "livre · à · table · sur"
+        },
+        {
+          "hanzi": "猫在椅子下。",
+          "pinyin": "Māo zài yǐzi xià.",
+          "meaning": "Le chat est sous la chaise.",
+          "tokens": [
+            "猫",
+            "在",
+            "椅子",
+            "下"
+          ],
+          "literal": "chat · à · chaise · sous"
+        },
+        {
+          "hanzi": "妈妈在家里。",
+          "pinyin": "Māma zài jiā li.",
+          "meaning": "Maman est à la maison.",
+          "tokens": [
+            "妈妈",
+            "在",
+            "家",
+            "里"
+          ],
+          "literal": "maman · à · maison · dans"
+        }
+      ]
+    },
+    {
+      "id": "place-l03",
+      "kind": "mixed",
+      "title": "Ouvrir",
+      "trace": "开",
+      "words": [
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "meaning": "ouvrir, conduire",
+          "tone": 1,
+          "art": "image:VerbOpen"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "请开门。",
+          "pinyin": "Qǐng kāi mén.",
+          "meaning": "Ouvre la porte, s’il te plaît.",
+          "tokens": [
+            "请",
+            "开",
+            "门"
+          ],
+          "literal": "s’il te plaît · ouvre · porte"
+        },
+        {
+          "hanzi": "我会开车。",
+          "pinyin": "Wǒ huì kāi chē.",
+          "meaning": "Je sais conduire.",
+          "tokens": [
+            "我",
+            "会",
+            "开",
+            "车"
+          ],
+          "literal": "je · sais · conduire · voiture"
+        },
+        {
+          "hanzi": "商店开了。",
+          "pinyin": "Shāngdiàn kāi le.",
+          "meaning": "Le magasin a ouvert.",
+          "tokens": [
+            "商店",
+            "开",
+            "了"
+          ],
+          "literal": "magasin · ouvre · maintenant"
+        }
+      ]
+    },
+    {
+      "id": "place-l04",
+      "kind": "phrases",
+      "title": "Tu l’as vu ?",
+      "trace": "面",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你看见我的手机了吗？",
+          "pinyin": "Nǐ kànjiàn wǒ de shǒujī le ma?",
+          "meaning": "Tu as vu mon téléphone ?",
+          "tokens": [
+            "你",
+            "看见",
+            "我的",
+            "手机",
+            "了",
+            "吗"
+          ],
+          "literal": "tu · vois · mon · téléphone · fait · ?"
+        },
+        {
+          "hanzi": "我没看见。",
+          "pinyin": "Wǒ méi kànjiàn.",
+          "meaning": "Je ne l’ai pas vu.",
+          "tokens": [
+            "我",
+            "没",
+            "看见"
+          ],
+          "literal": "je · ne pas · vois"
+        },
+        {
+          "hanzi": "我看见了，在桌子上。",
+          "pinyin": "Wǒ kànjiàn le, zài zhuōzi shang.",
+          "meaning": "Je le vois, il est sur la table.",
+          "tokens": [
+            "我",
+            "看见",
+            "了",
+            "在",
+            "桌子",
+            "上"
+          ],
+          "literal": "je · vois · fait · à · table · sur"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你看见我的手机了吗？",
+          "reply": "我没看见。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Où est mon téléphone ?",
+    "lines": [
+      {
+        "hanzi": "我的手机在哪儿？",
+        "pinyin": "Wǒ de shǒujī zài nǎr?",
+        "meaning": "Où est mon téléphone ?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "你看见我的手机了吗？",
+        "pinyin": "Nǐ kànjiàn wǒ de shǒujī le ma?",
+        "meaning": "Tu as vu mon téléphone ?",
+        "art": "image:ShopPhone"
+      },
+      {
+        "hanzi": "手机不在桌子上。",
+        "pinyin": "Shǒujī bú zài zhuōzi shang.",
+        "meaning": "Le téléphone n’est pas sur la table.",
+        "art": "image:HomeTable"
+      },
+      {
+        "hanzi": "猫在椅子下，手机在猫后面！",
+        "pinyin": "Māo zài yǐzi xià, shǒujī zài māo hòumiàn!",
+        "meaning": "Le chat est sous la chaise, et le téléphone est derrière le chat !",
+        "art": "image:AnimalCat"
+      },
+      {
+        "hanzi": "我看见了！",
+        "pinyin": "Wǒ kànjiàn le!",
+        "meaning": "Je le vois !",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Où est le téléphone ?",
+        "options": [
+          "Sur la table",
+          "Derrière le chat",
+          "Devant la porte"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Où est le chat ?",
+        "options": [
+          "Sous la chaise",
+          "Sur le lit",
+          "Sur la table"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "note": {
+    "title": "Les capitales et la boussole",
+    "glyph": "北",
+    "pinyin": "běi · nord",
+    "body": [
+      "北京 veut dire « capitale du Nord ». Il y en a aussi une au sud : 南京 (Nánjīng), qui a été la capitale plusieurs fois dans l’histoire.",
+      "Et 东京 (Dōngjīng), « capitale de l’Est », c’est ainsi que le chinois écrit Tokyo. Dans le nord de la Chine, on indique souvent le chemin avec les points cardinaux : va vers le nord, puis tourne vers l’est."
+    ]
+  }
+}

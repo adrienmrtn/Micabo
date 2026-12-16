@@ -1,0 +1,279 @@
+{
+  "id": "c29",
+  "number": 29,
+  "title": "Les bonnes manières",
+  "hanzi": "第二十九章",
+  "lessons": [
+    {
+      "id": "polite-l01",
+      "kind": "mixed",
+      "title": "Monsieur et mademoiselle",
+      "trace": "先",
+      "words": [
+        {
+          "hanzi": "先生",
+          "pinyin": "xiānsheng",
+          "meaning": "M., monsieur",
+          "tone": 1,
+          "art": "image:PersonMr",
+          "hint": "Se place après le nom de famille : 王先生."
+        },
+        {
+          "hanzi": "小姐",
+          "pinyin": "xiǎojiě",
+          "meaning": "mademoiselle",
+          "tone": 3,
+          "art": "image:PersonMiss",
+          "hint": "Après un nom de famille : 李小姐. Tout seul, il peut paraître impoli aujourd’hui."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "王先生，你好！",
+          "pinyin": "Wáng xiānsheng, nǐ hǎo!",
+          "meaning": "Bonjour, monsieur Wang !",
+          "tokens": [
+            "王",
+            "先生",
+            "你好"
+          ],
+          "literal": "Wang · monsieur · bonjour"
+        },
+        {
+          "hanzi": "李小姐是老师。",
+          "pinyin": "Lǐ xiǎojiě shì lǎoshī.",
+          "meaning": "Mademoiselle Li est professeur.",
+          "tokens": [
+            "李",
+            "小姐",
+            "是",
+            "老师"
+          ],
+          "literal": "Li · mademoiselle · est · professeur"
+        }
+      ]
+    },
+    {
+      "id": "polite-l02",
+      "kind": "phrases",
+      "title": "Ça me fait plaisir de te connaître",
+      "trace": "认",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你认识他吗？",
+          "pinyin": "Nǐ rènshi tā ma?",
+          "meaning": "Tu le connais ?",
+          "tokens": [
+            "你",
+            "认识",
+            "他",
+            "吗"
+          ],
+          "literal": "tu · connais · lui · ?"
+        },
+        {
+          "hanzi": "我不认识他。",
+          "pinyin": "Wǒ bú rènshi tā.",
+          "meaning": "Je ne le connais pas.",
+          "tokens": [
+            "我",
+            "不",
+            "认识",
+            "他"
+          ],
+          "literal": "je · ne pas · connais · lui"
+        },
+        {
+          "hanzi": "认识你很高兴。",
+          "pinyin": "Rènshi nǐ hěn gāoxìng.",
+          "meaning": "Ça me fait plaisir de te connaître.",
+          "tokens": [
+            "认识",
+            "你",
+            "很",
+            "高兴"
+          ],
+          "literal": "connaître · toi · très · content"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你认识他吗？",
+          "reply": "我不认识他。"
+        }
+      ]
+    },
+    {
+      "id": "polite-l03",
+      "kind": "phrases",
+      "title": "Au téléphone",
+      "trace": "姐",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我想打电话。",
+          "pinyin": "Wǒ xiǎng dǎ diànhuà.",
+          "meaning": "Je voudrais téléphoner.",
+          "tokens": [
+            "我",
+            "想",
+            "打电话"
+          ],
+          "literal": "je · voudrais · téléphoner"
+        },
+        {
+          "hanzi": "妈妈在打电话。",
+          "pinyin": "Māma zài dǎ diànhuà.",
+          "meaning": "Maman est au téléphone.",
+          "tokens": [
+            "妈妈",
+            "在",
+            "打电话"
+          ],
+          "literal": "maman · en train de · téléphoner"
+        },
+        {
+          "hanzi": "喂，王先生在吗？",
+          "pinyin": "Wéi, Wáng xiānsheng zài ma?",
+          "meaning": "Allô, monsieur Wang est là ?",
+          "tokens": [
+            "喂",
+            "王",
+            "先生",
+            "在",
+            "吗"
+          ],
+          "literal": "allô · Wang · monsieur · là · ?"
+        }
+      ]
+    },
+    {
+      "id": "polite-l04",
+      "kind": "phrases",
+      "title": "S’il te plaît et pardon",
+      "trace": "请",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "请坐。",
+          "pinyin": "Qǐng zuò.",
+          "meaning": "Assieds-toi, je t’en prie.",
+          "tokens": [
+            "请",
+            "坐"
+          ],
+          "literal": "s’il te plaît · assieds-toi"
+        },
+        {
+          "hanzi": "请喝茶。",
+          "pinyin": "Qǐng hē chá.",
+          "meaning": "Prends du thé, je t’en prie.",
+          "tokens": [
+            "请",
+            "喝",
+            "茶"
+          ],
+          "literal": "s’il te plaît · bois · thé"
+        },
+        {
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!",
+          "meaning": "Merci !",
+          "tokens": [
+            "谢谢"
+          ]
+        },
+        {
+          "hanzi": "不客气。",
+          "pinyin": "Bú kèqi.",
+          "meaning": "De rien.",
+          "tokens": [
+            "不客气"
+          ]
+        },
+        {
+          "hanzi": "对不起！",
+          "pinyin": "Duìbuqǐ!",
+          "meaning": "Pardon !",
+          "tokens": [
+            "对不起"
+          ]
+        },
+        {
+          "hanzi": "没关系。",
+          "pinyin": "Méi guānxi.",
+          "meaning": "Ce n’est pas grave.",
+          "tokens": [
+            "没关系"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "谢谢！",
+          "reply": "不客气。"
+        },
+        {
+          "ask": "对不起！",
+          "reply": "没关系。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Un coup de téléphone",
+    "lines": [
+      {
+        "hanzi": "喂，王先生在吗？",
+        "pinyin": "Wéi, Wáng xiānsheng zài ma?",
+        "meaning": "Allô, monsieur Wang est là ?",
+        "art": "image:StoryPhoneCall"
+      },
+      {
+        "hanzi": "对不起，他不在。",
+        "pinyin": "Duìbuqǐ, tā bú zài.",
+        "meaning": "Pardon, il n’est pas là.",
+        "art": "mika:oops"
+      },
+      {
+        "hanzi": "没关系。你认识李小姐吗？",
+        "pinyin": "Méi guānxi. Nǐ rènshi Lǐ xiǎojiě ma?",
+        "meaning": "Ce n’est pas grave. Tu connais mademoiselle Li ?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "认识，她是我的老师。",
+        "pinyin": "Rènshi, tā shì wǒ de lǎoshī.",
+        "meaning": "Oui, c’est mon professeur.",
+        "art": "image:FriendTeacher"
+      },
+      {
+        "hanzi": "谢谢，再见！",
+        "pinyin": "Xièxie, zàijiàn!",
+        "meaning": "Merci, au revoir !",
+        "art": "mika:wink"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Est-ce que monsieur Wang est là ?",
+        "options": [
+          "Oui",
+          "Non",
+          "Il dort"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Qui est mademoiselle Li ?",
+        "options": [
+          "Un médecin",
+          "Un camarade de classe",
+          "Un professeur"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

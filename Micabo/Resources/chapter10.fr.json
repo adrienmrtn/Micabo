@@ -1,0 +1,288 @@
+{
+  "id": "c10",
+  "number": 10,
+  "title": "Ma journée",
+  "hanzi": "第十章",
+  "lessons": [
+    {
+      "id": "day-l01",
+      "kind": "mixed",
+      "title": "Manger, boire, dormir",
+      "trace": "吃",
+      "words": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaning": "manger",
+          "tone": 1,
+          "art": "image:VerbEat",
+          "hint": "口 à gauche : ça se passe avec la bouche."
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaning": "boire",
+          "tone": 1,
+          "art": "image:VerbDrink",
+          "hint": "Encore 口 à gauche : la bouche."
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuìjiào",
+          "meaning": "dormir",
+          "tone": 4,
+          "art": "image:VerbSleep"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我喝水。",
+          "pinyin": "Wǒ hē shuǐ.",
+          "meaning": "Je bois de l’eau.",
+          "tokens": [
+            "我",
+            "喝",
+            "水"
+          ],
+          "literal": "je · bois · eau"
+        },
+        {
+          "hanzi": "我想睡觉。",
+          "pinyin": "Wǒ xiǎng shuìjiào.",
+          "meaning": "Je voudrais dormir.",
+          "tokens": [
+            "我",
+            "想",
+            "睡觉"
+          ],
+          "literal": "je · voudrais · dormir"
+        }
+      ]
+    },
+    {
+      "id": "day-l02",
+      "kind": "mixed",
+      "title": "Regarder, écouter, parler",
+      "trace": "看",
+      "words": [
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaning": "regarder, voir",
+          "tone": 4,
+          "art": "image:VerbLook"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaning": "écouter",
+          "tone": 1,
+          "art": "image:VerbListen"
+        },
+        {
+          "hanzi": "说",
+          "pinyin": "shuō",
+          "meaning": "parler",
+          "tone": 1,
+          "art": "image:VerbSpeak"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我看书。",
+          "pinyin": "Wǒ kàn shū.",
+          "meaning": "Je lis un livre.",
+          "tokens": [
+            "我",
+            "看",
+            "书"
+          ],
+          "literal": "je · regarde · livre"
+        },
+        {
+          "hanzi": "我听音乐。",
+          "pinyin": "Wǒ tīng yīnyuè.",
+          "meaning": "J’écoute de la musique.",
+          "tokens": [
+            "我",
+            "听",
+            "音乐"
+          ],
+          "literal": "je · écoute · musique"
+        }
+      ]
+    },
+    {
+      "id": "day-l03",
+      "kind": "phrases",
+      "title": "En ce moment",
+      "trace": "做",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你在做什么？",
+          "pinyin": "Nǐ zài zuò shénme?",
+          "meaning": "Qu’est-ce que tu fais ?",
+          "tokens": [
+            "你",
+            "在",
+            "做",
+            "什么"
+          ],
+          "literal": "tu · en train de · faire · quoi"
+        },
+        {
+          "hanzi": "我在吃饭。",
+          "pinyin": "Wǒ zài chīfàn.",
+          "meaning": "Je suis en train de manger.",
+          "tokens": [
+            "我",
+            "在",
+            "吃饭"
+          ],
+          "literal": "je · en train de · manger"
+        },
+        {
+          "hanzi": "我在看书。",
+          "pinyin": "Wǒ zài kàn shū.",
+          "meaning": "Je suis en train de lire.",
+          "tokens": [
+            "我",
+            "在",
+            "看",
+            "书"
+          ],
+          "literal": "je · en train de · regarder · livre"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你在做什么？",
+          "reply": "我在吃饭。"
+        }
+      ]
+    },
+    {
+      "id": "day-l04",
+      "kind": "mixed",
+      "title": "Étudier et travailler",
+      "trace": "工",
+      "words": [
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "meaning": "étudier",
+          "tone": 2,
+          "art": "image:VerbStudy"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "meaning": "travailler",
+          "tone": 1,
+          "art": "image:VerbWork"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我学习中文。",
+          "pinyin": "Wǒ xuéxí Zhōngwén.",
+          "meaning": "J’étudie le chinois.",
+          "tokens": [
+            "我",
+            "学习",
+            "中文"
+          ],
+          "literal": "je · étudie · chinois"
+        },
+        {
+          "hanzi": "我今天工作。",
+          "pinyin": "Wǒ jīntiān gōngzuò.",
+          "meaning": "Je travaille aujourd’hui.",
+          "tokens": [
+            "我",
+            "今天",
+            "工作"
+          ],
+          "literal": "je · aujourd’hui · travaille"
+        },
+        {
+          "hanzi": "明天我不工作。",
+          "pinyin": "Míngtiān wǒ bù gōngzuò.",
+          "meaning": "Demain, je ne travaille pas.",
+          "tokens": [
+            "明天",
+            "我",
+            "不",
+            "工作"
+          ],
+          "literal": "demain · je · ne pas · travaille"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Ma journée",
+    "lines": [
+      {
+        "hanzi": "早上我喝咖啡。",
+        "pinyin": "Zǎoshang wǒ hē kāfēi.",
+        "meaning": "Le matin, je bois du café.",
+        "art": "image:FoodCoffee"
+      },
+      {
+        "hanzi": "我今天工作。",
+        "pinyin": "Wǒ jīntiān gōngzuò.",
+        "meaning": "Je travaille aujourd’hui.",
+        "art": "image:VerbWork"
+      },
+      {
+        "hanzi": "晚上我学习中文。",
+        "pinyin": "Wǎnshang wǒ xuéxí Zhōngwén.",
+        "meaning": "Le soir, j’étudie le chinois.",
+        "art": "image:VerbStudy"
+      },
+      {
+        "hanzi": "我看书，听音乐。",
+        "pinyin": "Wǒ kàn shū, tīng yīnyuè.",
+        "meaning": "Je lis et j’écoute de la musique.",
+        "art": "image:VerbListen"
+      },
+      {
+        "hanzi": "我想睡觉。晚安！",
+        "pinyin": "Wǒ xiǎng shuìjiào. Wǎn’ān!",
+        "meaning": "Je voudrais dormir. Bonne nuit !",
+        "art": "image:VerbSleep"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Que fait Mika le matin ?",
+        "options": [
+          "Boit du café",
+          "Étudie le chinois",
+          "Dort"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Quand est-ce que Mika étudie le chinois ?",
+        "options": [
+          "Le matin",
+          "Le soir",
+          "Demain"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "Tu as mangé ?",
+    "glyph": "吃",
+    "pinyin": "chī · manger",
+    "body": [
+      "Entre voisins et amis, 你吃了吗？ (« Tu as mangé ? ») est une façon chaleureuse de dire bonjour. Ce n’est pas une invitation à déjeuner.",
+      "La réponse habituelle est tout simplement 吃了, « j’ai mangé ». La nourriture, c’est la façon de montrer qu’on tient à quelqu’un : demander si tu as mangé, c’est demander comment tu vas."
+    ]
+  }
+}

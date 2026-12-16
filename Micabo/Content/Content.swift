@@ -102,6 +102,20 @@ struct Chapter: Codable, Identifiable {
 
 /// Course content bundled with the app. Later this can be refreshed from the server:
 /// the JSON files have the same shape as the planned tables.
+/// Which translation of the course to load. The Chinese is the same; glosses and notes differ.
+enum CourseLanguage {
+    /// True when the app itself is running in French.
+    static let isFrench = Bundle.main.preferredLocalizations.first?.hasPrefix("fr") == true
+
+    /// The bundled file to read: the French one when there is one for this name.
+    static func url(_ name: String) -> URL? {
+        if isFrench, let french = Bundle.main.url(forResource: name + ".fr", withExtension: "json") {
+            return french
+        }
+        return Bundle.main.url(forResource: name, withExtension: "json")
+    }
+}
+
 final class ContentStore {
     static let shared = ContentStore()
 
@@ -126,7 +140,7 @@ final class ContentStore {
     private init() {
         let names = (1...32).map { String(format: "chapter%02d", $0) }
         chapters = names.compactMap { name -> Chapter? in
-            guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
+            guard let url = CourseLanguage.url(name),
                   let data = try? Data(contentsOf: url) else { return nil }
             return try? JSONDecoder().decode(Chapter.self, from: data)
         }
@@ -210,7 +224,7 @@ final class ExtrasStore {
     let odd: [String: OddTheme]
 
     private init() {
-        if let url = Bundle.main.url(forResource: "extras", withExtension: "json"),
+        if let url = CourseLanguage.url("extras"),
            let data = try? Data(contentsOf: url),
            let decoded = try? JSONDecoder().decode(File.self, from: data) {
             parts = decoded.parts
@@ -316,7 +330,16 @@ final class StrokeStore {
     private init() {
         if let url = Bundle.main.url(forResource: "strokes", withExtension: "json"),
            let data = try? Data(contentsOf: url),
-           let decoded = try? JSONDecoder().decode([String: CharacterStrokes].self, from: data) {
+           var decoded = try? JSONDecoder().decode([String: CharacterStrokes].self, from: data) {
+            // The stroke data is shared; only the short meanings are translated.
+            if CourseLanguage.isFrench,
+               let frenchURL = Bundle.main.url(forResource: "strokes.fr", withExtension: "json"),
+               let frenchData = try? Data(contentsOf: frenchURL),
+               let meanings = try? JSONDecoder().decode([String: String].self, from: frenchData) {
+                for (character, meaning) in meanings {
+                    decoded[character]?.meaning = meaning
+                }
+            }
             characters = decoded
         } else {
             characters = [:]

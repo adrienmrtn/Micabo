@@ -1,0 +1,271 @@
+{
+  "id": "c31",
+  "number": 31,
+  "title": "Fruits, pluie et années",
+  "hanzi": "第三十一章",
+  "lessons": [
+    {
+      "id": "life-l01",
+      "kind": "mixed",
+      "title": "Les fruits",
+      "trace": "苹",
+      "words": [
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐguǒ",
+          "meaning": "fruit",
+          "tone": 3,
+          "art": "image:FoodFruit",
+          "hint": "« Fruit d’eau » : des choses juteuses qui poussent sur les arbres."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "你喜欢什么水果？",
+          "pinyin": "Nǐ xǐhuan shénme shuǐguǒ?",
+          "meaning": "Tu aimes quels fruits ?",
+          "tokens": [
+            "你",
+            "喜欢",
+            "什么",
+            "水果"
+          ],
+          "literal": "tu · aimes bien · quel · fruit"
+        },
+        {
+          "hanzi": "我喜欢苹果。",
+          "pinyin": "Wǒ xǐhuan píngguǒ.",
+          "meaning": "J’aime les pommes.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "苹果"
+          ],
+          "literal": "je · aime bien · pomme"
+        },
+        {
+          "hanzi": "我爱吃水果。",
+          "pinyin": "Wǒ ài chī shuǐguǒ.",
+          "meaning": "J’adore manger des fruits.",
+          "tokens": [
+            "我",
+            "爱",
+            "吃",
+            "水果"
+          ],
+          "literal": "je · adore · manger · fruit"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你喜欢什么水果？",
+          "reply": "我喜欢苹果。"
+        }
+      ]
+    },
+    {
+      "id": "life-l02",
+      "kind": "phrases",
+      "title": "Il pleut ?",
+      "trace": "今",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "今天下雨吗？",
+          "pinyin": "Jīntiān xià yǔ ma?",
+          "meaning": "Il pleut aujourd’hui ?",
+          "tokens": [
+            "今天",
+            "下雨",
+            "吗"
+          ],
+          "literal": "aujourd’hui · pleuvoir · ?"
+        },
+        {
+          "hanzi": "今天不下雨。",
+          "pinyin": "Jīntiān bú xià yǔ.",
+          "meaning": "Il ne pleut pas aujourd’hui.",
+          "tokens": [
+            "今天",
+            "不",
+            "下雨"
+          ],
+          "literal": "aujourd’hui · ne pas · pleuvoir"
+        },
+        {
+          "hanzi": "明天会下雨。",
+          "pinyin": "Míngtiān huì xià yǔ.",
+          "meaning": "Il va pleuvoir demain.",
+          "tokens": [
+            "明天",
+            "会",
+            "下雨"
+          ],
+          "literal": "demain · va · pleuvoir"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "今天下雨吗？",
+          "reply": "今天不下雨。"
+        }
+      ]
+    },
+    {
+      "id": "life-l03",
+      "kind": "phrases",
+      "title": "Quel temps fait-il ?",
+      "trace": "样",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+          "meaning": "Quel temps fait-il aujourd’hui ?",
+          "tokens": [
+            "今天",
+            "天气",
+            "怎么样"
+          ],
+          "literal": "aujourd’hui · temps · comment"
+        },
+        {
+          "hanzi": "今天天气很好。",
+          "pinyin": "Jīntiān tiānqì hěn hǎo.",
+          "meaning": "Il fait beau aujourd’hui.",
+          "tokens": [
+            "今天",
+            "天气",
+            "很",
+            "好"
+          ],
+          "literal": "aujourd’hui · temps · très · bon"
+        },
+        {
+          "hanzi": "北京的冬天很冷。",
+          "pinyin": "Běijīng de dōngtiān hěn lěng.",
+          "meaning": "À Pékin, l’hiver est froid.",
+          "tokens": [
+            "北京",
+            "的",
+            "冬天",
+            "很",
+            "冷"
+          ],
+          "literal": "Pékin · de · hiver · très · froid"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "今天天气怎么样？",
+          "reply": "今天天气很好。"
+        }
+      ]
+    },
+    {
+      "id": "life-l04",
+      "kind": "phrases",
+      "title": "Pendant des années",
+      "trace": "岁",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你今年几岁？",
+          "pinyin": "Nǐ jīnnián jǐ suì?",
+          "meaning": "Tu as quel âge cette année ?",
+          "tokens": [
+            "你",
+            "今年",
+            "几",
+            "岁"
+          ],
+          "literal": "tu · cette année · combien · ans"
+        },
+        {
+          "hanzi": "我学了一年汉语。",
+          "pinyin": "Wǒ xué le yì nián Hànyǔ.",
+          "meaning": "J’ai étudié le chinois pendant un an.",
+          "tokens": [
+            "我",
+            "学",
+            "了",
+            "一",
+            "年",
+            "汉语"
+          ],
+          "literal": "je · étudie · fait · un · an · chinois"
+        },
+        {
+          "hanzi": "我在北京住了三年。",
+          "pinyin": "Wǒ zài Běijīng zhù le sān nián.",
+          "meaning": "J’ai habité à Pékin pendant trois ans.",
+          "tokens": [
+            "我",
+            "在",
+            "北京",
+            "住",
+            "了",
+            "三",
+            "年"
+          ],
+          "literal": "je · à · Pékin · habite · fait · trois · an"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Pluie à Pékin",
+    "lines": [
+      {
+        "hanzi": "今天天气怎么样？",
+        "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+        "meaning": "Quel temps fait-il aujourd’hui ?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "今天下雨，很冷。",
+        "pinyin": "Jīntiān xià yǔ, hěn lěng.",
+        "meaning": "Aujourd’hui il pleut, et il fait froid.",
+        "art": "image:StoryUmbrella"
+      },
+      {
+        "hanzi": "我在家吃水果。",
+        "pinyin": "Wǒ zài jiā chī shuǐguǒ.",
+        "meaning": "Je suis à la maison et je mange des fruits.",
+        "art": "image:FoodFruit"
+      },
+      {
+        "hanzi": "我在北京住了三年。",
+        "pinyin": "Wǒ zài Běijīng zhù le sān nián.",
+        "meaning": "J’habite à Pékin depuis trois ans.",
+        "art": "image:CityBeijing"
+      },
+      {
+        "hanzi": "北京的冬天很冷，我很喜欢北京。",
+        "pinyin": "Běijīng de dōngtiān hěn lěng, wǒ hěn xǐhuan Běijīng.",
+        "meaning": "À Pékin, l’hiver est froid, et j’aime beaucoup Pékin.",
+        "art": "mika:happy"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Quel temps fait-il aujourd’hui ?",
+        "options": [
+          "Du soleil",
+          "De la pluie",
+          "De la neige"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Depuis combien de temps Mika habite à Pékin ?",
+        "options": [
+          "Un an",
+          "Trois ans",
+          "Dix ans"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

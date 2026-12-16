@@ -1,0 +1,7526 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    " %@ · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    " %@ · %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " %1$@ · %2$lld"
+          }
+        }
+      }
+    },
+    " %lld · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " %1$lld · %2$@"
+          }
+        }
+      }
+    },
+    " %lld · %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " %1$lld · %2$lld"
+          }
+        }
+      }
+    },
+    " for the next ": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " pendant les "
+          }
+        }
+      }
+    },
+    " · Beginner": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · Débutant"
+          }
+        }
+      }
+    },
+    "%@ day streak": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Série de %@ jours"
+          }
+        }
+      }
+    },
+    "%@ days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ jours"
+          }
+        }
+      }
+    },
+    "%@ days in a row. Come back tomorrow to keep the flame alive.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ jours d’affilée. Reviens demain pour garder la flamme allumée."
+          }
+        }
+      }
+    },
+    "%@ free, then %@ per week. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ d’essai gratuit, puis %2$@ par semaine. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%@ free, then %@ per year. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ d’essai gratuit, puis %2$@ par an. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%@ free, then %lld per week. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ d’essai gratuit, puis %2$lld par semaine. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%@ free, then %lld per year. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ d’essai gratuit, puis %2$lld par an. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%@ has %@ strokes. Stroke order makes characters easier to remember.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ compte %2$@ traits. L’ordre des traits aide à retenir les caractères."
+          }
+        }
+      }
+    },
+    "%@ has %lld strokes. Stroke order makes characters easier to remember.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ compte %2$lld traits. L’ordre des traits aide à retenir les caractères."
+          }
+        }
+      }
+    },
+    "%@ items": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ éléments"
+          }
+        }
+      }
+    },
+    "%@ means “%@”. The others are all %@: %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ veut dire « %2$@ ». Les autres vont ensemble (%3$@) : %4$@."
+          }
+        }
+      }
+    },
+    "%@ min": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ min"
+          }
+        }
+      }
+    },
+    "%@ minutes a day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ minutes par jour"
+          }
+        }
+      }
+    },
+    "%@ months": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ mois"
+          }
+        }
+      }
+    },
+    "%@ new characters": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ nouveaux caractères"
+          }
+        }
+      }
+    },
+    "%@ new phrases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ nouvelles expressions"
+          }
+        }
+      }
+    },
+    "%@ of %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ sur %2$@"
+          }
+        }
+      }
+    },
+    "%@ of %@ characters unlocked": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ caractères débloqués sur %2$@"
+          }
+        }
+      }
+    },
+    "%@ of %@ lessons done": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ leçons terminées sur %2$@"
+          }
+        }
+      }
+    },
+    "%@ of %@ right.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ bonnes réponses sur %2$@."
+          }
+        }
+      }
+    },
+    "%@ of %@ words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ mots sur %2$@"
+          }
+        }
+      }
+    },
+    "%@ of %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ sur %2$lld"
+          }
+        }
+      }
+    },
+    "%@ of %lld characters unlocked": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ caractères débloqués sur %2$lld"
+          }
+        }
+      }
+    },
+    "%@ of %lld lessons done": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ leçons terminées sur %2$lld"
+          }
+        }
+      }
+    },
+    "%@ of %lld right.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ bonnes réponses sur %2$lld."
+          }
+        }
+      }
+    },
+    "%@ of %lld words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ mots sur %2$lld"
+          }
+        }
+      }
+    },
+    "%@ of 3 stars": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ étoiles sur 3"
+          }
+        }
+      }
+    },
+    "%@ per month, billed yearly": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ par mois, facturé à l’année"
+          }
+        }
+      }
+    },
+    "%@ per week. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ par semaine. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%@ per year. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ par an. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%@ percent": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ pour cent"
+          }
+        }
+      }
+    },
+    "%@ periods": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ périodes"
+          }
+        }
+      }
+    },
+    "%@ points": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ points"
+          }
+        }
+      }
+    },
+    "%@ s": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ s"
+          }
+        }
+      }
+    },
+    "%@ sentences with everything from this chapter": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ phrases avec tout ce que tu as vu dans ce chapitre"
+          }
+        }
+      }
+    },
+    "%@ strokes": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ traits"
+          }
+        }
+      }
+    },
+    "%@ strokes were off. Tap “Show me” next time to watch the order first.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ traits étaient à côté. La prochaine fois, touche « Montre-moi » pour voir l’ordre d’abord."
+          }
+        }
+      }
+    },
+    "%@ strokes · %@ drawn": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ traits · %2$@ tracés"
+          }
+        }
+      }
+    },
+    "%@ strokes · %lld drawn": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ traits · %2$lld tracés"
+          }
+        }
+      }
+    },
+    "%@ weeks": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ semaines"
+          }
+        }
+      }
+    },
+    "%@ years": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ans"
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ · %@ min": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@ min"
+          }
+        }
+      }
+    },
+    "%@ · %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$lld"
+          }
+        }
+      }
+    },
+    "%@ · %lld min": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$lld min"
+          }
+        }
+      }
+    },
+    "%@%": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %"
+          }
+        }
+      }
+    },
+    "%@%%": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %%"
+          }
+        }
+      }
+    },
+    "%@, %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%@, %@ minutes to keep day 2 going?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@ minutes pour enchaîner sur le jour 2 ?"
+          }
+        }
+      }
+    },
+    "%@, %@ minutes to keep your streak going?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@ minutes pour continuer ta série ?"
+          }
+        }
+      }
+    },
+    "%@, %@, strength %@ of 4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@, niveau %3$@ sur 4"
+          }
+        }
+      }
+    },
+    "%@, %@, strength %lld of 4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@, niveau %3$lld sur 4"
+          }
+        }
+      }
+    },
+    "%@, %@, tone %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@, ton %3$@"
+          }
+        }
+      }
+    },
+    "%@, %@, tone %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@, ton %3$lld"
+          }
+        }
+      }
+    },
+    "%@, %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$lld"
+          }
+        }
+      }
+    },
+    "%@, %lld minutes to keep day 2 going?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$lld minutes pour enchaîner sur le jour 2 ?"
+          }
+        }
+      }
+    },
+    "%@, %lld minutes to keep your streak going?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$lld minutes pour continuer ta série ?"
+          }
+        }
+      }
+    },
+    "%@, %lld, strength %@ of 4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$lld, niveau %3$@ sur 4"
+          }
+        }
+      }
+    },
+    "%@, %lld, strength %lld of 4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$lld, niveau %3$lld sur 4"
+          }
+        }
+      }
+    },
+    "%@, %lld, tone %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$lld, ton %3$@"
+          }
+        }
+      }
+    },
+    "%@, %lld, tone %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$lld, ton %3$lld"
+          }
+        }
+      }
+    },
+    "%@, locked": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, verrouillé"
+          }
+        }
+      }
+    },
+    "%@, your plan is ready": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, ton programme est prêt"
+          }
+        }
+      }
+    },
+    "%@-day streak": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Série de %@ jours"
+          }
+        }
+      }
+    },
+    "%@/%@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@/%2$@"
+          }
+        }
+      }
+    },
+    "%@/%lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@/%2$lld"
+          }
+        }
+      }
+    },
+    "%lld day streak": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Série de %lld jours"
+          }
+        }
+      }
+    },
+    "%lld days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld jours"
+          }
+        }
+      }
+    },
+    "%lld days in a row. Come back tomorrow to keep the flame alive.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld jours d’affilée. Reviens demain pour garder la flamme allumée."
+          }
+        }
+      }
+    },
+    "%lld free, then %@ per week. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld d’essai gratuit, puis %2$@ par semaine. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%lld free, then %@ per year. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld d’essai gratuit, puis %2$@ par an. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%lld free, then %lld per week. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld d’essai gratuit, puis %2$lld par semaine. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%lld free, then %lld per year. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld d’essai gratuit, puis %2$lld par an. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%lld has %@ strokes. Stroke order makes characters easier to remember.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld compte %2$@ traits. L’ordre des traits aide à retenir les caractères."
+          }
+        }
+      }
+    },
+    "%lld has %lld strokes. Stroke order makes characters easier to remember.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld compte %2$lld traits. L’ordre des traits aide à retenir les caractères."
+          }
+        }
+      }
+    },
+    "%lld items": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld éléments"
+          }
+        }
+      }
+    },
+    "%lld min": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld min"
+          }
+        }
+      }
+    },
+    "%lld minutes a day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld minutes par jour"
+          }
+        }
+      }
+    },
+    "%lld months": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mois"
+          }
+        }
+      }
+    },
+    "%lld new characters": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld nouveaux caractères"
+          }
+        }
+      }
+    },
+    "%lld new phrases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld nouvelles expressions"
+          }
+        }
+      }
+    },
+    "%lld of %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld sur %2$@"
+          }
+        }
+      }
+    },
+    "%lld of %@ characters unlocked": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld caractères débloqués sur %2$@"
+          }
+        }
+      }
+    },
+    "%lld of %@ lessons done": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld leçons terminées sur %2$@"
+          }
+        }
+      }
+    },
+    "%lld of %@ right.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld bonnes réponses sur %2$@."
+          }
+        }
+      }
+    },
+    "%lld of %@ words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld mots sur %2$@"
+          }
+        }
+      }
+    },
+    "%lld of %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld sur %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld characters unlocked": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld caractères débloqués sur %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld lessons done": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld leçons terminées sur %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld right.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld bonnes réponses sur %2$lld."
+          }
+        }
+      }
+    },
+    "%lld of %lld words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld mots sur %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of 3 stars": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld étoiles sur 3"
+          }
+        }
+      }
+    },
+    "%lld per month, billed yearly": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld par mois, facturé à l’année"
+          }
+        }
+      }
+    },
+    "%lld per week. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld par semaine. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%lld per year. Renews until cancelled.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld par an. Renouvellement automatique jusqu’à résiliation."
+          }
+        }
+      }
+    },
+    "%lld percent": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pour cent"
+          }
+        }
+      }
+    },
+    "%lld periods": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld périodes"
+          }
+        }
+      }
+    },
+    "%lld points": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld points"
+          }
+        }
+      }
+    },
+    "%lld s": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld s"
+          }
+        }
+      }
+    },
+    "%lld sentences with everything from this chapter": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld phrases avec tout ce que tu as vu dans ce chapitre"
+          }
+        }
+      }
+    },
+    "%lld strokes": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld traits"
+          }
+        }
+      }
+    },
+    "%lld strokes were off. Tap “Show me” next time to watch the order first.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld traits étaient à côté. La prochaine fois, touche « Montre-moi » pour voir l’ordre d’abord."
+          }
+        }
+      }
+    },
+    "%lld strokes · %@ drawn": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld traits · %2$@ tracés"
+          }
+        }
+      }
+    },
+    "%lld strokes · %lld drawn": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld traits · %2$lld tracés"
+          }
+        }
+      }
+    },
+    "%lld weeks": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld semaines"
+          }
+        }
+      }
+    },
+    "%lld years": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ans"
+          }
+        }
+      }
+    },
+    "%lld · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld · %2$@"
+          }
+        }
+      }
+    },
+    "%lld · %@ min": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld · %2$@ min"
+          }
+        }
+      }
+    },
+    "%lld · %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld · %2$lld"
+          }
+        }
+      }
+    },
+    "%lld · %lld min": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld · %2$lld min"
+          }
+        }
+      }
+    },
+    "%lld%": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld %"
+          }
+        }
+      }
+    },
+    "%lld%%": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld %%"
+          }
+        }
+      }
+    },
+    "%lld, %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$@"
+          }
+        }
+      }
+    },
+    "%lld, %@ minutes to keep day 2 going?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$@ minutes pour enchaîner sur le jour 2 ?"
+          }
+        }
+      }
+    },
+    "%lld, %@ minutes to keep your streak going?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$@ minutes pour continuer ta série ?"
+          }
+        }
+      }
+    },
+    "%lld, %@, strength %@ of 4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$@, niveau %3$@ sur 4"
+          }
+        }
+      }
+    },
+    "%lld, %@, strength %lld of 4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$@, niveau %3$lld sur 4"
+          }
+        }
+      }
+    },
+    "%lld, %@, tone %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$@, ton %3$@"
+          }
+        }
+      }
+    },
+    "%lld, %@, tone %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$@, ton %3$lld"
+          }
+        }
+      }
+    },
+    "%lld, %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$lld"
+          }
+        }
+      }
+    },
+    "%lld, %lld minutes to keep day 2 going?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$lld minutes pour enchaîner sur le jour 2 ?"
+          }
+        }
+      }
+    },
+    "%lld, %lld minutes to keep your streak going?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$lld minutes pour continuer ta série ?"
+          }
+        }
+      }
+    },
+    "%lld, %lld, strength %@ of 4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$lld, niveau %3$@ sur 4"
+          }
+        }
+      }
+    },
+    "%lld, %lld, strength %lld of 4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$lld, niveau %3$lld sur 4"
+          }
+        }
+      }
+    },
+    "%lld, %lld, tone %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$lld, ton %3$@"
+          }
+        }
+      }
+    },
+    "%lld, %lld, tone %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld, %2$lld, ton %3$lld"
+          }
+        }
+      }
+    },
+    "%lld, locked": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld, verrouillé"
+          }
+        }
+      }
+    },
+    "%lld, your plan is ready": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld, ton programme est prêt"
+          }
+        }
+      }
+    },
+    "%lld-day streak": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Série de %lld jours"
+          }
+        }
+      }
+    },
+    "%lld/%@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld/%2$@"
+          }
+        }
+      }
+    },
+    "%lld/%lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "**Right!** 人 rén is a person walking. 大 dà is a person with arms wide: big. 口 kǒu is an open mouth.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Exact !** 人 rén est une personne qui marche. 大 dà est une personne les bras écartés : grand. 口 kǒu est une bouche ouverte."
+          }
+        }
+      }
+    },
+    "+%@ in the last 2 weeks": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%@ ces 2 dernières semaines"
+          }
+        }
+      }
+    },
+    "+%lld in the last 2 weeks": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld ces 2 dernières semaines"
+          }
+        }
+      }
+    },
+    ", commit to learning Chinese ": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", je m’engage à apprendre le chinois "
+          }
+        }
+      }
+    },
+    ".": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "."
+          }
+        }
+      }
+    },
+    "0.5×": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0,5×"
+          }
+        }
+      }
+    },
+    "1 day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 jour"
+          }
+        }
+      }
+    },
+    "1 item": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 élément"
+          }
+        }
+      }
+    },
+    "1 lesson + reviews": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 leçon + révisions"
+          }
+        }
+      }
+    },
+    "1 month": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 mois"
+          }
+        }
+      }
+    },
+    "1 period": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 période"
+          }
+        }
+      }
+    },
+    "1 short lesson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 courte leçon"
+          }
+        }
+      }
+    },
+    "1 week": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 semaine"
+          }
+        }
+      }
+    },
+    "1 year": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 an"
+          }
+        }
+      }
+    },
+    "1st tone · high and flat": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1er ton · haut et plat"
+          }
+        }
+      }
+    },
+    "2 lessons + reviews": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 leçons + révisions"
+          }
+        }
+      }
+    },
+    "2nd tone · rising": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2e ton · montant"
+          }
+        }
+      }
+    },
+    "3 lessons + reviews": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 leçons + révisions"
+          }
+        }
+      }
+    },
+    "30 days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 prochains jours"
+          }
+        }
+      }
+    },
+    "3rd tone · dips, then rises": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3e ton · descend, puis remonte"
+          }
+        }
+      }
+    },
+    "4 tones, 4 meanings": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 tons, 4 sens"
+          }
+        }
+      }
+    },
+    "4 weeks ago": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il y a 4 semaines"
+          }
+        }
+      }
+    },
+    "4th tone · falling": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4e ton · descendant"
+          }
+        }
+      }
+    },
+    "A bit too fast": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un peu trop vite"
+          }
+        }
+      }
+    },
+    "A few new words per lesson, never more": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quelques mots nouveaux par leçon, jamais plus"
+          }
+        }
+      }
+    },
+    "A few quick questions, then your plan.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quelques questions rapides, puis ton programme."
+          }
+        }
+      }
+    },
+    "A good answer: “%@”": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une bonne réponse : « %@ »"
+          }
+        }
+      }
+    },
+    "A good answer: “%lld”": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une bonne réponse : « %lld »"
+          }
+        }
+      }
+    },
+    "A language that opens doors": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une langue qui ouvre des portes"
+          }
+        }
+      }
+    },
+    "A short read, nothing to answer": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une courte lecture, rien à répondre"
+          }
+        }
+      }
+    },
+    "About %@ min": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Environ %@ min"
+          }
+        }
+      }
+    },
+    "About %lld min": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Environ %lld min"
+          }
+        }
+      }
+    },
+    "Account": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compte"
+          }
+        }
+      }
+    },
+    "Active": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actif"
+          }
+        }
+      }
+    },
+    "Activity": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activité"
+          }
+        }
+      }
+    },
+    "Activity over the last 5 weeks": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activité des 5 dernières semaines"
+          }
+        }
+      }
+    },
+    "Alex": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alex"
+          }
+        }
+      }
+    },
+    "All caught up": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout est à jour"
+          }
+        }
+      }
+    },
+    "All caught up!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout est à jour !"
+          }
+        }
+      }
+    },
+    "All chapters": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les chapitres"
+          }
+        }
+      }
+    },
+    "All matched!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout est associé !"
+          }
+        }
+      }
+    },
+    "All paired!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout est associé !"
+          }
+        }
+      }
+    },
+    "All words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les mots"
+          }
+        }
+      }
+    },
+    "Allow reminders": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser les rappels"
+          }
+        }
+      }
+    },
+    "Almost there…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presque prêt…"
+          }
+        }
+      }
+    },
+    "Already learned": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déjà appris"
+          }
+        }
+      }
+    },
+    "Answer the questions": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Répondre aux questions"
+          }
+        }
+      }
+    },
+    "Apple could not sign you in. Please try again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple n’a pas pu te connecter. Réessaie."
+          }
+        }
+      }
+    },
+    "Around 200 million people already speak Mandarin as a second language.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Environ 200 millions de personnes parlent déjà le mandarin comme seconde langue."
+          }
+        }
+      }
+    },
+    "At the market": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Au marché"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retour"
+          }
+        }
+      }
+    },
+    "Back to my path": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retour à mon parcours"
+          }
+        }
+      }
+    },
+    "Be honest. We’ll plan around it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sois honnête. On en tiendra compte."
+          }
+        }
+      }
+    },
+    "Before you forget": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avant que tu oublies"
+          }
+        }
+      }
+    },
+    "Beijing": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pékin"
+          }
+        }
+      }
+    },
+    "Best score %@% · tap to retake": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meilleur score %@ % · touche pour le refaire"
+          }
+        }
+      }
+    },
+    "Best score %@%% · tap to retake": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meilleur score %@ %% · touche pour le refaire"
+          }
+        }
+      }
+    },
+    "Best score %lld% · tap to retake": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meilleur score %lld % · touche pour le refaire"
+          }
+        }
+      }
+    },
+    "Best score %lld%% · tap to retake": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meilleur score %lld %% · touche pour le refaire"
+          }
+        }
+      }
+    },
+    "Best start": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idéal pour débuter"
+          }
+        }
+      }
+    },
+    "Best value": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meilleure offre"
+          }
+        }
+      }
+    },
+    "Billed yearly": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Facturé à l’année"
+          }
+        }
+      }
+    },
+    "Brand new": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grand débutant"
+          }
+        }
+      }
+    },
+    "Build my plan": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créer mon programme"
+          }
+        }
+      }
+    },
+    "Build the phrase": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Construis la phrase"
+          }
+        }
+      }
+    },
+    "Building your plan, %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On prépare ton programme, %@"
+          }
+        }
+      }
+    },
+    "Building your plan, %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On prépare ton programme, %lld"
+          }
+        }
+      }
+    },
+    "By continuing you agree to our [Terms](https://micabo.app/terms) and [Privacy Policy](https://micabo.app/privacy).": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En continuant, tu acceptes nos [Conditions](https://micabo.app/terms) et notre [Politique de confidentialité](https://micabo.app/privacy)."
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
+          }
+        }
+      }
+    },
+    "Cancel anytime": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annule quand tu veux"
+          }
+        }
+      }
+    },
+    "Cancel anytime in your App Store settings ·": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annule quand tu veux dans les réglages de l’App Store ·"
+          }
+        }
+      }
+    },
+    "Casual": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tranquille"
+          }
+        }
+      }
+    },
+    "Chapter %@ of %@ · %@ words and phrases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$@ sur %2$@ · %3$@ mots et expressions"
+          }
+        }
+      }
+    },
+    "Chapter %@ of %@ · %lld words and phrases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$@ sur %2$@ · %3$lld mots et expressions"
+          }
+        }
+      }
+    },
+    "Chapter %@ of %lld · %@ words and phrases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$@ sur %2$lld · %3$@ mots et expressions"
+          }
+        }
+      }
+    },
+    "Chapter %@ of %lld · %lld words and phrases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$@ sur %2$lld · %3$lld mots et expressions"
+          }
+        }
+      }
+    },
+    "Chapter %@ · ": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %@ · "
+          }
+        }
+      }
+    },
+    "Chapter %@ · %@ of %@ lessons": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$@ · %2$@ leçons sur %3$@"
+          }
+        }
+      }
+    },
+    "Chapter %@ · %@ of %lld lessons": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$@ · %2$@ leçons sur %3$lld"
+          }
+        }
+      }
+    },
+    "Chapter %@ · %lld of %@ lessons": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$@ · %2$lld leçons sur %3$@"
+          }
+        }
+      }
+    },
+    "Chapter %@ · %lld of %lld lessons": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$@ · %2$lld leçons sur %3$lld"
+          }
+        }
+      }
+    },
+    "Chapter %@ · locked": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %@ · verrouillé"
+          }
+        }
+      }
+    },
+    "Chapter %lld of %@ · %@ words and phrases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$lld sur %2$@ · %3$@ mots et expressions"
+          }
+        }
+      }
+    },
+    "Chapter %lld of %@ · %lld words and phrases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$lld sur %2$@ · %3$lld mots et expressions"
+          }
+        }
+      }
+    },
+    "Chapter %lld of %lld · %@ words and phrases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$lld sur %2$lld · %3$@ mots et expressions"
+          }
+        }
+      }
+    },
+    "Chapter %lld of %lld · %lld words and phrases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$lld sur %2$lld · %3$lld mots et expressions"
+          }
+        }
+      }
+    },
+    "Chapter %lld · ": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %lld · "
+          }
+        }
+      }
+    },
+    "Chapter %lld · %@ of %@ lessons": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$lld · %2$@ leçons sur %3$@"
+          }
+        }
+      }
+    },
+    "Chapter %lld · %@ of %lld lessons": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$lld · %2$@ leçons sur %3$lld"
+          }
+        }
+      }
+    },
+    "Chapter %lld · %lld of %@ lessons": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$lld · %2$lld leçons sur %3$@"
+          }
+        }
+      }
+    },
+    "Chapter %lld · %lld of %lld lessons": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %1$lld · %2$lld leçons sur %3$lld"
+          }
+        }
+      }
+    },
+    "Chapter %lld · locked": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre %lld · verrouillé"
+          }
+        }
+      }
+    },
+    "Chapter 1": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitre 1"
+          }
+        }
+      }
+    },
+    "Chapters": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitres"
+          }
+        }
+      }
+    },
+    "Characters started as pictures": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les caractères étaient d’abord des dessins"
+          }
+        }
+      }
+    },
+    "Check": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifier"
+          }
+        }
+      }
+    },
+    "Check your connection and try again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifie ta connexion et réessaie."
+          }
+        }
+      }
+    },
+    "Check your inbox": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifie ta boîte mail"
+          }
+        }
+      }
+    },
+    "Checkpoint": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilan"
+          }
+        }
+      }
+    },
+    "Checkpoint passed!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilan réussi !"
+          }
+        }
+      }
+    },
+    "Chinese": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chinois"
+          }
+        }
+      }
+    },
+    "Chinese in 60 seconds · 1/4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le chinois en 60 secondes · 1/4"
+          }
+        }
+      }
+    },
+    "Chinese in 60 seconds · 2/4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le chinois en 60 secondes · 2/4"
+          }
+        }
+      }
+    },
+    "Chinese in 60 seconds · 3/4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le chinois en 60 secondes · 3/4"
+          }
+        }
+      }
+    },
+    "Chinese in 60 seconds · 4/4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le chinois en 60 secondes · 4/4"
+          }
+        }
+      }
+    },
+    "Chinese in 60 seconds: the few ideas that make everything else easier.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le chinois en 60 secondes : les quelques idées qui rendent tout le reste plus facile."
+          }
+        }
+      }
+    },
+    "Choose the missing word": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisis le mot manquant"
+          }
+        }
+      }
+    },
+    "Choosing your first chapter": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choix de ton premier chapitre"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Effacer"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer"
+          }
+        }
+      }
+    },
+    "Close lesson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer la leçon"
+          }
+        }
+      }
+    },
+    "Combine": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assemble"
+          }
+        }
+      }
+    },
+    "Come back tomorrow, or practise now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reviens demain, ou entraîne-toi maintenant"
+          }
+        }
+      }
+    },
+    "Complete": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complète"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer"
+          }
+        }
+      }
+    },
+    "Continue for free": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer gratuitement"
+          }
+        }
+      }
+    },
+    "Continue with Apple": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer avec Apple"
+          }
+        }
+      }
+    },
+    "Continue with Google": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer avec Google"
+          }
+        }
+      }
+    },
+    "Conversation": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation"
+          }
+        }
+      }
+    },
+    "Correct!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correct !"
+          }
+        }
+      }
+    },
+    "Course": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cours"
+          }
+        }
+      }
+    },
+    "Course: Chinese": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cours : chinois"
+          }
+        }
+      }
+    },
+    "Culture": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Culture"
+          }
+        }
+      }
+    },
+    "DID YOU KNOW?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LE SAVAIS-TU ?"
+          }
+        }
+      }
+    },
+    "Daily": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par jour"
+          }
+        }
+      }
+    },
+    "Daily goal": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objectif quotidien"
+          }
+        }
+      }
+    },
+    "Daily reminder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rappel quotidien"
+          }
+        }
+      }
+    },
+    "Day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour"
+          }
+        }
+      }
+    },
+    "Day 1": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour 1"
+          }
+        }
+      }
+    },
+    "Day 1\nof 30": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour 1\nsur 30"
+          }
+        }
+      }
+    },
+    "Day 1 of 30": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour 1 sur 30"
+          }
+        }
+      }
+    },
+    "Day 30": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour 30"
+          }
+        }
+      }
+    },
+    "Day 30: your first real conversation": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour 30 : ta première vraie conversation"
+          }
+        }
+      }
+    },
+    "Day one of your streak. Come back tomorrow to make it two.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Premier jour de ta série. Reviens demain pour passer à deux."
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer"
+          }
+        }
+      }
+    },
+    "Delete my account": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer mon compte"
+          }
+        }
+      }
+    },
+    "Delete your account?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer ton compte ?"
+          }
+        }
+      }
+    },
+    "Did you follow?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu as suivi ?"
+          }
+        }
+      }
+    },
+    "Dips, then rises": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descend, puis remonte"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminé"
+          }
+        }
+      }
+    },
+    "Done. Tap to practise again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminée. Touche pour t’entraîner à nouveau."
+          }
+        }
+      }
+    },
+    "Don’t worry: Micabo trains your ear one tone at a time.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas d’inquiétude : Micabo entraîne ton oreille un ton à la fois."
+          }
+        }
+      }
+    },
+    "Draw the strokes in order. Each one snaps into place when it is right.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trace les traits dans l’ordre. Chacun se met en place quand il est juste."
+          }
+        }
+      }
+    },
+    "Due today": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À réviser aujourd’hui"
+          }
+        }
+      }
+    },
+    "Email address": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresse e-mail"
+          }
+        }
+      }
+    },
+    "Email me a sign-in link": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recevoir un lien de connexion"
+          }
+        }
+      }
+    },
+    "Evening": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soir"
+          }
+        }
+      }
+    },
+    "Every answer was right. These words will come back later and later.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout juste. Ces mots reviendront de plus en plus tard."
+          }
+        }
+      }
+    },
+    "Every chapter, from HSK 1 to HSK 3": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les chapitres, du HSK 1 au HSK 3"
+          }
+        }
+      }
+    },
+    "Exactly!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exactement !"
+          }
+        }
+      }
+    },
+    "Falling": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descendant"
+          }
+        }
+      }
+    },
+    "False": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faux"
+          }
+        }
+      }
+    },
+    "Family & friends": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Famille et amis"
+          }
+        }
+      }
+    },
+    "Feel": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sensations"
+          }
+        }
+      }
+    },
+    "Finish a lesson first": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termine d’abord une leçon"
+          }
+        }
+      }
+    },
+    "Finish a lesson to start the curve": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termine une leçon pour lancer la courbe"
+          }
+        }
+      }
+    },
+    "Finish later": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finir plus tard"
+          }
+        }
+      }
+    },
+    "Finish the %@ lessons to unlock": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termine les %@ leçons pour débloquer"
+          }
+        }
+      }
+    },
+    "Finish the %lld lessons to unlock": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termine les %lld leçons pour débloquer"
+          }
+        }
+      }
+    },
+    "Finish your first lesson and its words will appear here.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termine ta première leçon et ses mots apparaîtront ici."
+          }
+        }
+      }
+    },
+    "Finish your first lesson to unlock your first character.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termine ta première leçon pour débloquer ton premier caractère."
+          }
+        }
+      }
+    },
+    "First dialogue": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Premier dialogue"
+          }
+        }
+      }
+    },
+    "First name": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prénom"
+          }
+        }
+      }
+    },
+    "Five minutes is enough, %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinq minutes suffisent, %@"
+          }
+        }
+      }
+    },
+    "Five minutes is enough, %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinq minutes suffisent, %lld"
+          }
+        }
+      }
+    },
+    "Flawless checkpoint!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilan sans faute !"
+          }
+        }
+      }
+    },
+    "Focus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Priorité"
+          }
+        }
+      }
+    },
+    "Follow real conversations": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suivre de vraies conversations"
+          }
+        }
+      }
+    },
+    "Food, films, music": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuisine, films, musique"
+          }
+        }
+      }
+    },
+    "Forgetting is normal, %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oublier, c’est normal, %@"
+          }
+        }
+      }
+    },
+    "Forgetting is normal, %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oublier, c’est normal, %lld"
+          }
+        }
+      }
+    },
+    "Four kinds of exercises in every lesson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quatre types d’exercices dans chaque leçon"
+          }
+        }
+      }
+    },
+    "Four or more": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quatre ou plus"
+          }
+        }
+      }
+    },
+    "Get started": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commencer"
+          }
+        }
+      }
+    },
+    "Getting there": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En progrès"
+          }
+        }
+      }
+    },
+    "Go all the way to HSK 3": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Va jusqu’au HSK 3"
+          }
+        }
+      }
+    },
+    "Good effort!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bel effort !"
+          }
+        }
+      }
+    },
+    "Good job, %@!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bravo, %@ !"
+          }
+        }
+      }
+    },
+    "Good job, %lld!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bravo, %lld !"
+          }
+        }
+      }
+    },
+    "Good to know": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bon à savoir"
+          }
+        }
+      }
+    },
+    "Good to know!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bon à savoir !"
+          }
+        }
+      }
+    },
+    "Got it": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compris"
+          }
+        }
+      }
+    },
+    "Great choice. Every lesson will have you say the words out loud, tone by tone.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Très bon choix. À chaque leçon, tu diras les mots à voix haute, ton par ton."
+          }
+        }
+      }
+    },
+    "Great choice. Every lesson will start with real, natural audio.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Très bon choix. Chaque leçon commencera par un vrai audio naturel."
+          }
+        }
+      }
+    },
+    "Great choice. Writing helps characters stick, so every lesson will include tracing.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Très bon choix. Écrire aide à retenir les caractères : chaque leçon comprendra du tracé."
+          }
+        }
+      }
+    },
+    "Great work!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beau travail !"
+          }
+        }
+      }
+    },
+    "Great, %@. Chinese will be your first new language, and we’ll go step by step.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Super, %@. Le chinois sera ta première nouvelle langue, et on ira pas à pas."
+          }
+        }
+      }
+    },
+    "Great, %lld. Chinese will be your first new language, and we’ll go step by step.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Super, %lld. Le chinois sera ta première nouvelle langue, et on ira pas à pas."
+          }
+        }
+      }
+    },
+    "Greetings": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salutations"
+          }
+        }
+      }
+    },
+    "HSK 1": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HSK 1"
+          }
+        }
+      }
+    },
+    "HSK 2 or above": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HSK 2 ou plus"
+          }
+        }
+      }
+    },
+    "HSK exam": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Examen HSK"
+          }
+        }
+      }
+    },
+    "Haptics": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibrations"
+          }
+        }
+      }
+    },
+    "Have you tried learning a language before?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As-tu déjà essayé d’apprendre une langue ?"
+          }
+        }
+      }
+    },
+    "Hello & pinyin": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bonjour et pinyin"
+          }
+        }
+      }
+    },
+    "Here is how to remember it": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voici comment le retenir"
+          }
+        }
+      }
+    },
+    "Hide guide": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masquer le guide"
+          }
+        }
+      }
+    },
+    "High and flat": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haut et plat"
+          }
+        }
+      }
+    },
+    "Hold to commit": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maintiens pour t’engager"
+          }
+        }
+      }
+    },
+    "How many languages do you speak?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Combien de langues parles-tu ?"
+          }
+        }
+      }
+    },
+    "How much Chinese do you know?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quel est ton niveau de chinois ?"
+          }
+        }
+      }
+    },
+    "How much time per day?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Combien de temps par jour ?"
+          }
+        }
+      }
+    },
+    "I already have an account": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "J’ai déjà un compte"
+          }
+        }
+      }
+    },
+    "I can have simple chats": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je peux tenir une conversation simple"
+          }
+        }
+      }
+    },
+    "I forgot everything": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "J’ai tout oublié"
+          }
+        }
+      }
+    },
+    "I got bored": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ça m’ennuyait"
+          }
+        }
+      }
+    },
+    "I know a few words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je connais quelques mots"
+          }
+        }
+      }
+    },
+    "I said it": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je l’ai dit"
+          }
+        }
+      }
+    },
+    "I, ": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moi, "
+          }
+        }
+      }
+    },
+    "Illustration based on the forgetting curve: reviewing at the right moment helps memories last.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Illustration inspirée de la courbe de l’oubli : réviser au bon moment aide à retenir durablement."
+          }
+        }
+      }
+    },
+    "Illustration: with Micabo memory stays high, on your own it drops": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Illustration : avec Micabo la mémoire reste haute, en solo elle chute"
+          }
+        }
+      }
+    },
+    "Including your first language.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En comptant ta langue maternelle."
+          }
+        }
+      }
+    },
+    "Inside the character": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans le caractère"
+          }
+        }
+      }
+    },
+    "Intense": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intense"
+          }
+        }
+      }
+    },
+    "It does mean that.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est bien le sens."
+          }
+        }
+      }
+    },
+    "It felt too hard": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’était trop dur"
+          }
+        }
+      }
+    },
+    "It is tone %@: %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est le ton %1$@ : %2$@."
+          }
+        }
+      }
+    },
+    "It is tone %@: %lld.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est le ton %1$@ : %2$lld."
+          }
+        }
+      }
+    },
+    "It is tone %lld: %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est le ton %1$lld : %2$@."
+          }
+        }
+      }
+    },
+    "It is tone %lld: %lld.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est le ton %1$lld : %2$lld."
+          }
+        }
+      }
+    },
+    "It means “%@”. %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ça veut dire « %1$@ ». %2$@"
+          }
+        }
+      }
+    },
+    "It means “%@”. %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ça veut dire « %1$@ ». %2$lld"
+          }
+        }
+      }
+    },
+    "It means “%@”. You’ll see it again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ça veut dire « %@ ». Tu le reverras."
+          }
+        }
+      }
+    },
+    "It means “%lld”. %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ça veut dire « %1$lld ». %2$@"
+          }
+        }
+      }
+    },
+    "It means “%lld”. %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ça veut dire « %1$lld ». %2$lld"
+          }
+        }
+      }
+    },
+    "It means “%lld”. You’ll see it again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ça veut dire « %lld ». Tu le reverras."
+          }
+        }
+      }
+    },
+    "I’ll be kind to myself when I make mistakes": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je ne m’en voudrai pas quand je me trompe"
+          }
+        }
+      }
+    },
+    "I’ll let Micabo remind me once a day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je laisse Micabo me faire un rappel par jour"
+          }
+        }
+      }
+    },
+    "I’ll show up, even on busy days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je serai là, même les jours chargés"
+          }
+        }
+      }
+    },
+    "I’m Mika. I’ll be with you from your first word to your first real conversation.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moi, c’est Mika. Je t’accompagne de ton premier mot à ta première vraie conversation."
+          }
+        }
+      }
+    },
+    "I’m in": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je me lance"
+          }
+        }
+      }
+    },
+    "Jiāyóu · Keep it up": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jiāyóu · Continue comme ça"
+          }
+        }
+      }
+    },
+    "Just curious": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simple curiosité"
+          }
+        }
+      }
+    },
+    "Just one": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une seule"
+          }
+        }
+      }
+    },
+    "Keep holding…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue d’appuyer…"
+          }
+        }
+      }
+    },
+    "Keep learning": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer"
+          }
+        }
+      }
+    },
+    "Keep practising": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue à t’entraîner"
+          }
+        }
+      }
+    },
+    "Keep reading": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer à lire"
+          }
+        }
+      }
+    },
+    "Keep your plan and your streak on every device.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retrouve ton programme et ta série sur tous tes appareils."
+          }
+        }
+      }
+    },
+    "Last 5 weeks": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 dernières semaines"
+          }
+        }
+      }
+    },
+    "Learn": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apprendre"
+          }
+        }
+      }
+    },
+    "Learner": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Élève"
+          }
+        }
+      }
+    },
+    "Learning": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apprentissage"
+          }
+        }
+      }
+    },
+    "Leave": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter"
+          }
+        }
+      }
+    },
+    "Leave the story?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter l’histoire ?"
+          }
+        }
+      }
+    },
+    "Less": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moins"
+          }
+        }
+      }
+    },
+    "Lesson %@ · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "Lesson %@ · %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon %1$@ · %2$lld"
+          }
+        }
+      }
+    },
+    "Lesson %lld · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon %1$lld · %2$@"
+          }
+        }
+      }
+    },
+    "Lesson %lld · %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon %1$lld · %2$lld"
+          }
+        }
+      }
+    },
+    "Lesson complete!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon terminée !"
+          }
+        }
+      }
+    },
+    "Lessons are short on purpose. I’ll fit them around your day, not the other way round.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les leçons sont courtes exprès. Je les cale sur ta journée, pas l’inverse."
+          }
+        }
+      }
+    },
+    "Lessons offline": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçons hors ligne"
+          }
+        }
+      }
+    },
+    "Let’s go": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allons-y"
+          }
+        }
+      }
+    },
+    "Let’s start": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est parti"
+          }
+        }
+      }
+    },
+    "Lightning fast!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rapide comme l’éclair !"
+          }
+        }
+      }
+    },
+    "Lightning round": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tour éclair"
+          }
+        }
+      }
+    },
+    "Listen, then say it out loud": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écoute, puis dis-le à voix haute"
+          }
+        }
+      }
+    },
+    "Listening": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écoute"
+          }
+        }
+      }
+    },
+    "Listening, speaking, building sentences, tracing characters: no two minutes look the same.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écouter, parler, construire des phrases, tracer des caractères : aucune minute ne ressemble à une autre."
+          }
+        }
+      }
+    },
+    "Loading prices…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chargement des prix…"
+          }
+        }
+      }
+    },
+    "Locked. Finish the current lesson first.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verrouillée. Termine d’abord la leçon en cours."
+          }
+        }
+      }
+    },
+    "Locked. Finish the earlier chapters first.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verrouillé. Termine d’abord les chapitres précédents."
+          }
+        }
+      }
+    },
+    "Lunch": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midi"
+          }
+        }
+      }
+    },
+    "Make it official": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rends ça officiel"
+          }
+        }
+      }
+    },
+    "Manage subscription": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gérer l’abonnement"
+          }
+        }
+      }
+    },
+    "Map: Mandarin is spoken and official from New York to Beijing and Singapore": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte : le mandarin est parlé et officiel de New York à Pékin et Singapour"
+          }
+        }
+      }
+    },
+    "Mastered": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maîtrisé"
+          }
+        }
+      }
+    },
+    "Match": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associe"
+          }
+        }
+      }
+    },
+    "Matched!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé !"
+          }
+        }
+      }
+    },
+    "Maybe later": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus tard"
+          }
+        }
+      }
+    },
+    "Meet a new word": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Découvre un nouveau mot"
+          }
+        }
+      }
+    },
+    "Memory of steel!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mémoire d’acier !"
+          }
+        }
+      }
+    },
+    "Micabo": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Micabo"
+          }
+        }
+      }
+    },
+    "Micabo %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Micabo %@"
+          }
+        }
+      }
+    },
+    "Micabo %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Micabo %lld"
+          }
+        }
+      }
+    },
+    "Micabo Premium": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Micabo Premium"
+          }
+        }
+      }
+    },
+    "Micabo plan": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Programme Micabo"
+          }
+        }
+      }
+    },
+    "Mika says…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mika dit…"
+          }
+        }
+      }
+    },
+    "Mika’s note · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mot de Mika · %@"
+          }
+        }
+      }
+    },
+    "Mika’s note · %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mot de Mika · %lld"
+          }
+        }
+      }
+    },
+    "Millions are learning it. Now it’s your turn.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des millions de gens l’apprennent. À ton tour."
+          }
+        }
+      }
+    },
+    "More": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus"
+          }
+        }
+      }
+    },
+    "More languages soon": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "D’autres langues bientôt"
+          }
+        }
+      }
+    },
+    "More native speakers than any other language on Earth.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus de locuteurs natifs que toute autre langue au monde."
+          }
+        }
+      }
+    },
+    "Morning": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matin"
+          }
+        }
+      }
+    },
+    "Nearly perfect!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presque parfait !"
+          }
+        }
+      }
+    },
+    "New": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau"
+          }
+        }
+      }
+    },
+    "New character": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau caractère"
+          }
+        }
+      }
+    },
+    "New phrase": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvelle phrase"
+          }
+        }
+      }
+    },
+    "New word": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau mot"
+          }
+        }
+      }
+    },
+    "Next": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suivant"
+          }
+        }
+      }
+    },
+    "Nice, %@. You already know what it takes to learn a new language.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bien, %@. Tu sais déjà ce que demande l’apprentissage d’une langue."
+          }
+        }
+      }
+    },
+    "Nice, %lld. You already know what it takes to learn a new language.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bien, %lld. Tu sais déjà ce que demande l’apprentissage d’une langue."
+          }
+        }
+      }
+    },
+    "Nicely traced!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Joli tracé !"
+          }
+        }
+      }
+    },
+    "No Premium subscription was found on this Apple account.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun abonnement Premium trouvé sur ce compte Apple."
+          }
+        }
+      }
+    },
+    "No connection. Check your network and try again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas de connexion. Vérifie ton réseau et réessaie."
+          }
+        }
+      }
+    },
+    "No mistakes. Nicely done.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune erreur. Bien joué."
+          }
+        }
+      }
+    },
+    "No new alphabet to learn first: pinyin uses letters you know, plus tone marks like ǐ and ǎ.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas de nouvel alphabet à apprendre : le pinyin utilise des lettres que tu connais, avec des marques de ton comme ǐ et ǎ."
+          }
+        }
+      }
+    },
+    "No time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas le temps"
+          }
+        }
+      }
+    },
+    "No walls of characters. You’ll learn a few words, use them, then add the next ones.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas de murs de caractères. Tu apprends quelques mots, tu les utilises, puis tu ajoutes les suivants."
+          }
+        }
+      }
+    },
+    "No weak words right now.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun mot fragile pour le moment."
+          }
+        }
+      }
+    },
+    "No, Chinese is my first": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non, le chinois est ma première"
+          }
+        }
+      }
+    },
+    "No: it means “%@”.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non : ça veut dire « %@ »."
+          }
+        }
+      }
+    },
+    "No: it means “%lld”.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non : ça veut dire « %lld »."
+          }
+        }
+      }
+    },
+    "Not now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas maintenant"
+          }
+        }
+      }
+    },
+    "Not quite": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas tout à fait"
+          }
+        }
+      }
+    },
+    "Not quite: it was “%@”.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas tout à fait : c’était « %@ »."
+          }
+        }
+      }
+    },
+    "Not quite: it was “%lld”.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas tout à fait : c’était « %lld »."
+          }
+        }
+      }
+    },
+    "Nothing to review right now. Enjoy the break.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien à réviser pour l’instant. Profite de la pause."
+          }
+        }
+      }
+    },
+    "Nothing yet": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien pour l’instant"
+          }
+        }
+      }
+    },
+    "Now say it, then tap again to compare": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dis-le, puis touche à nouveau pour comparer"
+          }
+        }
+      }
+    },
+    "Now, here’s how we’ll learn together": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voici comment on va apprendre ensemble"
+          }
+        }
+      }
+    },
+    "Numbers & food": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombres et nourriture"
+          }
+        }
+      }
+    },
+    "Nǐ zhēn bàng · You’re doing great": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nǐ zhēn bàng · Tu t’en sors super bien"
+          }
+        }
+      }
+    },
+    "Odd one out": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cherche l’intrus"
+          }
+        }
+      }
+    },
+    "Official in China, Taiwan and Singapore, and one of the 6 official languages of the United Nations.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue officielle en Chine, à Taïwan et à Singapour, et l’une des 6 langues officielles des Nations unies."
+          }
+        }
+      }
+    },
+    "On your own": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En solo"
+          }
+        }
+      }
+    },
+    "One gentle nudge a day. That’s it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un petit rappel par jour. C’est tout."
+          }
+        }
+      }
+    },
+    "One short lesson a day keeps you moving": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une courte leçon par jour pour avancer"
+          }
+        }
+      }
+    },
+    "One small step at a time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un petit pas à la fois"
+          }
+        }
+      }
+    },
+    "One word, four well-timed reviews": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un mot, quatre révisions au bon moment"
+          }
+        }
+      }
+    },
+    "Open the link we emailed you to confirm your address first.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre d’abord le lien reçu par e-mail pour confirmer ton adresse."
+          }
+        }
+      }
+    },
+    "Opens after lesson %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S’ouvre après la leçon %@"
+          }
+        }
+      }
+    },
+    "Opens after lesson %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S’ouvre après la leçon %lld"
+          }
+        }
+      }
+    },
+    "Opens this chapter": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre ce chapitre"
+          }
+        }
+      }
+    },
+    "Pair each word with its meaning": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associe chaque mot à son sens"
+          }
+        }
+      }
+    },
+    "Pair them as fast as you can": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associe-les le plus vite possible"
+          }
+        }
+      }
+    },
+    "Paired in %@ seconds without a single miss.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé en %@ secondes, sans la moindre erreur."
+          }
+        }
+      }
+    },
+    "Paired in %@ seconds, with %@ miss.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé en %1$@ secondes, avec %2$@ erreur."
+          }
+        }
+      }
+    },
+    "Paired in %@ seconds, with %@ misses.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé en %1$@ secondes, avec %2$@ erreurs."
+          }
+        }
+      }
+    },
+    "Paired in %@ seconds, with %lld miss.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé en %1$@ secondes, avec %2$lld erreur."
+          }
+        }
+      }
+    },
+    "Paired in %@ seconds, with %lld misses.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé en %1$@ secondes, avec %2$lld erreurs."
+          }
+        }
+      }
+    },
+    "Paired in %lld seconds without a single miss.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé en %lld secondes, sans la moindre erreur."
+          }
+        }
+      }
+    },
+    "Paired in %lld seconds, with %@ miss.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé en %1$lld secondes, avec %2$@ erreur."
+          }
+        }
+      }
+    },
+    "Paired in %lld seconds, with %@ misses.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé en %1$lld secondes, avec %2$@ erreurs."
+          }
+        }
+      }
+    },
+    "Paired in %lld seconds, with %lld miss.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé en %1$lld secondes, avec %2$lld erreur."
+          }
+        }
+      }
+    },
+    "Paired in %lld seconds, with %lld misses.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associé en %1$lld secondes, avec %2$lld erreurs."
+          }
+        }
+      }
+    },
+    "Password": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mot de passe"
+          }
+        }
+      }
+    },
+    "Perfect lesson!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon parfaite !"
+          }
+        }
+      }
+    },
+    "Perfect pairs!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paires parfaites !"
+          }
+        }
+      }
+    },
+    "Pick a time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir une heure"
+          }
+        }
+      }
+    },
+    "Pick as many as you like.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisis-en autant que tu veux."
+          }
+        }
+      }
+    },
+    "Pictures": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Images"
+          }
+        }
+      }
+    },
+    "Pinyin shows you how to say it": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le pinyin te montre comment prononcer"
+          }
+        }
+      }
+    },
+    "Play %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écouter %@"
+          }
+        }
+      }
+    },
+    "Play %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écouter %lld"
+          }
+        }
+      }
+    },
+    "Play audio": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écouter"
+          }
+        }
+      }
+    },
+    "Play slowly": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écouter lentement"
+          }
+        }
+      }
+    },
+    "Please wait a minute before asking for another link.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attends une minute avant de demander un nouveau lien."
+          }
+        }
+      }
+    },
+    "Practise anyway": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "M’entraîner"
+          }
+        }
+      }
+    },
+    "Practising": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En cours"
+          }
+        }
+      }
+    },
+    "Press and hold for 2 seconds": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appuie et maintiens 2 secondes"
+          }
+        }
+      }
+    },
+    "Preview: %@, %@ minutes to keep day 2 going? At %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu : %1$@, %2$@ minutes pour enchaîner sur le jour 2 ? À %3$@"
+          }
+        }
+      }
+    },
+    "Preview: %@, %@ minutes to keep day 2 going? At %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu : %1$@, %2$@ minutes pour enchaîner sur le jour 2 ? À %3$lld"
+          }
+        }
+      }
+    },
+    "Preview: %@, %lld minutes to keep day 2 going? At %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu : %1$@, %2$lld minutes pour enchaîner sur le jour 2 ? À %3$@"
+          }
+        }
+      }
+    },
+    "Preview: %@, %lld minutes to keep day 2 going? At %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu : %1$@, %2$lld minutes pour enchaîner sur le jour 2 ? À %3$lld"
+          }
+        }
+      }
+    },
+    "Preview: %lld, %@ minutes to keep day 2 going? At %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu : %1$lld, %2$@ minutes pour enchaîner sur le jour 2 ? À %3$@"
+          }
+        }
+      }
+    },
+    "Preview: %lld, %@ minutes to keep day 2 going? At %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu : %1$lld, %2$@ minutes pour enchaîner sur le jour 2 ? À %3$lld"
+          }
+        }
+      }
+    },
+    "Preview: %lld, %lld minutes to keep day 2 going? At %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu : %1$lld, %2$lld minutes pour enchaîner sur le jour 2 ? À %3$@"
+          }
+        }
+      }
+    },
+    "Preview: %lld, %lld minutes to keep day 2 going? At %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu : %1$lld, %2$lld minutes pour enchaîner sur le jour 2 ? À %3$lld"
+          }
+        }
+      }
+    },
+    "Prices could not be loaded. Check your connection.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de charger les prix. Vérifie ta connexion."
+          }
+        }
+      }
+    },
+    "Profile": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profil"
+          }
+        }
+      }
+    },
+    "Progress": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progression"
+          }
+        }
+      }
+    },
+    "Pronunciation and tones": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prononciation et tons"
+          }
+        }
+      }
+    },
+    "Quit %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter %@"
+          }
+        }
+      }
+    },
+    "Quit %@?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter %@ ?"
+          }
+        }
+      }
+    },
+    "Quit %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter %lld"
+          }
+        }
+      }
+    },
+    "Quit %lld?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter %lld ?"
+          }
+        }
+      }
+    },
+    "Read · tap to read again": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lue · touche pour la relire"
+          }
+        }
+      }
+    },
+    "Reading & writing": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire et écrire"
+          }
+        }
+      }
+    },
+    "Reading your answers": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lecture de tes réponses"
+          }
+        }
+      }
+    },
+    "Real audio every lesson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De vrais audios à chaque leçon"
+          }
+        }
+      }
+    },
+    "Recognise and trace characters": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnaître et tracer les caractères"
+          }
+        }
+      }
+    },
+    "Regular": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Régulier"
+          }
+        }
+      }
+    },
+    "Reminder time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heure du rappel"
+          }
+        }
+      }
+    },
+    "Reminders": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rappels"
+          }
+        }
+      }
+    },
+    "Remove from saved": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retirer des enregistrés"
+          }
+        }
+      }
+    },
+    "Replay": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rejouer"
+          }
+        }
+      }
+    },
+    "Restart": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recommencer"
+          }
+        }
+      }
+    },
+    "Restart onboarding": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recommencer l’introduction"
+          }
+        }
+      }
+    },
+    "Restart onboarding?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recommencer l’introduction ?"
+          }
+        }
+      }
+    },
+    "Restore": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurer"
+          }
+        }
+      }
+    },
+    "Review": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Révision"
+          }
+        }
+      }
+    },
+    "Review done!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Révision terminée !"
+          }
+        }
+      }
+    },
+    "Reviews": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Révisions"
+          }
+        }
+      }
+    },
+    "Reviews on day 1, 3, 7 and 16": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Révisions aux jours 1, 3, 7 et 16"
+          }
+        }
+      }
+    },
+    "Rising": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Montant"
+          }
+        }
+      }
+    },
+    "Same sound, different pitch.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Même son, hauteur différente."
+          }
+        }
+      }
+    },
+    "Save word": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer le mot"
+          }
+        }
+      }
+    },
+    "Save your progress": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegarde ta progression"
+          }
+        }
+      }
+    },
+    "Saved": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrés"
+          }
+        }
+      }
+    },
+    "Say it in Chinese": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dis-le en chinois"
+          }
+        }
+      }
+    },
+    "Scheduling smart reviews": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planification des révisions intelligentes"
+          }
+        }
+      }
+    },
+    "See my first 30 days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir mes 30 premiers jours"
+          }
+        }
+      }
+    },
+    "See my plan": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir mon programme"
+          }
+        }
+      }
+    },
+    "Serious": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sérieux"
+          }
+        }
+      }
+    },
+    "Setting your daily rhythm": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglage de ton rythme quotidien"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages"
+          }
+        }
+      }
+    },
+    "Show guide": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher le guide"
+          }
+        }
+      }
+    },
+    "Show me": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Montre-moi"
+          }
+        }
+      }
+    },
+    "Show the translation": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher la traduction"
+          }
+        }
+      }
+    },
+    "Shows all chapters": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Affiche tous les chapitres"
+          }
+        }
+      }
+    },
+    "Sign in": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se connecter"
+          }
+        }
+      }
+    },
+    "Sign in or create an account": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se connecter ou créer un compte"
+          }
+        }
+      }
+    },
+    "Sign in to find your progress and your streak.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecte-toi pour retrouver ta progression et ta série."
+          }
+        }
+      }
+    },
+    "Sign in to keep your lessons and your streak on every device.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecte-toi pour garder tes leçons et ta série sur tous tes appareils."
+          }
+        }
+      }
+    },
+    "Sign out": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se déconnecter"
+          }
+        }
+      }
+    },
+    "Sign out?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se déconnecter ?"
+          }
+        }
+      }
+    },
+    "Signed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signé"
+          }
+        }
+      }
+    },
+    "Signed in as %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecté en tant que %@"
+          }
+        }
+      }
+    },
+    "Signed in as %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecté en tant que %lld"
+          }
+        }
+      }
+    },
+    "Singapore": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Singapour"
+          }
+        }
+      }
+    },
+    "Skip": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passer"
+          }
+        }
+      }
+    },
+    "Smart": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intelligentes"
+          }
+        }
+      }
+    },
+    "So close!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu y es presque !"
+          }
+        }
+      }
+    },
+    "Something went wrong on our side. Please try again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un problème est survenu de notre côté. Réessaie."
+          }
+        }
+      }
+    },
+    "Sound": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son"
+          }
+        }
+      }
+    },
+    "Source: Ethnologue": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source : Ethnologue"
+          }
+        }
+      }
+    },
+    "Source: United Nations": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source : Nations unies"
+          }
+        }
+      }
+    },
+    "Speak and write Chinese, 5 minutes a day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parle et écris le chinois, 5 minutes par jour"
+          }
+        }
+      }
+    },
+    "Speaking": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oral"
+          }
+        }
+      }
+    },
+    "Speed pairs": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paires éclair"
+          }
+        }
+      }
+    },
+    "Spoken and official worldwide": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parlée et officielle dans le monde"
+          }
+        }
+      }
+    },
+    "Spotted!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bien vu !"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Départ"
+          }
+        }
+      }
+    },
+    "Start lesson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commencer la leçon"
+          }
+        }
+      }
+    },
+    "Start review": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réviser"
+          }
+        }
+      }
+    },
+    "Start tracing": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracer"
+          }
+        }
+      }
+    },
+    "Start your streak today": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lance ta série aujourd’hui"
+          }
+        }
+      }
+    },
+    "Starting from zero": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je pars de zéro"
+          }
+        }
+      }
+    },
+    "Story read!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histoire lue !"
+          }
+        }
+      }
+    },
+    "Story · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histoire · %@"
+          }
+        }
+      }
+    },
+    "Story · %@ of %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histoire · %1$@ sur %2$@"
+          }
+        }
+      }
+    },
+    "Story · %@ of %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histoire · %1$@ sur %2$lld"
+          }
+        }
+      }
+    },
+    "Story · %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histoire · %lld"
+          }
+        }
+      }
+    },
+    "Story · %lld of %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histoire · %1$lld sur %2$@"
+          }
+        }
+      }
+    },
+    "Story · %lld of %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histoire · %1$lld sur %2$lld"
+          }
+        }
+      }
+    },
+    "Strong": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solides"
+          }
+        }
+      }
+    },
+    "Tap the bookmark on a word to save it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touche le signet d’un mot pour l’enregistrer."
+          }
+        }
+      }
+    },
+    "Tap to listen": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touche pour écouter"
+          }
+        }
+      }
+    },
+    "Tap what you hear": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touche ce que tu entends"
+          }
+        }
+      }
+    },
+    "Tap “Show me” to watch the order, then try again. The orange stroke is the one to draw next.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touche « Montre-moi » pour voir l’ordre, puis réessaie. Le trait orange est le prochain à tracer."
+          }
+        }
+      }
+    },
+    "Test what you learned in this chapter": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teste ce que tu as appris dans ce chapitre"
+          }
+        }
+      }
+    },
+    "That does not look like an email address.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ça ne ressemble pas à une adresse e-mail."
+          }
+        }
+      }
+    },
+    "That email or password is not right.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-mail ou mot de passe incorrect."
+          }
+        }
+      }
+    },
+    "That link has expired or was already used. Ask for a new one.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce lien a expiré ou a déjà été utilisé. Demandes-en un nouveau."
+          }
+        }
+      }
+    },
+    "That’s it!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est ça !"
+          }
+        }
+      }
+    },
+    "That’s normal. Micabo brings words back right before you forget them.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est normal. Micabo te ramène les mots juste avant que tu les oublies."
+          }
+        }
+      }
+    },
+    "The App Store could not verify this purchase.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’App Store n’a pas pu vérifier cet achat."
+          }
+        }
+      }
+    },
+    "The account could not be deleted. Please try again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de supprimer le compte. Réessaie."
+          }
+        }
+      }
+    },
+    "The missing word was %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mot manquant était %@."
+          }
+        }
+      }
+    },
+    "The missing word was %lld.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mot manquant était %lld."
+          }
+        }
+      }
+    },
+    "The ones you missed will come back sooner, until they stick.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ceux que tu as ratés reviendront plus tôt, jusqu’à ce qu’ils rentrent."
+          }
+        }
+      }
+    },
+    "The purchase did not go through.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’achat n’a pas abouti."
+          }
+        }
+      }
+    },
+    "The purchase did not go through. You have not been charged.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’achat n’a pas abouti. Rien ne t’a été débité."
+          }
+        }
+      }
+    },
+    "The server answered with an error (%@).": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le serveur a répondu par une erreur (%@)."
+          }
+        }
+      }
+    },
+    "The server answered with an error (%lld).": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le serveur a répondu par une erreur (%lld)."
+          }
+        }
+      }
+    },
+    "Then let’s keep it lively, %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alors on va rendre ça vivant, %@"
+          }
+        }
+      }
+    },
+    "Then let’s keep it lively, %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alors on va rendre ça vivant, %lld"
+          }
+        }
+      }
+    },
+    "These words need a little more time. They will be back tomorrow, and so will you.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ces mots demandent encore un peu de temps. Ils reviendront demain, et toi aussi."
+          }
+        }
+      }
+    },
+    "This permanently deletes your Micabo account and everything saved to it. It cannot be undone.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton compte Micabo et tout ce qui y est enregistré seront supprimés définitivement. Cette action est irréversible."
+          }
+        }
+      }
+    },
+    "This plan is not available right now.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette offre n’est pas disponible pour le moment."
+          }
+        }
+      }
+    },
+    "This way of signing in is not available right now.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce mode de connexion n’est pas disponible pour le moment."
+          }
+        }
+      }
+    },
+    "Three": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trois"
+          }
+        }
+      }
+    },
+    "Time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heure"
+          }
+        }
+      }
+    },
+    "Today": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aujourd’hui"
+          }
+        }
+      }
+    },
+    "Tone %@, %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton %1$@, %2$@"
+          }
+        }
+      }
+    },
+    "Tone %@, %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton %1$@, %2$lld"
+          }
+        }
+      }
+    },
+    "Tone %@: %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton %1$@ : %2$@."
+          }
+        }
+      }
+    },
+    "Tone %@: %lld.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton %1$@ : %2$lld."
+          }
+        }
+      }
+    },
+    "Tone %lld, %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton %1$lld, %2$@"
+          }
+        }
+      }
+    },
+    "Tone %lld, %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton %1$lld, %2$lld"
+          }
+        }
+      }
+    },
+    "Tone %lld: %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton %1$lld : %2$@."
+          }
+        }
+      }
+    },
+    "Tone %lld: %lld.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton %1$lld : %2$lld."
+          }
+        }
+      }
+    },
+    "Tones": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tons"
+          }
+        }
+      }
+    },
+    "Tones in every lesson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des tons à chaque leçon"
+          }
+        }
+      }
+    },
+    "Trace %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trace %@"
+          }
+        }
+      }
+    },
+    "Trace %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trace %lld"
+          }
+        }
+      }
+    },
+    "Trace every character you learn": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trace chaque caractère que tu apprends"
+          }
+        }
+      }
+    },
+    "Trace the strokes": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trace les traits"
+          }
+        }
+      }
+    },
+    "Trace your first character": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trace ton premier caractère"
+          }
+        }
+      }
+    },
+    "Tracing area for %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zone de tracé pour %@"
+          }
+        }
+      }
+    },
+    "Tracing area for %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zone de tracé pour %lld"
+          }
+        }
+      }
+    },
+    "Tracing every lesson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du tracé à chaque leçon"
+          }
+        }
+      }
+    },
+    "Travel": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voyage"
+          }
+        }
+      }
+    },
+    "True": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrai"
+          }
+        }
+      }
+    },
+    "True or false?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrai ou faux ?"
+          }
+        }
+      }
+    },
+    "Try %@ free": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Essaie %@ gratuitement"
+          }
+        }
+      }
+    },
+    "Try %lld free": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Essaie %lld gratuitement"
+          }
+        }
+      }
+    },
+    "Two": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deux"
+          }
+        }
+      }
+    },
+    "Two characters make a word": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deux caractères forment un mot"
+          }
+        }
+      }
+    },
+    "Tài bàng le · Chapter %@ · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tài bàng le · Chapitre %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "Tài bàng le · Chapter %@ · %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tài bàng le · Chapitre %1$@ · %2$lld"
+          }
+        }
+      }
+    },
+    "Tài bàng le · Chapter %lld · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tài bàng le · Chapitre %1$lld · %2$@"
+          }
+        }
+      }
+    },
+    "Tài bàng le · Chapter %lld · %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tài bàng le · Chapitre %1$lld · %2$lld"
+          }
+        }
+      }
+    },
+    "UN · New York": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ONU · New York"
+          }
+        }
+      }
+    },
+    "Understanding": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprendre"
+          }
+        }
+      }
+    },
+    "Undo": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
+          }
+        }
+      }
+    },
+    "Unlimited reviews and checkpoints": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Révisions et bilans illimités"
+          }
+        }
+      }
+    },
+    "Unlock every chapter, at your pace": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Débloque tous les chapitres, à ton rythme"
+          }
+        }
+      }
+    },
+    "Up next · Chapter %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À suivre · Chapitre %@"
+          }
+        }
+      }
+    },
+    "Up next · Chapter %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À suivre · Chapitre %lld"
+          }
+        }
+      }
+    },
+    "We sent a link to %@. Open it on this iPhone to sign in.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On a envoyé un lien à %@. Ouvre-le sur cet iPhone pour te connecter."
+          }
+        }
+      }
+    },
+    "We sent a link to %lld. Open it on this iPhone to sign in.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On a envoyé un lien à %lld. Ouvre-le sur cet iPhone pour te connecter."
+          }
+        }
+      }
+    },
+    "Weak": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fragiles"
+          }
+        }
+      }
+    },
+    "Week %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semaine %@"
+          }
+        }
+      }
+    },
+    "Week %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semaine %lld"
+          }
+        }
+      }
+    },
+    "Week 1 · Now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semaine 1 · Maintenant"
+          }
+        }
+      }
+    },
+    "Week 2": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semaine 2"
+          }
+        }
+      }
+    },
+    "Week 3": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semaine 3"
+          }
+        }
+      }
+    },
+    "Week 4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semaine 4"
+          }
+        }
+      }
+    },
+    "Weekly": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hebdomadaire"
+          }
+        }
+      }
+    },
+    "Welcome back!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bon retour !"
+          }
+        }
+      }
+    },
+    "Welcome, %@!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenue, %@ !"
+          }
+        }
+      }
+    },
+    "Welcome, %lld!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenue, %lld !"
+          }
+        }
+      }
+    },
+    "We’ll shape your lessons around it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On adaptera tes leçons en fonction."
+          }
+        }
+      }
+    },
+    "We’ll suggest a quick placement test": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On te proposera un court test de niveau"
+          }
+        }
+      }
+    },
+    "We’ll use it to personalise your plan.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On s’en servira pour personnaliser ton programme."
+          }
+        }
+      }
+    },
+    "What do you answer?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Que réponds-tu ?"
+          }
+        }
+      }
+    },
+    "What got in the way?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qu’est-ce qui a coincé ?"
+          }
+        }
+      }
+    },
+    "What matters most to you?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qu’est-ce qui compte le plus pour toi ?"
+          }
+        }
+      }
+    },
+    "What should we call you?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment veux-tu qu’on t’appelle ?"
+          }
+        }
+      }
+    },
+    "What was the question?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quelle était la question ?"
+          }
+        }
+      }
+    },
+    "What you remember": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce que tu retiens"
+          }
+        }
+      }
+    },
+    "When should we remind you?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quand veux-tu ton rappel ?"
+          }
+        }
+      }
+    },
+    "Which one does not belong?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lequel n’a rien à faire là ?"
+          }
+        }
+      }
+    },
+    "Which one means “person”?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lequel veut dire « personne » ?"
+          }
+        }
+      }
+    },
+    "Which picture is it?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quelle est la bonne image ?"
+          }
+        }
+      }
+    },
+    "Which tone do you hear?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quel ton entends-tu ?"
+          }
+        }
+      }
+    },
+    "Which two pieces make it?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quels deux éléments le composent ?"
+          }
+        }
+      }
+    },
+    "Why are you learning Chinese, %@?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourquoi apprends-tu le chinois, %@ ?"
+          }
+        }
+      }
+    },
+    "Why are you learning Chinese, %lld?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourquoi apprends-tu le chinois, %lld ?"
+          }
+        }
+      }
+    },
+    "Why most people forget, and how you won’t": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourquoi on oublie, et comment toi, tu n’oublieras pas"
+          }
+        }
+      }
+    },
+    "With %@ minutes a day, %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec %1$@ minutes par jour, %2$@"
+          }
+        }
+      }
+    },
+    "With %@ minutes a day, %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec %1$@ minutes par jour, %2$lld"
+          }
+        }
+      }
+    },
+    "With %lld minutes a day, %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec %1$lld minutes par jour, %2$@"
+          }
+        }
+      }
+    },
+    "With %lld minutes a day, %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec %1$lld minutes par jour, %2$lld"
+          }
+        }
+      }
+    },
+    "With Micabo": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec Micabo"
+          }
+        }
+      }
+    },
+    "Without an account, your progress stays on this iPhone only.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sans compte, ta progression reste uniquement sur cet iPhone."
+          }
+        }
+      }
+    },
+    "Word by word: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mot à mot : %@"
+          }
+        }
+      }
+    },
+    "Word by word: %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mot à mot : %lld"
+          }
+        }
+      }
+    },
+    "Words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mots"
+          }
+        }
+      }
+    },
+    "Words & sentences": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mots et phrases"
+          }
+        }
+      }
+    },
+    "Words learned": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mots appris"
+          }
+        }
+      }
+    },
+    "Words learned over the last 4 weeks: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mots appris ces 4 dernières semaines : %@"
+          }
+        }
+      }
+    },
+    "Words learned over the last 4 weeks: %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mots appris ces 4 dernières semaines : %lld"
+          }
+        }
+      }
+    },
+    "Work": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Travail"
+          }
+        }
+      }
+    },
+    "Write": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écriture"
+          }
+        }
+      }
+    },
+    "Writing": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écriture"
+          }
+        }
+      }
+    },
+    "Yearly": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuel"
+          }
+        }
+      }
+    },
+    "Yes, and I speak it now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oui, et je la parle aujourd’hui"
+          }
+        }
+      }
+    },
+    "Yes, but I stopped": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oui, mais j’ai arrêté"
+          }
+        }
+      }
+    },
+    "You can change this anytime.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu pourras changer ça à tout moment."
+          }
+        }
+      }
+    },
+    "You got there": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu as réussi"
+          }
+        }
+      }
+    },
+    "You got there. These words will come back in Review.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu as réussi. Ces mots reviendront dans Révision."
+          }
+        }
+      }
+    },
+    "You just learned": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu viens d’apprendre"
+          }
+        }
+      }
+    },
+    "You just read pinyin, heard the four tones and wrote your first character.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu viens de lire du pinyin, d’entendre les quatre tons et d’écrire ton premier caractère."
+          }
+        }
+      }
+    },
+    "You need %@% to pass. Replay the lessons you found hard, then come back: you are nearly there.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il te faut %@ % pour réussir. Refais les leçons qui t’ont posé problème, puis reviens : tu y es presque."
+          }
+        }
+      }
+    },
+    "You need %@%% to pass. Replay the lessons you found hard, then come back: you are nearly there.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il te faut %@ %% pour réussir. Refais les leçons qui t’ont posé problème, puis reviens : tu y es presque."
+          }
+        }
+      }
+    },
+    "You need %lld% to pass. Replay the lessons you found hard, then come back: you are nearly there.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il te faut %lld % pour réussir. Refais les leçons qui t’ont posé problème, puis reviens : tu y es presque."
+          }
+        }
+      }
+    },
+    "You need %lld%% to pass. Replay the lessons you found hard, then come back: you are nearly there.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il te faut %lld %% pour réussir. Refais les leçons qui t’ont posé problème, puis reviens : tu y es presque."
+          }
+        }
+      }
+    },
+    "You read it all!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu as tout lu !"
+          }
+        }
+      }
+    },
+    "You said: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu as dit : %@"
+          }
+        }
+      }
+    },
+    "You said: %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu as dit : %lld"
+          }
+        }
+      }
+    },
+    "Your brain drops what it doesn’t reuse. So I’ll bring each word back just before it slips away.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton cerveau lâche ce qu’il ne réutilise pas. Je te ramène donc chaque mot juste avant qu’il ne s’échappe."
+          }
+        }
+      }
+    },
+    "Your characters": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tes caractères"
+          }
+        }
+      }
+    },
+    "Your journey to day 30": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton parcours jusqu’au jour 30"
+          }
+        }
+      }
+    },
+    "Your progress is saved to your account and follows you to a new iPhone.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta progression est enregistrée sur ton compte et te suit sur un nouvel iPhone."
+          }
+        }
+      }
+    },
+    "Your progress is saved to your account.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta progression est enregistrée sur ton compte."
+          }
+        }
+      }
+    },
+    "Your progress stays on this iPhone and on your account.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta progression reste sur cet iPhone et sur ton compte."
+          }
+        }
+      }
+    },
+    "Your purchase is waiting for approval. Premium will open as soon as it is confirmed.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton achat est en attente d’approbation. Premium s’activera dès qu’il sera confirmé."
+          }
+        }
+      }
+    },
+    "Your session has ended. Please sign in again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta session a expiré. Reconnecte-toi."
+          }
+        }
+      }
+    },
+    "You’ll lose your progress in %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu perdras ta progression dans %@."
+          }
+        }
+      }
+    },
+    "You’ll lose your progress in %lld.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu perdras ta progression dans %lld."
+          }
+        }
+      }
+    },
+    "You’ll see it again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu le reverras."
+          }
+        }
+      }
+    },
+    "Zhēn búcuò · Your first lines of real Chinese": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zhēn búcuò · Tes premières lignes de vrai chinois"
+          }
+        }
+      }
+    },
+    "Zài lái yí cì · One more try": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zài lái yí cì · Encore un essai"
+          }
+        }
+      }
+    },
+    "[Terms](https://micabo.app/terms) · [Privacy Policy](https://micabo.app/privacy)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Conditions](https://micabo.app/terms) · [Confidentialité](https://micabo.app/privacy)"
+          }
+        }
+      }
+    },
+    "characters": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "caractères"
+          }
+        }
+      }
+    },
+    "correct": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "justes"
+          }
+        }
+      }
+    },
+    "day streak": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jours d’affilée"
+          }
+        }
+      }
+    },
+    "friend": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "toi"
+          }
+        }
+      }
+    },
+    "hello": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bonjour"
+          }
+        }
+      }
+    },
+    "hemp": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chanvre"
+          }
+        }
+      }
+    },
+    "horse": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cheval"
+          }
+        }
+      }
+    },
+    "learn, forget, repeat": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "apprendre, oublier, recommencer"
+          }
+        }
+      }
+    },
+    "means": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "veut dire"
+          }
+        }
+      }
+    },
+    "micabo": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "micabo"
+          }
+        }
+      }
+    },
+    "mother": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mère"
+          }
+        }
+      }
+    },
+    "neutral tone · light and short": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ton neutre · léger et bref"
+          }
+        }
+      }
+    },
+    "new items": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nouveautés"
+          }
+        }
+      }
+    },
+    "nǐ hǎo! · hello": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nǐ hǎo! · bonjour"
+          }
+        }
+      }
+    },
+    "nǐ xué zhōngwén ma? · are you learning Chinese?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nǐ xué zhōngwén ma? · tu apprends le chinois ?"
+          }
+        }
+      }
+    },
+    "or": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ou"
+          }
+        }
+      }
+    },
+    "people speak Mandarin": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "personnes parlent mandarin"
+          }
+        }
+      }
+    },
+    "points": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "points"
+          }
+        }
+      }
+    },
+    "questions": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "questions"
+          }
+        }
+      }
+    },
+    "reviews at the right time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "révisions au bon moment"
+          }
+        }
+      }
+    },
+    "score": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "score"
+          }
+        }
+      }
+    },
+    "sentences": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "phrases"
+          }
+        }
+      }
+    },
+    "starts now, %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "c’est parti, %@."
+          }
+        }
+      }
+    },
+    "starts now, %lld.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "c’est parti, %lld."
+          }
+        }
+      }
+    },
+    "this checkpoint": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ce bilan"
+          }
+        }
+      }
+    },
+    "this lesson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cette leçon"
+          }
+        }
+      }
+    },
+    "this review": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cette révision"
+          }
+        }
+      }
+    },
+    "to scold": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gronder"
+          }
+        }
+      }
+    },
+    "tones heard": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tons entendus"
+          }
+        }
+      }
+    },
+    "words read": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mots lus"
+          }
+        }
+      }
+    },
+    "written": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "écrit"
+          }
+        }
+      }
+    },
+    "wǒ yě xué! · me too!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wǒ yě xué! · moi aussi !"
+          }
+        }
+      }
+    },
+    "· back in Review": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· de retour en Révision"
+          }
+        }
+      }
+    },
+    "“%@”": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "« %@ »"
+          }
+        }
+      }
+    },
+    "“%lld”": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "« %lld »"
+          }
+        }
+      }
+    },
+    "人 rén · person · 2 strokes": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人 rén · personne · 2 traits"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

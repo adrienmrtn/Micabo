@@ -71,9 +71,9 @@ struct WelcomeNameStep: View {
     var body: some View {
         MikaMoment(
             mood: .happy,
-            title: "Welcome, \(model.displayName)!",
-            message: "I’m Mika. I’ll be with you from your first word to your first real conversation.",
-            cta: "Let’s go",
+            title: String(localized: "Welcome, \(model.displayName)!"),
+            message: String(localized: "I’m Mika. I’ll be with you from your first word to your first real conversation."),
+            cta: String(localized: "Let’s go"),
             action: { flow.next() }
         ) {
             Text("A few quick questions, then your plan.")
@@ -103,31 +103,31 @@ struct BlockerReplyStep: View {
         switch flow.blockers.min() ?? 1 {
         case 0:
             return Reply(
-                said: "No time",
-                title: "Five minutes is enough, \(name)",
-                message: "Lessons are short on purpose. I’ll fit them around your day, not the other way round.",
-                highlight: "One short lesson a day keeps you moving"
+                said: String(localized: "No time"),
+                title: String(localized: "Five minutes is enough, \(name)"),
+                message: String(localized: "Lessons are short on purpose. I’ll fit them around your day, not the other way round."),
+                highlight: String(localized: "One short lesson a day keeps you moving")
             )
         case 2:
             return Reply(
-                said: "It felt too hard",
-                title: "One small step at a time",
-                message: "No walls of characters. You’ll learn a few words, use them, then add the next ones.",
-                highlight: "A few new words per lesson, never more"
+                said: String(localized: "It felt too hard"),
+                title: String(localized: "One small step at a time"),
+                message: String(localized: "No walls of characters. You’ll learn a few words, use them, then add the next ones."),
+                highlight: String(localized: "A few new words per lesson, never more")
             )
         case 3:
             return Reply(
-                said: "I got bored",
-                title: "Then let’s keep it lively, \(name)",
-                message: "Listening, speaking, building sentences, tracing characters: no two minutes look the same.",
-                highlight: "Four kinds of exercises in every lesson"
+                said: String(localized: "I got bored"),
+                title: String(localized: "Then let’s keep it lively, \(name)"),
+                message: String(localized: "Listening, speaking, building sentences, tracing characters: no two minutes look the same."),
+                highlight: String(localized: "Four kinds of exercises in every lesson")
             )
         default:
             return Reply(
-                said: "I forgot everything",
-                title: "Forgetting is normal, \(name)",
-                message: "Your brain drops what it doesn’t reuse. So I’ll bring each word back just before it slips away.",
-                highlight: "One word, four well-timed reviews"
+                said: String(localized: "I forgot everything"),
+                title: String(localized: "Forgetting is normal, \(name)"),
+                message: String(localized: "Your brain drops what it doesn’t reuse. So I’ll bring each word back just before it slips away."),
+                highlight: String(localized: "One word, four well-timed reviews")
             )
         }
     }
@@ -140,10 +140,10 @@ struct BlockerReplyStep: View {
         let current = reply
         return MikaMoment(
             mood: .wink,
-            chip: "You said: \(current.said)",
+            chip: String(localized: "You said: \(current.said)"),
             title: current.title,
             message: current.message,
-            cta: "Good to know",
+            cta: String(localized: "Good to know"),
             action: { flow.next() }
         ) {
             VStack(alignment: .leading, spacing: 12) {
@@ -186,9 +186,9 @@ struct HowWeWorkStep: View {
     var body: some View {
         MikaMoment(
             mood: .happy,
-            title: "Now, here’s how we’ll learn together",
-            message: "Chinese in 60 seconds: the few ideas that make everything else easier.",
-            cta: "Show me",
+            title: String(localized: "Now, here’s how we’ll learn together"),
+            message: String(localized: "Chinese in 60 seconds: the few ideas that make everything else easier."),
+            cta: String(localized: "Show me"),
             action: { flow.next() }
         ) {
             EmptyView()
@@ -206,15 +206,15 @@ struct GoodJobStep: View {
     var body: some View {
         MikaMoment(
             mood: .bravo,
-            title: "Good job, \(model.displayName)!",
-            message: "You just read pinyin, heard the four tones and wrote your first character.",
-            cta: "Build my plan",
+            title: String(localized: "Good job, \(model.displayName)!"),
+            message: String(localized: "You just read pinyin, heard the four tones and wrote your first character."),
+            cta: String(localized: "Build my plan"),
             action: { flow.next() }
         ) {
             HStack(spacing: 10) {
-                stat(value: "2", label: "words read", fill: .miBlueSoft, hanzi: false)
-                stat(value: "4", label: "tones heard", fill: .miYellowSoft, hanzi: false)
-                stat(value: "人", label: "written", fill: .miGreenSoft, hanzi: true)
+                stat(value: "2", label: String(localized: "words read"), fill: .miBlueSoft, hanzi: false)
+                stat(value: "4", label: String(localized: "tones heard"), fill: .miYellowSoft, hanzi: false)
+                stat(value: "人", label: String(localized: "written"), fill: .miGreenSoft, hanzi: true)
             }
         }
         .onAppear { Haptics.success() }

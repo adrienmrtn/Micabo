@@ -17,18 +17,18 @@ struct LessonCompleteView: View {
     }
 
     private var title: String {
-        guard total > 0 else { return "Lesson complete!" }
+        guard total > 0 else { return String(localized: "Lesson complete!") }
         switch stars {
-        case 3: return "Perfect lesson!"
-        case 2: return "Great work!"
-        default: return "Lesson complete!"
+        case 3: return String(localized: "Perfect lesson!")
+        case 2: return String(localized: "Great work!")
+        default: return String(localized: "Lesson complete!")
         }
     }
 
     private var streakText: String {
         let days = model.streak
-        if days <= 1 { return "Day one of your streak. Come back tomorrow to make it two." }
-        return "\(days) days in a row. Come back tomorrow to keep the flame alive."
+        if days <= 1 { return String(localized: "Day one of your streak. Come back tomorrow to make it two.") }
+        return String(localized: "\(days) days in a row. Come back tomorrow to keep the flame alive.")
     }
 
     var body: some View {
@@ -40,7 +40,7 @@ struct LessonCompleteView: View {
                     stars: stars,
                     title: title,
                     hanzi: "你真棒！",
-                    subtitle: "Nǐ zhēn bàng · You’re doing great"
+                    subtitle: String(localized: "Nǐ zhēn bàng · You’re doing great")
                 ) {
                     Mika(mood: .bravo, width: 150)
                         .appearPop(delay: 0.05)
@@ -48,9 +48,9 @@ struct LessonCompleteView: View {
 
                 VStack(spacing: 0) {
                     HStack(spacing: 10) {
-                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: earned, prefix: "+", label: "points", delay: 0.45)
-                        RewardTile(symbol: "flame.fill", tint: .miOrange, fill: .miOrangeSoft, value: model.streak, label: "day streak", delay: 0.55)
-                        RewardTile(symbol: "book.closed.fill", tint: .miGreen, fill: .miGreenSoft, value: words.count, label: lesson.isCharacters ? "characters" : "new items", delay: 0.65)
+                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: earned, prefix: "+", label: String(localized: "points"), delay: 0.45)
+                        RewardTile(symbol: "flame.fill", tint: .miOrange, fill: .miOrangeSoft, value: model.streak, label: String(localized: "day streak"), delay: 0.55)
+                        RewardTile(symbol: "book.closed.fill", tint: .miGreen, fill: .miGreenSoft, value: words.count, label: lesson.isCharacters ? String(localized: "characters") : String(localized: "new items"), delay: 0.65)
                     }
                     .padding(.top, 20)
 
@@ -59,7 +59,7 @@ struct LessonCompleteView: View {
                         .appearUp(delay: 0.75)
 
                     HStack {
-                        Eyebrow("You just learned")
+                        Eyebrow(String(localized: "You just learned"))
                         Spacer()
                     }
                     .padding(.top, 22)
@@ -107,7 +107,7 @@ struct LessonCompleteView: View {
         }
         .background(Color.white)
         .safeAreaInset(edge: .bottom, spacing: 0) {
-            PrimaryButton("Continue", action: onContinue)
+            PrimaryButton(String(localized: "Continue"), action: onContinue)
                 .padding(.horizontal, 24)
                 .padding(.top, 8)
                 .padding(.bottom, 12)
@@ -130,19 +130,19 @@ struct ReviewCompleteView: View {
     }
 
     private var title: String {
-        if total == 0 { return "All caught up!" }
+        if total == 0 { return String(localized: "All caught up!") }
         switch stars {
-        case 3: return "Memory of steel!"
-        case 2: return "Review done!"
-        default: return "Good effort!"
+        case 3: return String(localized: "Memory of steel!")
+        case 2: return String(localized: "Review done!")
+        default: return String(localized: "Good effort!")
         }
     }
 
     private var message: String {
-        if total == 0 { return "Nothing to review right now. Enjoy the break." }
-        if correct == total { return "Every answer was right. These words will come back later and later." }
-        if correct * 2 >= total { return "The ones you missed will come back sooner, until they stick." }
-        return "These words need a little more time. They will be back tomorrow, and so will you."
+        if total == 0 { return String(localized: "Nothing to review right now. Enjoy the break.") }
+        if correct == total { return String(localized: "Every answer was right. These words will come back later and later.") }
+        if correct * 2 >= total { return String(localized: "The ones you missed will come back sooner, until they stick.") }
+        return String(localized: "These words need a little more time. They will be back tomorrow, and so will you.")
     }
 
     var body: some View {
@@ -154,7 +154,7 @@ struct ReviewCompleteView: View {
                     stars: total == 0 ? nil : stars,
                     title: title,
                     hanzi: "加油！",
-                    subtitle: "Jiāyóu · Keep it up"
+                    subtitle: String(localized: "Jiāyóu · Keep it up")
                 ) {
                     Mika(mood: stars >= 2 ? .bravo : .happy, width: 150)
                         .appearPop(delay: 0.05)
@@ -162,9 +162,9 @@ struct ReviewCompleteView: View {
 
                 VStack(spacing: 0) {
                     HStack(spacing: 10) {
-                        RewardTile(symbol: "checkmark", tint: .miGreen, fill: .miGreenSoft, value: correct, suffix: "/\(total)", label: "correct", delay: 0.45)
-                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: correct, prefix: "+", label: "points", delay: 0.55)
-                        RewardTile(symbol: "flame.fill", tint: .miOrange, fill: .miOrangeSoft, value: model.streak, label: "day streak", delay: 0.65)
+                        RewardTile(symbol: "checkmark", tint: .miGreen, fill: .miGreenSoft, value: correct, suffix: "/\(total)", label: String(localized: "correct"), delay: 0.45)
+                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: correct, prefix: "+", label: String(localized: "points"), delay: 0.55)
+                        RewardTile(symbol: "flame.fill", tint: .miOrange, fill: .miOrangeSoft, value: model.streak, label: String(localized: "day streak"), delay: 0.65)
                     }
                     .padding(.top, 20)
 
@@ -184,7 +184,7 @@ struct ReviewCompleteView: View {
         }
         .background(Color.white)
         .safeAreaInset(edge: .bottom, spacing: 0) {
-            PrimaryButton("Continue", action: onContinue)
+            PrimaryButton(String(localized: "Continue"), action: onContinue)
                 .padding(.horizontal, 24)
                 .padding(.top, 8)
                 .padding(.bottom, 12)
@@ -242,9 +242,9 @@ struct CheckpointView: View {
                         bottom: .miYellowPale,
                         foreground: .miInk,
                         rays: Color.miYellow.opacity(0.28),
-                        title: percent == 100 ? "Flawless checkpoint!" : "Checkpoint passed!",
+                        title: percent == 100 ? String(localized: "Flawless checkpoint!") : String(localized: "Checkpoint passed!"),
                         hanzi: "太棒了！",
-                        subtitle: "Tài bàng le · Chapter \(chapter.number) · \(chapter.title)"
+                        subtitle: String(localized: "Tài bàng le · Chapter \(chapter.number) · \(chapter.title)")
                     ) {
                         medal
                     }
@@ -254,9 +254,9 @@ struct CheckpointView: View {
                         bottom: .miBlueSoft,
                         foreground: .miInk,
                         festive: false,
-                        title: "So close!",
+                        title: String(localized: "So close!"),
                         hanzi: "再来一次！",
-                        subtitle: "Zài lái yí cì · One more try"
+                        subtitle: String(localized: "Zài lái yí cì · One more try")
                     ) {
                         Mika(mood: .thinking, width: 140)
                             .appearPop(delay: 0.05)
@@ -265,9 +265,9 @@ struct CheckpointView: View {
 
                 VStack(spacing: 0) {
                     HStack(spacing: 10) {
-                        RewardTile(symbol: "percent", tint: .miYellowDark, fill: .miYellowSoft, value: percent, suffix: "%", label: "score", delay: 0.45)
-                        RewardTile(symbol: "checkmark", tint: .miGreen, fill: .miGreenSoft, value: correct, suffix: "/\(results.count)", label: "correct", delay: 0.55)
-                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: passed ? 10 : 0, prefix: "+", label: "points", delay: 0.65)
+                        RewardTile(symbol: "percent", tint: .miYellowDark, fill: .miYellowSoft, value: percent, suffix: "%", label: String(localized: "score"), delay: 0.45)
+                        RewardTile(symbol: "checkmark", tint: .miGreen, fill: .miGreenSoft, value: correct, suffix: "/\(results.count)", label: String(localized: "correct"), delay: 0.55)
+                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: passed ? 10 : 0, prefix: "+", label: String(localized: "points"), delay: 0.65)
                     }
                     .padding(.top, 20)
 
@@ -276,7 +276,7 @@ struct CheckpointView: View {
                             symbol: "arrow.clockwise",
                             tint: .miBlue,
                             fill: .miBlueSoft,
-                            text: "You need \(Self.passMark)% to pass. Replay the lessons you found hard, then come back: you are nearly there."
+                            text: String(localized: "You need \(Self.passMark)% to pass. Replay the lessons you found hard, then come back: you are nearly there.")
                         )
                         .padding(.top, 12)
                         .appearUp(delay: 0.7)
@@ -302,7 +302,7 @@ struct CheckpointView: View {
                                 .frame(width: 48, height: 48)
                                 .background(.white, in: Circle())
                             VStack(alignment: .leading, spacing: 1) {
-                                Eyebrow("Up next · Chapter \(next.number)")
+                                Eyebrow(String(localized: "Up next · Chapter \(next.number)"))
                                 Text(next.title)
                                     .font(.mi(17, .black))
                                     .foregroundStyle(Color.miInk)
@@ -327,7 +327,7 @@ struct CheckpointView: View {
         }
         .background(Color.white)
         .safeAreaInset(edge: .bottom, spacing: 0) {
-            PrimaryButton(passed ? "Continue" : "Back to my path", action: onClose)
+            PrimaryButton(passed ? String(localized: "Continue") : String(localized: "Back to my path"), action: onClose)
                 .padding(.horizontal, 24)
                 .padding(.top, 8)
                 .padding(.bottom, 12)
@@ -378,7 +378,7 @@ struct CheckpointView: View {
                     .background(Color.miYellow, in: Circle())
             }
             HStack(spacing: 4) {
-                Text(skill.skill.rawValue)
+                Text(LocalizedStringKey(skill.skill.rawValue))
                     .font(.mi(15, .heavy))
                     .foregroundStyle(Color.miInk)
                 if !skill.passed {

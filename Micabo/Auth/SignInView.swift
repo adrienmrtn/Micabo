@@ -67,13 +67,13 @@ struct SignInPanel: View {
                     .padding(.horizontal, 18)
                     .frame(height: 56)
                     .background(Color.miFill, in: Capsule())
-                PrimaryButton("Sign in", kind: .soft, icon: "arrow.right") {
+                PrimaryButton(String(localized: "Sign in"), kind: .soft, icon: "arrow.right") {
                     emailFocused = false
                     Task { await auth.signIn(email: email, password: password) }
                 }
                 .disabled(password.isEmpty)
             } else {
-                PrimaryButton("Email me a sign-in link", kind: .soft, icon: "envelope.fill", action: sendLink)
+                PrimaryButton(String(localized: "Email me a sign-in link"), kind: .soft, icon: "envelope.fill", action: sendLink)
                     .disabled(!AuthController.isValid(email: email))
             }
 
@@ -166,8 +166,8 @@ struct GoogleMark: View {
 
 /// The login page for someone who already has an account.
 struct SignInView: View {
-    var title = "Welcome back!"
-    var subtitle = "Sign in to find your progress and your streak."
+    var title = String(localized: "Welcome back!")
+    var subtitle = String(localized: "Sign in to find your progress and your streak.")
     /// Called once a session is open.
     var onSignedIn: () -> Void = {}
 
@@ -213,7 +213,7 @@ struct SignInView: View {
             .background(Color.white)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    IconButton(systemName: "xmark", label: "Close") { dismiss() }
+                    IconButton(systemName: "xmark", label: String(localized: "Close")) { dismiss() }
                 }
             }
         }

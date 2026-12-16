@@ -1,0 +1,260 @@
+{
+  "id": "c16",
+  "number": 16,
+  "title": "Le corps et la santé",
+  "hanzi": "第十六章",
+  "lessons": [
+    {
+      "id": "body-l01",
+      "kind": "mixed",
+      "title": "Tête, main, œil",
+      "trace": "手",
+      "words": [
+        {
+          "hanzi": "头",
+          "pinyin": "tóu",
+          "meaning": "tête",
+          "tone": 2,
+          "art": "image:BodyHead"
+        },
+        {
+          "hanzi": "手",
+          "pinyin": "shǒu",
+          "meaning": "main",
+          "tone": 3,
+          "art": "image:BodyHand",
+          "hint": "Une main avec ses doigts."
+        },
+        {
+          "hanzi": "眼睛",
+          "pinyin": "yǎnjing",
+          "meaning": "œil",
+          "tone": 3,
+          "art": "image:BodyEye"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我的手很大。",
+          "pinyin": "Wǒ de shǒu hěn dà.",
+          "meaning": "Mes mains sont grandes.",
+          "tokens": [
+            "我的",
+            "手",
+            "很",
+            "大"
+          ],
+          "literal": "ma · main · très · grand"
+        }
+      ]
+    },
+    {
+      "id": "body-l02",
+      "kind": "phrases",
+      "title": "Qu’est-ce que tu as ?",
+      "trace": "头",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你怎么了？",
+          "pinyin": "Nǐ zěnme le?",
+          "meaning": "Qu’est-ce que tu as ?",
+          "tokens": [
+            "你",
+            "怎么了"
+          ],
+          "literal": "tu · qu’est-ce qu’il y a"
+        },
+        {
+          "hanzi": "我头疼。",
+          "pinyin": "Wǒ tóu téng.",
+          "meaning": "J’ai mal à la tête.",
+          "tokens": [
+            "我",
+            "头",
+            "疼"
+          ],
+          "literal": "je · tête · fait mal"
+        },
+        {
+          "hanzi": "我很累。",
+          "pinyin": "Wǒ hěn lèi.",
+          "meaning": "Je suis fatigué(e).",
+          "tokens": [
+            "我",
+            "很",
+            "累"
+          ],
+          "literal": "je · très · fatigué"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你怎么了？",
+          "reply": "我头疼。"
+        }
+      ]
+    },
+    {
+      "id": "body-l03",
+      "kind": "mixed",
+      "title": "Chez le médecin",
+      "trace": "医",
+      "words": [
+        {
+          "hanzi": "医生",
+          "pinyin": "yīshēng",
+          "meaning": "médecin",
+          "tone": 1,
+          "art": "image:BodyDoctor"
+        },
+        {
+          "hanzi": "药",
+          "pinyin": "yào",
+          "meaning": "médicament",
+          "tone": 4,
+          "art": "image:BodyMedicine"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我生病了。",
+          "pinyin": "Wǒ shēngbìng le.",
+          "meaning": "Je suis malade.",
+          "tokens": [
+            "我",
+            "生病",
+            "了"
+          ],
+          "literal": "je · malade · maintenant"
+        },
+        {
+          "hanzi": "我去看医生。",
+          "pinyin": "Wǒ qù kàn yīshēng.",
+          "meaning": "Je vais voir un médecin.",
+          "tokens": [
+            "我",
+            "去",
+            "看",
+            "医生"
+          ],
+          "literal": "je · vais · voir · médecin"
+        }
+      ]
+    },
+    {
+      "id": "body-l04",
+      "kind": "phrases",
+      "title": "Bon rétablissement",
+      "trace": "多",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "多喝水。",
+          "pinyin": "Duō hē shuǐ.",
+          "meaning": "Bois plus d’eau.",
+          "tokens": [
+            "多",
+            "喝",
+            "水"
+          ],
+          "literal": "plus · boire · eau"
+        },
+        {
+          "hanzi": "你好一点了吗？",
+          "pinyin": "Nǐ hǎo yìdiǎn le ma?",
+          "meaning": "Tu vas un peu mieux ?",
+          "tokens": [
+            "你",
+            "好",
+            "一点",
+            "了吗"
+          ],
+          "literal": "tu · bien · un peu · maintenant ?"
+        },
+        {
+          "hanzi": "我好多了。",
+          "pinyin": "Wǒ hǎo duō le.",
+          "meaning": "Je vais beaucoup mieux.",
+          "tokens": [
+            "我",
+            "好",
+            "多",
+            "了"
+          ],
+          "literal": "je · bien · beaucoup · maintenant"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你好一点了吗？",
+          "reply": "我好多了。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Une journée de maladie",
+    "lines": [
+      {
+        "hanzi": "你怎么了？",
+        "pinyin": "Nǐ zěnme le?",
+        "meaning": "Qu’est-ce que tu as ?",
+        "art": "mika:surprised"
+      },
+      {
+        "hanzi": "我头疼，我很累。",
+        "pinyin": "Wǒ tóu téng, wǒ hěn lèi.",
+        "meaning": "J’ai mal à la tête, je suis fatigué(e).",
+        "art": "image:BodyHead"
+      },
+      {
+        "hanzi": "我生病了。我去看医生。",
+        "pinyin": "Wǒ shēngbìng le. Wǒ qù kàn yīshēng.",
+        "meaning": "Je suis malade. Je vais voir un médecin.",
+        "art": "image:BodyDoctor"
+      },
+      {
+        "hanzi": "多喝水。",
+        "pinyin": "Duō hē shuǐ.",
+        "meaning": "Bois plus d’eau.",
+        "art": "image:CharWater"
+      },
+      {
+        "hanzi": "我好多了，谢谢！",
+        "pinyin": "Wǒ hǎo duō le, xièxie!",
+        "meaning": "Je vais beaucoup mieux, merci !",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "De quoi souffre Mika ?",
+        "options": [
+          "Mal à la tête",
+          "Faim",
+          "Rien"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Que conseille le médecin ?",
+        "options": [
+          "Dormir plus",
+          "Boire plus d’eau",
+          "Manger des nouilles"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "Bois de l’eau chaude",
+    "glyph": "水",
+    "pinyin": "shuǐ · eau",
+    "body": [
+      "多喝热水, « bois plus d’eau chaude », c’est le conseil que tu entendras pour un rhume, un mal de tête ou une mauvaise journée.",
+      "Beaucoup de gens boivent leur eau chaude toute l’année, et les restaurants la servent souvent chaude sans qu’on le demande. Nombreux sont ceux qui emportent un thermos partout."
+    ]
+  }
+}

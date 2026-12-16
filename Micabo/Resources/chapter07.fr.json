@@ -1,0 +1,246 @@
+{
+  "id": "c07",
+  "number": 7,
+  "title": "Faire les courses",
+  "hanzi": "第七章",
+  "lessons": [
+    {
+      "id": "shop-l01",
+      "kind": "phrases",
+      "title": "Celui-ci, celui-là",
+      "trace": "这",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "这是什么？",
+          "pinyin": "Zhè shì shénme?",
+          "meaning": "Qu’est-ce que c’est ?",
+          "tokens": [
+            "这",
+            "是",
+            "什么"
+          ],
+          "literal": "ceci · est · quoi"
+        },
+        {
+          "hanzi": "我要这个。",
+          "pinyin": "Wǒ yào zhège.",
+          "meaning": "Je veux celui-ci.",
+          "tokens": [
+            "我",
+            "要",
+            "这个"
+          ],
+          "literal": "je · veux · celui-ci"
+        },
+        {
+          "hanzi": "我要那个。",
+          "pinyin": "Wǒ yào nàge.",
+          "meaning": "Je veux celui-là.",
+          "tokens": [
+            "我",
+            "要",
+            "那个"
+          ],
+          "literal": "je · veux · celui-là"
+        }
+      ]
+    },
+    {
+      "id": "shop-l02",
+      "kind": "mixed",
+      "title": "Choses à acheter",
+      "trace": "书",
+      "words": [
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "meaning": "livre",
+          "tone": 1,
+          "art": "image:ShopBook"
+        },
+        {
+          "hanzi": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "vêtements",
+          "tone": 1,
+          "art": "image:ShopClothes"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī",
+          "meaning": "téléphone",
+          "tone": 3,
+          "art": "image:ShopPhone"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我买书。",
+          "pinyin": "Wǒ mǎi shū.",
+          "meaning": "J’achète un livre.",
+          "tokens": [
+            "我",
+            "买",
+            "书"
+          ],
+          "literal": "je · achète · livre"
+        },
+        {
+          "hanzi": "我想买手机。",
+          "pinyin": "Wǒ xiǎng mǎi shǒujī.",
+          "meaning": "Je voudrais acheter un téléphone.",
+          "tokens": [
+            "我",
+            "想",
+            "买",
+            "手机"
+          ],
+          "literal": "je · voudrais · acheter · téléphone"
+        }
+      ]
+    },
+    {
+      "id": "shop-l03",
+      "kind": "phrases",
+      "title": "Combien ça coûte ?",
+      "trace": "买",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "这个多少钱？",
+          "pinyin": "Zhège duōshao qián?",
+          "meaning": "Combien coûte celui-ci ?",
+          "tokens": [
+            "这个",
+            "多少",
+            "钱"
+          ],
+          "literal": "celui-ci · combien · argent"
+        },
+        {
+          "hanzi": "二十五块。",
+          "pinyin": "Èrshíwǔ kuài.",
+          "meaning": "Vingt-cinq yuans.",
+          "tokens": [
+            "二十五",
+            "块"
+          ],
+          "literal": "vingt-cinq · yuans"
+        },
+        {
+          "hanzi": "十块。",
+          "pinyin": "Shí kuài.",
+          "meaning": "Dix yuans.",
+          "tokens": [
+            "十",
+            "块"
+          ],
+          "literal": "dix · yuans"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "这个多少钱？",
+          "reply": "二十五块。"
+        }
+      ]
+    },
+    {
+      "id": "shop-l04",
+      "kind": "phrases",
+      "title": "Trop cher !",
+      "trace": "太",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "太贵了！",
+          "pinyin": "Tài guì le!",
+          "meaning": "Trop cher !",
+          "tokens": [
+            "太",
+            "贵",
+            "了"
+          ],
+          "literal": "trop · cher · !"
+        },
+        {
+          "hanzi": "很便宜。",
+          "pinyin": "Hěn piányi.",
+          "meaning": "Ce n’est pas cher.",
+          "tokens": [
+            "很",
+            "便宜"
+          ],
+          "literal": "très · bon marché"
+        },
+        {
+          "hanzi": "便宜一点，好吗？",
+          "pinyin": "Piányi yìdiǎn, hǎo ma?",
+          "meaning": "Un peu moins cher, d’accord ?",
+          "tokens": [
+            "便宜",
+            "一点",
+            "好吗"
+          ],
+          "literal": "bon marché · un peu · d’accord ?"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Au marché",
+    "lines": [
+      {
+        "hanzi": "我想买衣服。",
+        "pinyin": "Wǒ xiǎng mǎi yīfu.",
+        "meaning": "Je voudrais acheter des vêtements.",
+        "art": "image:ShopClothes"
+      },
+      {
+        "hanzi": "这个多少钱？",
+        "pinyin": "Zhège duōshao qián?",
+        "meaning": "Combien coûte celui-ci ?",
+        "art": "image:StoryPriceTag"
+      },
+      {
+        "hanzi": "二十五块。",
+        "pinyin": "Èrshíwǔ kuài.",
+        "meaning": "Vingt-cinq yuans.",
+        "art": "text:25"
+      },
+      {
+        "hanzi": "太贵了！便宜一点，好吗？",
+        "pinyin": "Tài guì le! Piányi yìdiǎn, hǎo ma?",
+        "meaning": "Trop cher ! Un peu moins cher, d’accord ?",
+        "art": "mika:surprised"
+      },
+      {
+        "hanzi": "十块。好，我要这个！",
+        "pinyin": "Shí kuài. Hǎo, wǒ yào zhège!",
+        "meaning": "Dix yuans. D’accord, je prends celui-ci !",
+        "art": "text:10"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Quel est le premier prix ?",
+        "options": [
+          "10 yuans",
+          "20 yuans",
+          "25 yuans"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Combien Mika paie à la fin ?",
+        "options": [
+          "10 yuans",
+          "15 yuans",
+          "25 yuans"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

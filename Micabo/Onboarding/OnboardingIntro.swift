@@ -74,9 +74,9 @@ struct WelcomeStep: View {
             Spacer(minLength: 24)
             Spacer(minLength: 0)
 
-            PrimaryButton("Get started") { flow.next() }
+            PrimaryButton(String(localized: "Get started")) { flow.next() }
                 .appearUp(delay: 0.65)
-            LinkButton("I already have an account") {
+            LinkButton(String(localized: "I already have an account")) {
                 showSignIn = true
             }
             .sheet(isPresented: $showSignIn) {
@@ -178,7 +178,7 @@ struct IntroMapStep: View {
 
             Spacer(minLength: 16)
 
-            PrimaryButton("Next", kind: .white) { flow.next() }
+            PrimaryButton(String(localized: "Next"), kind: .white) { flow.next() }
                 .padding(.horizontal, 24)
                 .padding(.bottom, 12)
         }
@@ -281,7 +281,7 @@ struct IntroWorldStep: View {
 
             Spacer(minLength: 16)
 
-            PrimaryButton("Next") { flow.next() }
+            PrimaryButton(String(localized: "Next")) { flow.next() }
                 .padding(.horizontal, 24)
                 .padding(.bottom, 12)
         }
@@ -303,7 +303,7 @@ private struct WorldMapCard: View {
                     .fill(Color.miBlueSoft)
                     .frame(width: designWidth, height: designHeight)
 
-                Eyebrow("Spoken and official worldwide", color: .miMuted)
+                Eyebrow(String(localized: "Spoken and official worldwide"), color: .miMuted)
                     .frame(width: designWidth)
                     .offset(y: 22)
 
@@ -325,9 +325,9 @@ private struct WorldMapCard: View {
                     .offset(x: 16, y: 80)
                 }
 
-                MapChip("UN · New York").offset(x: 108, y: 45)
-                MapChip("Beijing").offset(x: 277, y: 46)
-                MapChip("Singapore").offset(x: 266, y: 95)
+                MapChip(String(localized: "UN · New York")).offset(x: 108, y: 45)
+                MapChip(String(localized: "Beijing")).offset(x: 277, y: 46)
+                MapChip(String(localized: "Singapore")).offset(x: 266, y: 95)
             }
             .frame(width: designWidth, height: designHeight, alignment: .topLeading)
             .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
@@ -377,11 +377,11 @@ struct IntroTurnStep: View {
     var body: some View {
         VStack(spacing: 0) {
             VStack(spacing: 12) {
-                ChatBubble(initial: "S", avatar: .miYellow, hanzi: "你好！", gloss: "nǐ hǎo! · hello", mine: false)
+                ChatBubble(initial: "S", avatar: .miYellow, hanzi: "你好！", gloss: String(localized: "nǐ hǎo! · hello"), mine: false)
                     .appearUp(delay: 0.15)
-                ChatBubble(initial: "K", avatar: .miGreen, hanzi: "你学中文吗？", gloss: "nǐ xué zhōngwén ma? · are you learning Chinese?", mine: false)
+                ChatBubble(initial: "K", avatar: .miGreen, hanzi: "你学中文吗？", gloss: String(localized: "nǐ xué zhōngwén ma? · are you learning Chinese?"), mine: false)
                     .appearUp(delay: 0.65)
-                ChatBubble(initial: "A", avatar: .miYellow, hanzi: "我也学！", gloss: "wǒ yě xué! · me too!", mine: true)
+                ChatBubble(initial: "A", avatar: .miYellow, hanzi: "我也学！", gloss: String(localized: "wǒ yě xué! · me too!"), mine: true)
                     .appearUp(delay: 1.15)
             }
             .padding(.horizontal, 18)
@@ -416,7 +416,7 @@ struct IntroTurnStep: View {
 
             Spacer(minLength: 16)
 
-            PrimaryButton("Let’s start") { flow.next() }
+            PrimaryButton(String(localized: "Let’s start")) { flow.next() }
                 .padding(.horizontal, 24)
                 .padding(.bottom, 12)
         }

@@ -48,6 +48,13 @@ struct ProfileView: View {
         (Calendar.current.component(.weekday, from: date) + 5) % 7
     }
 
+    /// One-letter weekday names in the learner's language, Monday first.
+    static var weekdayInitials: [String] {
+        let symbols = Calendar.current.veryShortStandaloneWeekdaySymbols
+        guard symbols.count == 7 else { return ["M", "T", "W", "T", "F", "S", "S"] }
+        return Array(symbols[1...]) + [symbols[0]]
+    }
+
     /// Start of the day `offset` days from today (negative = past).
     private func day(_ offset: Int) -> Date {
         let calendar = Calendar.current
@@ -93,7 +100,7 @@ struct ProfileView: View {
         let current = chapters.first { chapter in
             chapter.lessons.contains { !model.completedLessons.contains($0.id) }
         } ?? chapters.last
-        return "Chapter \(current?.number ?? 1) of \(chapters.count) · \(model.learnedItems.count) words and phrases"
+        return String(localized: "Chapter \(current?.number ?? 1) of \(chapters.count) · \(model.learnedItems.count) words and phrases")
     }
 
     private var header: some View {
@@ -127,7 +134,7 @@ private struct StreakCard: View {
     /// Index of today in the week, Monday = 0.
     let today: Int
 
-    private let days = ["M", "T", "W", "T", "F", "S", "S"]
+    private let days = ProfileView.weekdayInitials
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
@@ -286,7 +293,7 @@ private struct ActivityCard: View {
     /// Intensity per day, oldest first, Monday in the first column. -1 marks days still to come.
     let levels: [Int]
 
-    private let days = ["M", "T", "W", "T", "F", "S", "S"]
+    private let days = ProfileView.weekdayInitials
     private let columns = Array(repeating: GridItem(.flexible(), spacing: 6), count: 7)
 
     var body: some View {
@@ -476,7 +483,7 @@ struct SettingsView: View {
         }
         .onChange(of: model.hapticsEnabled) { _, _ in Haptics.selection() }
         .sheet(isPresented: $showSignIn) {
-            SignInView(title: "Save your progress", subtitle: "Sign in to keep your lessons and your streak on every device.")
+            SignInView(title: String(localized: "Save your progress"), subtitle: String(localized: "Sign in to keep your lessons and your streak on every device."))
         }
         .confirmationDialog("Sign out?", isPresented: $confirmSignOut, titleVisibility: .visible) {
             Button("Sign out") {

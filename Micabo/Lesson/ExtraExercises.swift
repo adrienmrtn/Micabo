@@ -35,7 +35,7 @@ struct PairsExercise: View {
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
 
     var body: some View {
-        ExercisePage(eyebrow: "Speed pairs", title: "Pair them as fast as you can") {
+        ExercisePage(eyebrow: String(localized: "Speed pairs"), title: String(localized: "Pair them as fast as you can")) {
             VStack(alignment: .leading, spacing: 16) {
                 TimelineView(.periodic(from: start, by: 1)) { context in
                     HStack(spacing: 6) {
@@ -134,11 +134,13 @@ struct PairsExercise: View {
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
             onResult(LessonFeedback(
                 kind: misses <= 2 ? .correct : .almost,
-                title: misses == 0 ? "Perfect pairs!" : "All paired!",
+                title: misses == 0 ? String(localized: "Perfect pairs!") : String(localized: "All paired!"),
                 message: misses == 0
-                    ? "Paired in \(time) seconds without a single miss."
-                    : "Paired in \(time) seconds, with \(misses) \(misses == 1 ? "miss" : "misses").",
-                primary: "Continue"
+                    ? String(localized: "Paired in \(time) seconds without a single miss.")
+                    : (misses == 1
+                        ? String(localized: "Paired in \(time) seconds, with \(misses) miss.")
+                        : String(localized: "Paired in \(time) seconds, with \(misses) misses.")),
+                primary: String(localized: "Continue")
             ))
         }
     }
@@ -161,9 +163,9 @@ struct PartsExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Inside the character",
-            title: "Which two pieces make it?",
-            action: "Check",
+            eyebrow: String(localized: "Inside the character"),
+            title: String(localized: "Which two pieces make it?"),
+            action: String(localized: "Check"),
             actionEnabled: selection != nil,
             onAction: check
         ) {
@@ -245,11 +247,11 @@ struct PartsExercise: View {
         let right = label(options[selection]) == label(info.parts)
         onResult(LessonFeedback(
             kind: right ? .correct : .wrong,
-            title: right ? "Exactly!" : "Not quite",
+            title: right ? String(localized: "Exactly!") : String(localized: "Not quite"),
             phrase: "\(character) = \(label(info.parts))",
             pinyin: glossed,
             message: info.note,
-            primary: right ? "Continue" : "Got it"
+            primary: right ? String(localized: "Continue") : String(localized: "Got it")
         ))
     }
 }
@@ -269,9 +271,9 @@ struct OddExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Odd one out",
-            title: "Which one does not belong?",
-            action: "Check",
+            eyebrow: String(localized: "Odd one out"),
+            title: String(localized: "Which one does not belong?"),
+            action: String(localized: "Check"),
             actionEnabled: selection != nil,
             onAction: check
         ) {
@@ -322,11 +324,11 @@ struct OddExercise: View {
         let others = options.filter { $0.hanzi != odd.hanzi }.map { $0.hanzi }.joined(separator: ", ")
         onResult(LessonFeedback(
             kind: right ? .correct : .wrong,
-            title: right ? "Spotted!" : "Not quite",
+            title: right ? String(localized: "Spotted!") : String(localized: "Not quite"),
             phrase: odd.hanzi,
             pinyin: odd.pinyin,
-            message: "\(odd.hanzi) means “\(odd.meaning)”. The others are all \(theme): \(others).",
-            primary: right ? "Continue" : "Got it"
+            message: String(localized: "\(odd.hanzi) means “\(odd.meaning)”. The others are all \(theme): \(others)."),
+            primary: right ? String(localized: "Continue") : String(localized: "Got it")
         ))
     }
 }
@@ -344,9 +346,9 @@ struct AskExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Conversation",
-            title: "What was the question?",
-            action: "Check",
+            eyebrow: String(localized: "Conversation"),
+            title: String(localized: "What was the question?"),
+            action: String(localized: "Check"),
             actionEnabled: selection != nil,
             onAction: check
         ) {
@@ -434,11 +436,11 @@ struct AskExercise: View {
         let right = selection == ask.hanzi
         onResult(LessonFeedback(
             kind: right ? .correct : .wrong,
-            title: right ? "Correct!" : "Not quite",
+            title: right ? String(localized: "Correct!") : String(localized: "Not quite"),
             phrase: ask.hanzi,
             pinyin: ask.pinyin,
             message: "\(ask.meaning) \(reply.meaning)",
-            primary: right ? "Continue" : "Got it"
+            primary: right ? String(localized: "Continue") : String(localized: "Got it")
         ))
     }
 }
@@ -460,7 +462,7 @@ struct BlitzExercise: View {
     }
 
     var body: some View {
-        ExercisePage(eyebrow: "Lightning round", title: "True or false?") {
+        ExercisePage(eyebrow: String(localized: "Lightning round"), title: String(localized: "True or false?")) {
             VStack(spacing: 18) {
                 HStack(spacing: 6) {
                     ForEach(items.indices, id: \.self) { position in
@@ -580,9 +582,9 @@ struct BlitzExercise: View {
         let missed = items.count - right
         onResult(LessonFeedback(
             kind: missed <= 1 ? .correct : .wrong,
-            title: missed == 0 ? "Lightning fast!" : (missed == 1 ? "Nearly perfect!" : "A bit too fast"),
-            message: "\(right) of \(items.count) right.",
-            primary: missed <= 1 ? "Continue" : "Got it"
+            title: missed == 0 ? String(localized: "Lightning fast!") : (missed == 1 ? String(localized: "Nearly perfect!") : String(localized: "A bit too fast")),
+            message: String(localized: "\(right) of \(items.count) right."),
+            primary: missed <= 1 ? String(localized: "Continue") : String(localized: "Got it")
         ))
     }
 }

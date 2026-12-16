@@ -1,0 +1,272 @@
+{
+  "id": "c21",
+  "number": 21,
+  "title": "Les directions",
+  "hanzi": "第二十一章",
+  "lessons": [
+    {
+      "id": "dir-l01",
+      "kind": "mixed",
+      "title": "Gauche, droite, tout droit",
+      "trace": "左",
+      "words": [
+        {
+          "hanzi": "左",
+          "pinyin": "zuǒ",
+          "meaning": "gauche",
+          "tone": 3,
+          "art": "symbol:arrow.left"
+        },
+        {
+          "hanzi": "右",
+          "pinyin": "yòu",
+          "meaning": "droite",
+          "tone": 4,
+          "art": "symbol:arrow.right"
+        },
+        {
+          "hanzi": "前",
+          "pinyin": "qián",
+          "meaning": "devant, en avant",
+          "tone": 2,
+          "art": "symbol:arrow.up"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "往左走。",
+          "pinyin": "Wǎng zuǒ zǒu.",
+          "meaning": "Va à gauche.",
+          "tokens": [
+            "往",
+            "左",
+            "走"
+          ],
+          "literal": "vers · gauche · marcher"
+        },
+        {
+          "hanzi": "往前走。",
+          "pinyin": "Wǎng qián zǒu.",
+          "meaning": "Va tout droit.",
+          "tokens": [
+            "往",
+            "前",
+            "走"
+          ],
+          "literal": "vers · devant · marcher"
+        }
+      ]
+    },
+    {
+      "id": "dir-l02",
+      "kind": "phrases",
+      "title": "Où est… ?",
+      "trace": "右",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "医院在哪儿？",
+          "pinyin": "Yīyuàn zài nǎr?",
+          "meaning": "Où est l’hôpital ?",
+          "tokens": [
+            "医院",
+            "在",
+            "哪儿"
+          ],
+          "literal": "hôpital · à · où"
+        },
+        {
+          "hanzi": "医院在右边。",
+          "pinyin": "Yīyuàn zài yòubian.",
+          "meaning": "L’hôpital est à droite.",
+          "tokens": [
+            "医院",
+            "在",
+            "右边"
+          ],
+          "literal": "hôpital · à · côté droit"
+        },
+        {
+          "hanzi": "商店在左边。",
+          "pinyin": "Shāngdiàn zài zuǒbian.",
+          "meaning": "Le magasin est à gauche.",
+          "tokens": [
+            "商店",
+            "在",
+            "左边"
+          ],
+          "literal": "magasin · à · côté gauche"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "医院在哪儿？",
+          "reply": "医院在右边。"
+        }
+      ]
+    },
+    {
+      "id": "dir-l03",
+      "kind": "mixed",
+      "title": "Près et loin",
+      "trace": "近",
+      "words": [
+        {
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "meaning": "métro",
+          "tone": 4,
+          "art": "image:DirSubway"
+        },
+        {
+          "hanzi": "路",
+          "pinyin": "lù",
+          "meaning": "route",
+          "tone": 4,
+          "art": "image:DirRoad"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "学校很近。",
+          "pinyin": "Xuéxiào hěn jìn.",
+          "meaning": "L’école est proche.",
+          "tokens": [
+            "学校",
+            "很",
+            "近"
+          ],
+          "literal": "école · très · proche"
+        },
+        {
+          "hanzi": "医院很远。",
+          "pinyin": "Yīyuàn hěn yuǎn.",
+          "meaning": "L’hôpital est loin.",
+          "tokens": [
+            "医院",
+            "很",
+            "远"
+          ],
+          "literal": "hôpital · très · loin"
+        },
+        {
+          "hanzi": "我坐地铁去。",
+          "pinyin": "Wǒ zuò dìtiě qù.",
+          "meaning": "J’y vais en métro.",
+          "tokens": [
+            "我",
+            "坐",
+            "地铁",
+            "去"
+          ],
+          "literal": "je · m’assois · métro · vais"
+        }
+      ]
+    },
+    {
+      "id": "dir-l04",
+      "kind": "phrases",
+      "title": "Demander son chemin",
+      "trace": "问",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "请问，地铁在哪儿？",
+          "pinyin": "Qǐngwèn, dìtiě zài nǎr?",
+          "meaning": "Pardon, où est le métro ?",
+          "tokens": [
+            "请问",
+            "地铁",
+            "在",
+            "哪儿"
+          ],
+          "literal": "puis-je demander · métro · à · où"
+        },
+        {
+          "hanzi": "往前走，在左边。",
+          "pinyin": "Wǎng qián zǒu, zài zuǒbian.",
+          "meaning": "Va tout droit, c’est à gauche.",
+          "tokens": [
+            "往",
+            "前",
+            "走",
+            "在",
+            "左边"
+          ],
+          "literal": "vers · devant · marcher · à · côté gauche"
+        },
+        {
+          "hanzi": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "meaning": "Merci !",
+          "tokens": [
+            "谢谢",
+            "你"
+          ],
+          "literal": "remercier · toi"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "请问，地铁在哪儿？",
+          "reply": "往前走，在左边。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Se perdre en ville",
+    "lines": [
+      {
+        "hanzi": "请问，医院在哪儿？",
+        "pinyin": "Qǐngwèn, yīyuàn zài nǎr?",
+        "meaning": "Pardon, où est l’hôpital ?",
+        "art": "image:PlaceHospital"
+      },
+      {
+        "hanzi": "往前走，往左走。",
+        "pinyin": "Wǎng qián zǒu, wǎng zuǒ zǒu.",
+        "meaning": "Va tout droit, puis à gauche.",
+        "art": "image:DirRoad"
+      },
+      {
+        "hanzi": "医院很远。",
+        "pinyin": "Yīyuàn hěn yuǎn.",
+        "meaning": "L’hôpital est loin.",
+        "art": "mika:oops"
+      },
+      {
+        "hanzi": "我坐地铁去。地铁在右边。",
+        "pinyin": "Wǒ zuò dìtiě qù. Dìtiě zài yòubian.",
+        "meaning": "J’y vais en métro. Le métro est à droite.",
+        "art": "image:DirSubway"
+      },
+      {
+        "hanzi": "谢谢你！不客气。",
+        "pinyin": "Xièxie nǐ! Bú kèqi.",
+        "meaning": "Merci ! De rien.",
+        "art": "mika:happy"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Que cherche Mika ?",
+        "options": [
+          "L’école",
+          "L’hôpital",
+          "Le magasin"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Comment Mika y va ?",
+        "options": [
+          "En métro",
+          "En train",
+          "En voiture"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

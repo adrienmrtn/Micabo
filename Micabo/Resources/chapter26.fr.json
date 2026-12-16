@@ -1,0 +1,288 @@
+{
+  "id": "c26",
+  "number": 26,
+  "title": "Au fil de la journée",
+  "hanzi": "第二十六章",
+  "lessons": [
+    {
+      "id": "hours-l01",
+      "kind": "mixed",
+      "title": "Matin, midi, après-midi",
+      "trace": "午",
+      "words": [
+        {
+          "hanzi": "上午",
+          "pinyin": "shàngwǔ",
+          "meaning": "matin (avant midi)",
+          "tone": 4,
+          "art": "symbol:sunrise.fill"
+        },
+        {
+          "hanzi": "中午",
+          "pinyin": "zhōngwǔ",
+          "meaning": "midi",
+          "tone": 1,
+          "art": "symbol:sun.max.fill"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ",
+          "meaning": "après-midi",
+          "tone": 4,
+          "art": "symbol:sun.haze.fill",
+          "hint": "午, c’est midi. 上, c’est avant, 下, c’est après."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我上午学习。",
+          "pinyin": "Wǒ shàngwǔ xuéxí.",
+          "meaning": "J’étudie le matin.",
+          "tokens": [
+            "我",
+            "上午",
+            "学习"
+          ],
+          "literal": "je · matin · étudie"
+        },
+        {
+          "hanzi": "我中午吃米饭。",
+          "pinyin": "Wǒ zhōngwǔ chī mǐfàn.",
+          "meaning": "Je mange du riz à midi.",
+          "tokens": [
+            "我",
+            "中午",
+            "吃",
+            "米饭"
+          ],
+          "literal": "je · midi · mange · riz"
+        },
+        {
+          "hanzi": "下午见！",
+          "pinyin": "Xiàwǔ jiàn!",
+          "meaning": "À cet après-midi !",
+          "tokens": [
+            "下午",
+            "见"
+          ],
+          "literal": "après-midi · voir"
+        }
+      ]
+    },
+    {
+      "id": "hours-l02",
+      "kind": "phrases",
+      "title": "Les minutes",
+      "trace": "分",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "现在八点十分。",
+          "pinyin": "Xiànzài bā diǎn shí fēn.",
+          "meaning": "Il est huit heures dix.",
+          "tokens": [
+            "现在",
+            "八",
+            "点",
+            "十",
+            "分"
+          ],
+          "literal": "maintenant · huit · heure · dix · minutes"
+        },
+        {
+          "hanzi": "等五分钟，好吗？",
+          "pinyin": "Děng wǔ fēnzhōng, hǎo ma?",
+          "meaning": "Attends cinq minutes, d’accord ?",
+          "tokens": [
+            "等",
+            "五",
+            "分钟",
+            "好吗"
+          ],
+          "literal": "attends · cinq · minutes · d’accord ?"
+        },
+        {
+          "hanzi": "我看了二十分钟书。",
+          "pinyin": "Wǒ kàn le èrshí fēnzhōng shū.",
+          "meaning": "J’ai lu pendant vingt minutes.",
+          "tokens": [
+            "我",
+            "看",
+            "了",
+            "二十",
+            "分钟",
+            "书"
+          ],
+          "literal": "je · lis · fait · vingt · minutes · livre"
+        }
+      ]
+    },
+    {
+      "id": "hours-l03",
+      "kind": "phrases",
+      "title": "Quand ?",
+      "trace": "候",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你什么时候来？",
+          "pinyin": "Nǐ shénme shíhou lái?",
+          "meaning": "Tu viens quand ?",
+          "tokens": [
+            "你",
+            "什么",
+            "时候",
+            "来"
+          ],
+          "literal": "tu · quel · moment · viens"
+        },
+        {
+          "hanzi": "我下午来。",
+          "pinyin": "Wǒ xiàwǔ lái.",
+          "meaning": "Je viens dans l’après-midi.",
+          "tokens": [
+            "我",
+            "下午",
+            "来"
+          ],
+          "literal": "je · après-midi · viens"
+        },
+        {
+          "hanzi": "你什么时候去中国？",
+          "pinyin": "Nǐ shénme shíhou qù Zhōngguó?",
+          "meaning": "Tu vas en Chine quand ?",
+          "tokens": [
+            "你",
+            "什么",
+            "时候",
+            "去",
+            "中国"
+          ],
+          "literal": "tu · quel · moment · vas · Chine"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你什么时候来？",
+          "reply": "我下午来。"
+        }
+      ]
+    },
+    {
+      "id": "hours-l04",
+      "kind": "phrases",
+      "title": "La date",
+      "trace": "号",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "今天几月几号？",
+          "pinyin": "Jīntiān jǐ yuè jǐ hào?",
+          "meaning": "On est le combien aujourd’hui ?",
+          "tokens": [
+            "今天",
+            "几",
+            "月",
+            "几",
+            "号"
+          ],
+          "literal": "aujourd’hui · quel · mois · quel · jour"
+        },
+        {
+          "hanzi": "今天五月八号。",
+          "pinyin": "Jīntiān wǔ yuè bā hào.",
+          "meaning": "Aujourd’hui, on est le 8 mai.",
+          "tokens": [
+            "今天",
+            "五",
+            "月",
+            "八",
+            "号"
+          ],
+          "literal": "aujourd’hui · cinq · mois · huit · jour"
+        },
+        {
+          "hanzi": "明天九号。",
+          "pinyin": "Míngtiān jiǔ hào.",
+          "meaning": "Demain, on est le 9.",
+          "tokens": [
+            "明天",
+            "九",
+            "号"
+          ],
+          "literal": "demain · neuf · jour"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "今天几月几号？",
+          "reply": "今天五月八号。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Une journée bien remplie",
+    "lines": [
+      {
+        "hanzi": "今天五月八号。",
+        "pinyin": "Jīntiān wǔ yuè bā hào.",
+        "meaning": "Aujourd’hui, on est le 8 mai.",
+        "art": "text:8"
+      },
+      {
+        "hanzi": "上午八点十分，我去学校。",
+        "pinyin": "Shàngwǔ bā diǎn shí fēn, wǒ qù xuéxiào.",
+        "meaning": "À huit heures dix du matin, je vais à l’école.",
+        "art": "image:PlaceSchool"
+      },
+      {
+        "hanzi": "中午我吃面条。",
+        "pinyin": "Zhōngwǔ wǒ chī miàntiáo.",
+        "meaning": "À midi, je mange des nouilles.",
+        "art": "image:FoodNoodles"
+      },
+      {
+        "hanzi": "下午三点，我见朋友。",
+        "pinyin": "Xiàwǔ sān diǎn, wǒ jiàn péngyou.",
+        "meaning": "À trois heures de l’après-midi, je vois mes amis.",
+        "art": "image:FriendFriends"
+      },
+      {
+        "hanzi": "你什么时候来？",
+        "pinyin": "Nǐ shénme shíhou lái?",
+        "meaning": "Tu viens quand ?",
+        "art": "mika:wink"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Que mange Mika à midi ?",
+        "options": [
+          "Du riz",
+          "Des nouilles",
+          "Une pomme"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Quand est-ce que Mika voit ses amis ?",
+        "options": [
+          "Le matin",
+          "À midi",
+          "L’après-midi"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "note": {
+    "title": "Du plus grand au plus petit",
+    "glyph": "年",
+    "pinyin": "nián · année",
+    "body": [
+      "Le chinois va toujours du plus grand au plus petit. Une date, c’est l’année, puis le mois, puis le jour : 2026年5月8号.",
+      "Une adresse commence par le pays et finit par le numéro de la porte. Un nom commence par la famille, puis vient la personne. Même l’heure fonctionne ainsi : d’abord 上午 ou 下午, puis l’heure."
+    ]
+  }
+}

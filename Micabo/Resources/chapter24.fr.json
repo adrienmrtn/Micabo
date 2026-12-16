@@ -1,0 +1,271 @@
+{
+  "id": "c24",
+  "number": 24,
+  "title": "Mes affaires",
+  "hanzi": "第二十四章",
+  "lessons": [
+    {
+      "id": "thing-l01",
+      "kind": "mixed",
+      "title": "Les écrans",
+      "trace": "脑",
+      "words": [
+        {
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo",
+          "meaning": "ordinateur",
+          "tone": 4,
+          "art": "image:ThingComputer",
+          "hint": "« Cerveau électrique »."
+        },
+        {
+          "hanzi": "电视",
+          "pinyin": "diànshì",
+          "meaning": "télévision",
+          "tone": 4,
+          "art": "image:ThingTV",
+          "hint": "« Vision électrique »."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我有一个电脑。",
+          "pinyin": "Wǒ yǒu yí ge diànnǎo.",
+          "meaning": "J’ai un ordinateur.",
+          "tokens": [
+            "我",
+            "有",
+            "一个",
+            "电脑"
+          ],
+          "literal": "je · ai · un · ordinateur"
+        },
+        {
+          "hanzi": "我晚上看电视。",
+          "pinyin": "Wǒ wǎnshang kàn diànshì.",
+          "meaning": "Je regarde la télévision le soir.",
+          "tokens": [
+            "我",
+            "晚上",
+            "看",
+            "电视"
+          ],
+          "literal": "je · soir · regarde · télévision"
+        }
+      ]
+    },
+    {
+      "id": "thing-l02",
+      "kind": "mixed",
+      "title": "Une tasse et d’autres choses",
+      "trace": "杯",
+      "words": [
+        {
+          "hanzi": "杯子",
+          "pinyin": "bēizi",
+          "meaning": "tasse, verre",
+          "tone": 1,
+          "art": "image:ThingCup"
+        },
+        {
+          "hanzi": "东西",
+          "pinyin": "dōngxi",
+          "meaning": "chose, truc",
+          "tone": 1,
+          "art": "image:ThingStuff",
+          "hint": "Littéralement « est-ouest » : tout ce qu’on peut transporter."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这是我的杯子。",
+          "pinyin": "Zhè shì wǒ de bēizi.",
+          "meaning": "C’est ma tasse.",
+          "tokens": [
+            "这",
+            "是",
+            "我的",
+            "杯子"
+          ],
+          "literal": "ceci · est · ma · tasse"
+        },
+        {
+          "hanzi": "我想买东西。",
+          "pinyin": "Wǒ xiǎng mǎi dōngxi.",
+          "meaning": "Je voudrais faire des courses.",
+          "tokens": [
+            "我",
+            "想",
+            "买",
+            "东西"
+          ],
+          "literal": "je · voudrais · acheter · choses"
+        }
+      ]
+    },
+    {
+      "id": "thing-l03",
+      "kind": "phrases",
+      "title": "Celui-là",
+      "trace": "那",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "那是什么？",
+          "pinyin": "Nà shì shénme?",
+          "meaning": "Ça, qu’est-ce que c’est ?",
+          "tokens": [
+            "那",
+            "是",
+            "什么"
+          ],
+          "literal": "cela · est · quoi"
+        },
+        {
+          "hanzi": "那是我的电脑。",
+          "pinyin": "Nà shì wǒ de diànnǎo.",
+          "meaning": "Ça, c’est mon ordinateur.",
+          "tokens": [
+            "那",
+            "是",
+            "我的",
+            "电脑"
+          ],
+          "literal": "cela · est · mon · ordinateur"
+        },
+        {
+          "hanzi": "那个杯子很漂亮。",
+          "pinyin": "Nàge bēizi hěn piàoliang.",
+          "meaning": "Cette tasse-là est jolie.",
+          "tokens": [
+            "那个",
+            "杯子",
+            "很",
+            "漂亮"
+          ],
+          "literal": "celle-là · tasse · très · jolie"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "那是什么？",
+          "reply": "那是我的电脑。"
+        }
+      ]
+    },
+    {
+      "id": "thing-l04",
+      "kind": "phrases",
+      "title": "Ceux-ci et ceux-là",
+      "trace": "些",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "这些是什么？",
+          "pinyin": "Zhèxiē shì shénme?",
+          "meaning": "Ceux-ci, qu’est-ce que c’est ?",
+          "tokens": [
+            "这些",
+            "是",
+            "什么"
+          ],
+          "literal": "ceux-ci · sont · quoi"
+        },
+        {
+          "hanzi": "这些是我的书。",
+          "pinyin": "Zhèxiē shì wǒ de shū.",
+          "meaning": "Ce sont mes livres.",
+          "tokens": [
+            "这些",
+            "是",
+            "我的",
+            "书"
+          ],
+          "literal": "ceux-ci · sont · mes · livre"
+        },
+        {
+          "hanzi": "那些东西很贵。",
+          "pinyin": "Nàxiē dōngxi hěn guì.",
+          "meaning": "Ces choses-là sont chères.",
+          "tokens": [
+            "那些",
+            "东西",
+            "很",
+            "贵"
+          ],
+          "literal": "celles-là · choses · très · cher"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "这些是什么？",
+          "reply": "这些是我的书。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Le bureau de Mika",
+    "lines": [
+      {
+        "hanzi": "这是我的桌子。",
+        "pinyin": "Zhè shì wǒ de zhuōzi.",
+        "meaning": "Voici mon bureau.",
+        "art": "image:StoryDesk"
+      },
+      {
+        "hanzi": "这是我的电脑，那是我的杯子。",
+        "pinyin": "Zhè shì wǒ de diànnǎo, nà shì wǒ de bēizi.",
+        "meaning": "Voici mon ordinateur, et ça, c’est ma tasse.",
+        "art": "image:ThingComputer"
+      },
+      {
+        "hanzi": "这些书都是我的。",
+        "pinyin": "Zhèxiē shū dōu shì wǒ de.",
+        "meaning": "Ces livres sont tous à moi.",
+        "art": "image:ShopBook"
+      },
+      {
+        "hanzi": "那个电视很大，很贵！",
+        "pinyin": "Nàge diànshì hěn dà, hěn guì!",
+        "meaning": "Cette télévision-là est grande et chère !",
+        "art": "image:ThingTV"
+      },
+      {
+        "hanzi": "我喜欢我的东西。",
+        "pinyin": "Wǒ xǐhuan wǒ de dōngxi.",
+        "meaning": "J’aime mes affaires.",
+        "art": "mika:happy"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Qu’est-ce qui est grand et cher ?",
+        "options": [
+          "La tasse",
+          "La télévision",
+          "L’ordinateur"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "À qui sont les livres ?",
+        "options": [
+          "À Mika",
+          "À un ami",
+          "Au professeur"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "note": {
+    "title": "Est-ouest, ça veut dire « chose »",
+    "glyph": "东",
+    "pinyin": "dōng · est",
+    "body": [
+      "东西, c’est « est » plus « ouest », et ça veut dire « chose ». Le chinois adore fabriquer un mot avec deux contraires : 多少 (beaucoup-peu) veut dire « combien », et 大小 (grand-petit) veut dire « taille ».",
+      "Les inventions modernes ont des noms tout aussi simples. 电, c’est l’électricité : 电脑 est un cerveau électrique, 电话 une parole électrique et 电影 des ombres électriques."
+    ]
+  }
+}

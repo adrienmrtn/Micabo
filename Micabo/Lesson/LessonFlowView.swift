@@ -62,9 +62,9 @@ struct LessonFlowView: View {
 
     private var sessionName: String {
         switch mode {
-        case .lesson: return "lesson"
-        case .review: return "review"
-        case .checkpoint: return "checkpoint"
+        case .lesson: return String(localized: "this lesson")
+        case .review: return String(localized: "this review")
+        case .checkpoint: return String(localized: "this checkpoint")
         }
     }
 
@@ -107,11 +107,11 @@ struct LessonFlowView: View {
                     .zIndex(1)
             }
         }
-        .confirmationDialog("Quit this \(sessionName)?", isPresented: $confirmQuit, titleVisibility: .visible) {
+        .confirmationDialog("Quit \(sessionName)?", isPresented: $confirmQuit, titleVisibility: .visible) {
             Button("Quit \(sessionName)", role: .destructive) { dismiss() }
             Button("Keep learning", role: .cancel) {}
         } message: {
-            Text("You’ll lose your progress in this \(sessionName).")
+            Text("You’ll lose your progress in \(sessionName).")
         }
         .interactiveDismissDisabled()
     }
@@ -130,7 +130,7 @@ struct LessonFlowView: View {
 
     private var header: some View {
         HStack(spacing: 8) {
-            IconButton(systemName: "xmark", iconSize: 18, label: "Close lesson") {
+            IconButton(systemName: "xmark", iconSize: 18, label: String(localized: "Close lesson")) {
                 confirmQuit = true
             }
             ProgressBar(value: progress)
@@ -352,9 +352,9 @@ private struct IntroExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: word.hanzi.count == 1 ? "New character" : "New word",
-            title: word.hint == nil ? "Meet a new word" : "Here is how to remember it",
-            action: "Got it",
+            eyebrow: word.hanzi.count == 1 ? String(localized: "New character") : String(localized: "New word"),
+            title: word.hint == nil ? String(localized: "Meet a new word") : String(localized: "Here is how to remember it"),
+            action: String(localized: "Got it"),
             onAction: onContinue
         ) {
             VStack(spacing: 6) {
@@ -409,7 +409,7 @@ private struct PhraseExercise: View {
     let onContinue: () -> Void
 
     var body: some View {
-        ExercisePage(eyebrow: "New phrase", title: "Mika says…", action: "Got it", onAction: onContinue) {
+        ExercisePage(eyebrow: String(localized: "New phrase"), title: String(localized: "Mika says…"), action: String(localized: "Got it"), onAction: onContinue) {
             VStack(spacing: 14) {
                 Mika(mood: .happy, width: 96)
                     .appearPop()
@@ -463,9 +463,9 @@ private struct PictureExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Pictures",
-            title: "Which picture is it?",
-            action: "Check",
+            eyebrow: String(localized: "Pictures"),
+            title: String(localized: "Which picture is it?"),
+            action: String(localized: "Check"),
             actionEnabled: selection != nil,
             onAction: check
         ) {
@@ -528,9 +528,10 @@ private struct PictureExercise: View {
 
     private func check() {
         if selection == answer.hanzi {
-            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: answer.hanzi, pinyin: answer.pinyin, message: answer.meaning, primary: "Continue"))
+            onResult(LessonFeedback(kind: .correct, title: String(localized: "Correct!"), phrase: answer.hanzi, pinyin: answer.pinyin, message: answer.meaning, primary: String(localized: "Continue")))
         } else {
-            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: answer.hanzi, pinyin: answer.pinyin, message: "It means “\(answer.meaning)”. \(answer.hint ?? "You’ll see it again.")", primary: "Got it"))
+            let hint = answer.hint ?? String(localized: "You’ll see it again.")
+            onResult(LessonFeedback(kind: .wrong, title: String(localized: "Not quite"), phrase: answer.hanzi, pinyin: answer.pinyin, message: String(localized: "It means “\(answer.meaning)”. \(hint)"), primary: String(localized: "Got it")))
         }
     }
 }
@@ -547,9 +548,9 @@ private struct ListenExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Listening",
-            title: "Tap what you hear",
-            action: "Check",
+            eyebrow: String(localized: "Listening"),
+            title: String(localized: "Tap what you hear"),
+            action: String(localized: "Check"),
             actionEnabled: selection != nil,
             onAction: check
         ) {
@@ -630,9 +631,9 @@ private struct ListenExercise: View {
 
     private func check() {
         if selection == answer.hanzi {
-            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: answer.hanzi, pinyin: answer.pinyin, message: answer.meaning, primary: "Continue"))
+            onResult(LessonFeedback(kind: .correct, title: String(localized: "Correct!"), phrase: answer.hanzi, pinyin: answer.pinyin, message: answer.meaning, primary: String(localized: "Continue")))
         } else {
-            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: answer.hanzi, pinyin: answer.pinyin, message: "It means “\(answer.meaning)”. You’ll see it again.", primary: "Got it"))
+            onResult(LessonFeedback(kind: .wrong, title: String(localized: "Not quite"), phrase: answer.hanzi, pinyin: answer.pinyin, message: String(localized: "It means “\(answer.meaning)”. You’ll see it again."), primary: String(localized: "Got it")))
         }
     }
 }
@@ -657,7 +658,7 @@ private struct MatchExercise: View {
     }
 
     var body: some View {
-        ExercisePage(eyebrow: "Match", title: "Pair each word with its meaning") {
+        ExercisePage(eyebrow: String(localized: "Match"), title: String(localized: "Pair each word with its meaning")) {
             HStack(alignment: .top, spacing: 12) {
                 VStack(spacing: 10) {
                     ForEach(words) { word in
@@ -723,9 +724,9 @@ private struct MatchExercise: View {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
                     onResult(LessonFeedback(
                         kind: .correct,
-                        title: misses == 0 ? "All matched!" : "Matched!",
-                        message: misses == 0 ? "No mistakes. Nicely done." : "You got there. These words will come back in Review.",
-                        primary: "Continue"
+                        title: misses == 0 ? String(localized: "All matched!") : String(localized: "Matched!"),
+                        message: misses == 0 ? String(localized: "No mistakes. Nicely done.") : String(localized: "You got there. These words will come back in Review."),
+                        primary: String(localized: "Continue")
                     ))
                 }
             }
@@ -754,9 +755,9 @@ private struct BuildExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: combine ? "Combine" : "Build the phrase",
-            title: combine ? "Two characters make a word" : "Say it in Chinese",
-            action: "Check",
+            eyebrow: combine ? String(localized: "Combine") : String(localized: "Build the phrase"),
+            title: combine ? String(localized: "Two characters make a word") : String(localized: "Say it in Chinese"),
+            action: String(localized: "Check"),
             actionEnabled: !chosen.isEmpty,
             onAction: check
         ) {
@@ -850,20 +851,21 @@ private struct BuildExercise: View {
         if built == sentence.tokens.joined() {
             onResult(LessonFeedback(
                 kind: .correct,
-                title: "Correct!",
+                title: String(localized: "Correct!"),
                 phrase: sentence.hanzi,
                 pinyin: sentence.pinyin,
                 message: sentence.meaning,
-                primary: "Continue"
+                primary: String(localized: "Continue")
             ))
         } else {
+            let literal = sentence.tokens.joined(separator: " · ")
             onResult(LessonFeedback(
                 kind: .wrong,
-                title: "Not quite",
+                title: String(localized: "Not quite"),
                 phrase: sentence.hanzi,
                 pinyin: sentence.pinyin,
-                message: "Word by word: " + sentence.tokens.joined(separator: " · "),
-                primary: "Got it"
+                message: String(localized: "Word by word: \(literal)"),
+                primary: String(localized: "Got it")
             ))
         }
     }
@@ -878,13 +880,13 @@ private struct ToneExercise: View {
     @State private var selection: Int? = nil
     @State private var plays = 0
 
-    private let names = ["High and flat", "Rising", "Dips, then rises", "Falling"]
+    private let names = [String(localized: "High and flat"), String(localized: "Rising"), String(localized: "Dips, then rises"), String(localized: "Falling")]
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Tones",
-            title: "Which tone do you hear?",
-            action: "Check",
+            eyebrow: String(localized: "Tones"),
+            title: String(localized: "Which tone do you hear?"),
+            action: String(localized: "Check"),
             actionEnabled: selection != nil,
             onAction: check
         ) {
@@ -959,9 +961,9 @@ private struct ToneExercise: View {
     private func check() {
         let name = names[word.tone - 1].lowercased()
         if selection == word.tone {
-            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: word.hanzi, pinyin: word.pinyin, message: "Tone \(word.tone): \(name).", primary: "Continue"))
+            onResult(LessonFeedback(kind: .correct, title: String(localized: "Correct!"), phrase: word.hanzi, pinyin: word.pinyin, message: String(localized: "Tone \(word.tone): \(name)."), primary: String(localized: "Continue")))
         } else {
-            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: word.hanzi, pinyin: word.pinyin, message: "It is tone \(word.tone): \(name).", primary: "Got it"))
+            onResult(LessonFeedback(kind: .wrong, title: String(localized: "Not quite"), phrase: word.hanzi, pinyin: word.pinyin, message: String(localized: "It is tone \(word.tone): \(name)."), primary: String(localized: "Got it")))
         }
     }
 }
@@ -978,9 +980,9 @@ private struct FillExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Complete",
-            title: "Choose the missing word",
-            action: "Check",
+            eyebrow: String(localized: "Complete"),
+            title: String(localized: "Choose the missing word"),
+            action: String(localized: "Check"),
             actionEnabled: selection != nil,
             onAction: check
         ) {
@@ -1053,9 +1055,9 @@ private struct FillExercise: View {
 
     private func check() {
         if selection == sentence.tokens[blank] {
-            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: sentence.hanzi, pinyin: sentence.pinyin, message: sentence.meaning, primary: "Continue"))
+            onResult(LessonFeedback(kind: .correct, title: String(localized: "Correct!"), phrase: sentence.hanzi, pinyin: sentence.pinyin, message: sentence.meaning, primary: String(localized: "Continue")))
         } else {
-            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: sentence.hanzi, pinyin: sentence.pinyin, message: "The missing word was \(sentence.tokens[blank]).", primary: "Got it"))
+            onResult(LessonFeedback(kind: .wrong, title: String(localized: "Not quite"), phrase: sentence.hanzi, pinyin: sentence.pinyin, message: String(localized: "The missing word was \(sentence.tokens[blank])."), primary: String(localized: "Got it")))
         }
     }
 }
@@ -1072,9 +1074,9 @@ private struct ReplyExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Conversation",
-            title: "What do you answer?",
-            action: "Check",
+            eyebrow: String(localized: "Conversation"),
+            title: String(localized: "What do you answer?"),
+            action: String(localized: "Check"),
             actionEnabled: selection != nil,
             onAction: check
         ) {
@@ -1146,9 +1148,9 @@ private struct ReplyExercise: View {
 
     private func check() {
         if selection == answer.hanzi {
-            onResult(LessonFeedback(kind: .correct, title: "Correct!", phrase: answer.hanzi, pinyin: answer.pinyin, message: answer.meaning, primary: "Continue"))
+            onResult(LessonFeedback(kind: .correct, title: String(localized: "Correct!"), phrase: answer.hanzi, pinyin: answer.pinyin, message: answer.meaning, primary: String(localized: "Continue")))
         } else {
-            onResult(LessonFeedback(kind: .wrong, title: "Not quite", phrase: answer.hanzi, pinyin: answer.pinyin, message: "A good answer: “\(answer.meaning)”", primary: "Got it"))
+            onResult(LessonFeedback(kind: .wrong, title: String(localized: "Not quite"), phrase: answer.hanzi, pinyin: answer.pinyin, message: String(localized: "A good answer: “\(answer.meaning)”"), primary: String(localized: "Got it")))
         }
     }
 }
@@ -1169,19 +1171,19 @@ private struct SpeakExercise: View {
 
     private var toneName: String {
         switch word.tone {
-        case 1: return "1st tone · high and flat"
-        case 2: return "2nd tone · rising"
-        case 3: return "3rd tone · dips, then rises"
-        case 4: return "4th tone · falling"
-        default: return "neutral tone · light and short"
+        case 1: return String(localized: "1st tone · high and flat")
+        case 2: return String(localized: "2nd tone · rising")
+        case 3: return String(localized: "3rd tone · dips, then rises")
+        case 4: return String(localized: "4th tone · falling")
+        default: return String(localized: "neutral tone · light and short")
         }
     }
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Speaking",
-            title: "Listen, then say it out loud",
-            action: "I said it",
+            eyebrow: String(localized: "Speaking"),
+            title: String(localized: "Listen, then say it out loud"),
+            action: String(localized: "I said it"),
             actionEnabled: plays > 0,
             onAction: onContinue
         ) {
@@ -1261,9 +1263,9 @@ private struct TraceExercise: View {
 
     var body: some View {
         ExercisePage(
-            eyebrow: "Writing",
-            title: "Trace \(character)",
-            action: "Done",
+            eyebrow: String(localized: "Writing"),
+            title: String(localized: "Trace \(character)"),
+            action: String(localized: "Done"),
             actionEnabled: strokes.count >= expected,
             onAction: finish
         ) {
@@ -1318,11 +1320,11 @@ private struct TraceExercise: View {
         let clean = misses <= max(2, expected / 2)
         onResult(LessonFeedback(
             kind: clean ? .correct : .almost,
-            title: clean ? "Nicely traced!" : "You got there",
+            title: clean ? String(localized: "Nicely traced!") : String(localized: "You got there"),
             message: clean
-                ? "\(character) has \(expected) strokes. Stroke order makes characters easier to remember."
-                : "\(misses) strokes were off. Tap “Show me” next time to watch the order first.",
-            primary: "Continue"
+                ? String(localized: "\(character) has \(expected) strokes. Stroke order makes characters easier to remember.")
+                : String(localized: "\(misses) strokes were off. Tap “Show me” next time to watch the order first."),
+            primary: String(localized: "Continue")
         ))
     }
 }

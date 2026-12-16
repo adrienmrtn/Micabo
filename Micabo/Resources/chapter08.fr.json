@@ -1,0 +1,272 @@
+{
+  "id": "c08",
+  "number": 8,
+  "title": "Le temps",
+  "hanzi": "第八章",
+  "lessons": [
+    {
+      "id": "time-l01",
+      "kind": "mixed",
+      "title": "Aujourd’hui et demain",
+      "trace": "天",
+      "words": [
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "meaning": "aujourd’hui",
+          "tone": 1,
+          "art": "symbol:calendar"
+        },
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "meaning": "demain",
+          "tone": 2,
+          "art": "symbol:sunrise.fill"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "meaning": "hier",
+          "tone": 2,
+          "art": "symbol:arrow.uturn.backward"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "明天见！",
+          "pinyin": "Míngtiān jiàn!",
+          "meaning": "À demain !",
+          "tokens": [
+            "明天",
+            "见"
+          ],
+          "literal": "demain · voir"
+        },
+        {
+          "hanzi": "今天很好。",
+          "pinyin": "Jīntiān hěn hǎo.",
+          "meaning": "Aujourd’hui, ça va bien.",
+          "tokens": [
+            "今天",
+            "很",
+            "好"
+          ],
+          "literal": "aujourd’hui · très · bon"
+        }
+      ]
+    },
+    {
+      "id": "time-l02",
+      "kind": "phrases",
+      "title": "Quelle heure est-il ?",
+      "trace": "点",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "meaning": "Quelle heure est-il ?",
+          "tokens": [
+            "现在",
+            "几",
+            "点"
+          ],
+          "literal": "maintenant · combien · heures"
+        },
+        {
+          "hanzi": "现在三点。",
+          "pinyin": "Xiànzài sān diǎn.",
+          "meaning": "Il est trois heures.",
+          "tokens": [
+            "现在",
+            "三",
+            "点"
+          ],
+          "literal": "maintenant · trois · heures"
+        },
+        {
+          "hanzi": "八点半。",
+          "pinyin": "Bā diǎn bàn.",
+          "meaning": "Huit heures et demie.",
+          "tokens": [
+            "八",
+            "点",
+            "半"
+          ],
+          "literal": "huit · heures · demi"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "现在几点？",
+          "reply": "现在三点。"
+        }
+      ]
+    },
+    {
+      "id": "time-l03",
+      "kind": "phrases",
+      "title": "Les jours de la semaine",
+      "trace": "星",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "今天星期几？",
+          "pinyin": "Jīntiān xīngqī jǐ?",
+          "meaning": "On est quel jour aujourd’hui ?",
+          "tokens": [
+            "今天",
+            "星期",
+            "几"
+          ],
+          "literal": "aujourd’hui · semaine · combien"
+        },
+        {
+          "hanzi": "今天星期五。",
+          "pinyin": "Jīntiān xīngqīwǔ.",
+          "meaning": "Aujourd’hui, on est vendredi.",
+          "tokens": [
+            "今天",
+            "星期",
+            "五"
+          ],
+          "literal": "aujourd’hui · semaine · cinq"
+        },
+        {
+          "hanzi": "明天星期天。",
+          "pinyin": "Míngtiān xīngqītiān.",
+          "meaning": "Demain, c’est dimanche.",
+          "tokens": [
+            "明天",
+            "星期",
+            "天"
+          ],
+          "literal": "demain · semaine · jour"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "今天星期几？",
+          "reply": "今天星期五。"
+        }
+      ]
+    },
+    {
+      "id": "time-l04",
+      "kind": "mixed",
+      "title": "Matin et soir",
+      "trace": "早",
+      "words": [
+        {
+          "hanzi": "早上",
+          "pinyin": "zǎoshang",
+          "meaning": "matin",
+          "tone": 3,
+          "art": "symbol:sunrise.fill"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "soir",
+          "tone": 3,
+          "art": "symbol:moon.stars.fill"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "早上好！",
+          "pinyin": "Zǎoshang hǎo!",
+          "meaning": "Bonjour !",
+          "tokens": [
+            "早上",
+            "好"
+          ],
+          "literal": "matin · bon"
+        },
+        {
+          "hanzi": "晚上好！",
+          "pinyin": "Wǎnshang hǎo!",
+          "meaning": "Bonsoir !",
+          "tokens": [
+            "晚上",
+            "好"
+          ],
+          "literal": "soir · bon"
+        },
+        {
+          "hanzi": "晚安！",
+          "pinyin": "Wǎn’ān!",
+          "meaning": "Bonne nuit !",
+          "tokens": [
+            "晚安"
+          ]
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Le vendredi de Mika",
+    "lines": [
+      {
+        "hanzi": "早上好！今天星期五。",
+        "pinyin": "Zǎoshang hǎo! Jīntiān xīngqīwǔ.",
+        "meaning": "Bonjour ! Aujourd’hui, on est vendredi.",
+        "art": "image:StorySunrise"
+      },
+      {
+        "hanzi": "现在几点？现在八点半。",
+        "pinyin": "Xiànzài jǐ diǎn? Xiànzài bā diǎn bàn.",
+        "meaning": "Quelle heure est-il ? Il est huit heures et demie.",
+        "art": "image:StoryClock"
+      },
+      {
+        "hanzi": "今天很好。",
+        "pinyin": "Jīntiān hěn hǎo.",
+        "meaning": "Aujourd’hui, ça va bien.",
+        "art": "image:CharSun"
+      },
+      {
+        "hanzi": "晚上好！",
+        "pinyin": "Wǎnshang hǎo!",
+        "meaning": "Bonsoir !",
+        "art": "image:CharMoon"
+      },
+      {
+        "hanzi": "晚安！明天见！",
+        "pinyin": "Wǎn’ān! Míngtiān jiàn!",
+        "meaning": "Bonne nuit ! À demain !",
+        "art": "mika:sleepy"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Quel jour est-on ?",
+        "options": [
+          "Vendredi",
+          "Dimanche",
+          "Demain"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Quelle heure est-il le matin ?",
+        "options": [
+          "Trois heures",
+          "Huit heures",
+          "Huit heures et demie"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "note": {
+    "title": "Une semaine qui se compte",
+    "glyph": "一",
+    "pinyin": "yī · un",
+    "body": [
+      "En chinois, les jours n’ont pas de nom. Lundi se dit 星期一, « semaine un », mardi 星期二, et ainsi de suite jusqu’à samedi, 星期六. Seul dimanche est différent : 星期天.",
+      "Les mois fonctionnent de la même façon. Janvier se dit 一月, « mois un », et décembre 十二月, « mois douze ». Si tu sais compter, tu connais déjà le calendrier."
+    ]
+  }
+}

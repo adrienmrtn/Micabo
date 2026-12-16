@@ -1,0 +1,243 @@
+{
+  "id": "c18",
+  "number": 18,
+  "title": "Manger au restaurant",
+  "hanzi": "第十八章",
+  "lessons": [
+    {
+      "id": "eat-l01",
+      "kind": "mixed",
+      "title": "Au menu",
+      "trace": "肉",
+      "words": [
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "meaning": "plat, légumes",
+          "tone": 4,
+          "art": "image:EatVeg"
+        },
+        {
+          "hanzi": "肉",
+          "pinyin": "ròu",
+          "meaning": "viande",
+          "tone": 4,
+          "art": "image:EatMeat"
+        },
+        {
+          "hanzi": "鸡蛋",
+          "pinyin": "jīdàn",
+          "meaning": "œuf",
+          "tone": 1,
+          "art": "image:EatEgg"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我不吃肉。",
+          "pinyin": "Wǒ bù chī ròu.",
+          "meaning": "Je ne mange pas de viande.",
+          "tokens": [
+            "我",
+            "不",
+            "吃",
+            "肉"
+          ],
+          "literal": "je · ne pas · manger · viande"
+        }
+      ]
+    },
+    {
+      "id": "eat-l02",
+      "kind": "phrases",
+      "title": "Faim et soif",
+      "trace": "了",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我饿了。",
+          "pinyin": "Wǒ è le.",
+          "meaning": "J’ai faim.",
+          "tokens": [
+            "我",
+            "饿",
+            "了"
+          ],
+          "literal": "je · affamé · maintenant"
+        },
+        {
+          "hanzi": "我渴了。",
+          "pinyin": "Wǒ kě le.",
+          "meaning": "J’ai soif.",
+          "tokens": [
+            "我",
+            "渴",
+            "了"
+          ],
+          "literal": "je · assoiffé · maintenant"
+        },
+        {
+          "hanzi": "我们去吃饭吧！",
+          "pinyin": "Wǒmen qù chīfàn ba!",
+          "meaning": "Allons manger !",
+          "tokens": [
+            "我们",
+            "去",
+            "吃饭",
+            "吧"
+          ],
+          "literal": "nous · aller · manger · allez"
+        }
+      ]
+    },
+    {
+      "id": "eat-l03",
+      "kind": "phrases",
+      "title": "Commander",
+      "trace": "菜",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "服务员！",
+          "pinyin": "Fúwùyuán!",
+          "meaning": "Serveur !",
+          "tokens": [
+            "服务员"
+          ]
+        },
+        {
+          "hanzi": "我们要点菜。",
+          "pinyin": "Wǒmen yào diǎn cài.",
+          "meaning": "Nous voudrions commander.",
+          "tokens": [
+            "我们",
+            "要",
+            "点",
+            "菜"
+          ],
+          "literal": "nous · voulons · commander · plats"
+        },
+        {
+          "hanzi": "我要这个菜。",
+          "pinyin": "Wǒ yào zhège cài.",
+          "meaning": "Je voudrais ce plat.",
+          "tokens": [
+            "我",
+            "要",
+            "这个",
+            "菜"
+          ],
+          "literal": "je · veux · ce · plat"
+        }
+      ]
+    },
+    {
+      "id": "eat-l04",
+      "kind": "phrases",
+      "title": "L’addition",
+      "trace": "单",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "好吃吗？",
+          "pinyin": "Hǎochī ma?",
+          "meaning": "C’est bon ?",
+          "tokens": [
+            "好吃",
+            "吗"
+          ],
+          "literal": "bon · ?"
+        },
+        {
+          "hanzi": "非常好吃！",
+          "pinyin": "Fēicháng hǎochī!",
+          "meaning": "Vraiment délicieux !",
+          "tokens": [
+            "非常",
+            "好吃"
+          ],
+          "literal": "extrêmement · bon"
+        },
+        {
+          "hanzi": "买单！",
+          "pinyin": "Mǎidān!",
+          "meaning": "L’addition, s’il vous plaît !",
+          "tokens": [
+            "买单"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "好吃吗？",
+          "reply": "非常好吃！"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Au restaurant",
+    "lines": [
+      {
+        "hanzi": "我饿了。我们去吃饭吧！",
+        "pinyin": "Wǒ è le. Wǒmen qù chīfàn ba!",
+        "meaning": "J’ai faim. Allons manger !",
+        "art": "image:VerbEat"
+      },
+      {
+        "hanzi": "服务员！我们要点菜。",
+        "pinyin": "Fúwùyuán! Wǒmen yào diǎn cài.",
+        "meaning": "Serveur ! Nous voudrions commander.",
+        "art": "image:StoryWaiter"
+      },
+      {
+        "hanzi": "我要这个菜。我不吃肉。",
+        "pinyin": "Wǒ yào zhège cài. Wǒ bù chī ròu.",
+        "meaning": "Je voudrais ce plat. Je ne mange pas de viande.",
+        "art": "image:EatVeg"
+      },
+      {
+        "hanzi": "好吃吗？非常好吃！",
+        "pinyin": "Hǎochī ma? Fēicháng hǎochī!",
+        "meaning": "C’est bon ? Vraiment délicieux !",
+        "art": "mika:bravo"
+      },
+      {
+        "hanzi": "服务员，买单！",
+        "pinyin": "Fúwùyuán, mǎidān!",
+        "meaning": "Serveur, l’addition s’il vous plaît !",
+        "art": "image:StoryBill"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Qu’est-ce que Mika ne mange pas ?",
+        "options": [
+          "Les légumes",
+          "Les œufs",
+          "La viande"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Comment est le repas ?",
+        "options": [
+          "Vraiment délicieux",
+          "Pas très bon",
+          "Trop cher"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "note": {
+    "title": "À table",
+    "glyph": "菜",
+    "pinyin": "cài · plat",
+    "body": [
+      "Les plats se posent au milieu de la table et tout le monde partage. On commande pour la table, pas pour soi.",
+      "Ne laisse jamais tes baguettes plantées à la verticale dans un bol de riz : cela rappelle l’encens qu’on brûle pour les morts.",
+      "Quand l’addition arrive, les amis se disputent souvent pour savoir qui aura le droit de payer. Insister fait partie de la politesse."
+    ]
+  }
+}

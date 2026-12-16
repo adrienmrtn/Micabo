@@ -1,0 +1,261 @@
+{
+  "id": "c06",
+  "number": 6,
+  "title": "Manger et boire",
+  "hanzi": "第六章",
+  "lessons": [
+    {
+      "id": "food-l01",
+      "kind": "mixed",
+      "title": "Les boissons",
+      "trace": "茶",
+      "words": [
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "meaning": "thé",
+          "tone": 2,
+          "art": "image:FoodTea"
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "meaning": "eau",
+          "tone": 3,
+          "art": "image:CharWater"
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "meaning": "café",
+          "tone": 1,
+          "art": "image:FoodCoffee"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我喝茶。",
+          "pinyin": "Wǒ hē chá.",
+          "meaning": "Je bois du thé.",
+          "tokens": [
+            "我",
+            "喝",
+            "茶"
+          ],
+          "literal": "je · bois · thé"
+        },
+        {
+          "hanzi": "我喝咖啡。",
+          "pinyin": "Wǒ hē kāfēi.",
+          "meaning": "Je bois du café.",
+          "tokens": [
+            "我",
+            "喝",
+            "咖啡"
+          ],
+          "literal": "je · bois · café"
+        }
+      ]
+    },
+    {
+      "id": "food-l02",
+      "kind": "mixed",
+      "title": "Choses à manger",
+      "trace": "米",
+      "words": [
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "meaning": "riz",
+          "tone": 3,
+          "art": "image:FoodRice"
+        },
+        {
+          "hanzi": "面条",
+          "pinyin": "miàntiáo",
+          "meaning": "nouilles",
+          "tone": 4,
+          "art": "image:FoodNoodles"
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "meaning": "pomme",
+          "tone": 2,
+          "art": "image:FoodApple"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我吃米饭。",
+          "pinyin": "Wǒ chī mǐfàn.",
+          "meaning": "Je mange du riz.",
+          "tokens": [
+            "我",
+            "吃",
+            "米饭"
+          ],
+          "literal": "je · mange · riz"
+        },
+        {
+          "hanzi": "我吃面条。",
+          "pinyin": "Wǒ chī miàntiáo.",
+          "meaning": "Je mange des nouilles.",
+          "tokens": [
+            "我",
+            "吃",
+            "面条"
+          ],
+          "literal": "je · mange · nouilles"
+        }
+      ]
+    },
+    {
+      "id": "food-l03",
+      "kind": "phrases",
+      "title": "Je voudrais…",
+      "trace": "要",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你要什么？",
+          "pinyin": "Nǐ yào shénme?",
+          "meaning": "Qu’est-ce que tu veux ?",
+          "tokens": [
+            "你",
+            "要",
+            "什么"
+          ],
+          "literal": "tu · veux · quoi"
+        },
+        {
+          "hanzi": "我要一杯茶。",
+          "pinyin": "Wǒ yào yì bēi chá.",
+          "meaning": "Je voudrais une tasse de thé.",
+          "tokens": [
+            "我",
+            "要",
+            "一杯",
+            "茶"
+          ],
+          "literal": "je · veux · une tasse · thé"
+        },
+        {
+          "hanzi": "我要一碗面条。",
+          "pinyin": "Wǒ yào yì wǎn miàntiáo.",
+          "meaning": "Je voudrais un bol de nouilles.",
+          "tokens": [
+            "我",
+            "要",
+            "一碗",
+            "面条"
+          ],
+          "literal": "je · veux · un bol · nouilles"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你要什么？",
+          "reply": "我要一杯茶。"
+        }
+      ]
+    },
+    {
+      "id": "food-l04",
+      "kind": "phrases",
+      "title": "J’aime ça",
+      "trace": "果",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我喜欢苹果。",
+          "pinyin": "Wǒ xǐhuan píngguǒ.",
+          "meaning": "J’aime les pommes.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "苹果"
+          ],
+          "literal": "je · aime · pomme"
+        },
+        {
+          "hanzi": "我不喜欢咖啡。",
+          "pinyin": "Wǒ bù xǐhuan kāfēi.",
+          "meaning": "Je n’aime pas le café.",
+          "tokens": [
+            "我",
+            "不",
+            "喜欢",
+            "咖啡"
+          ],
+          "literal": "je · ne pas · aime · café"
+        },
+        {
+          "hanzi": "很好吃！",
+          "pinyin": "Hěn hǎochī!",
+          "meaning": "C’est délicieux !",
+          "tokens": [
+            "很",
+            "好吃"
+          ],
+          "literal": "très · bon à manger"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Au café",
+    "lines": [
+      {
+        "hanzi": "你好！你要什么？",
+        "pinyin": "Nǐ hǎo! Nǐ yào shénme?",
+        "meaning": "Bonjour ! Qu’est-ce que tu veux ?",
+        "art": "mika:happy"
+      },
+      {
+        "hanzi": "我要一杯茶。",
+        "pinyin": "Wǒ yào yì bēi chá.",
+        "meaning": "Je voudrais une tasse de thé.",
+        "art": "image:FoodTea"
+      },
+      {
+        "hanzi": "我不喜欢咖啡。",
+        "pinyin": "Wǒ bù xǐhuan kāfēi.",
+        "meaning": "Je n’aime pas le café.",
+        "art": "image:FoodCoffee"
+      },
+      {
+        "hanzi": "我要一碗面条。",
+        "pinyin": "Wǒ yào yì wǎn miàntiáo.",
+        "meaning": "Je voudrais un bol de nouilles.",
+        "art": "image:FoodNoodles"
+      },
+      {
+        "hanzi": "很好吃！谢谢！",
+        "pinyin": "Hěn hǎochī! Xièxie!",
+        "meaning": "C’est délicieux ! Merci !",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Que boit Mika ?",
+        "options": [
+          "Du café",
+          "De l’eau",
+          "Du thé"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "Que mange Mika ?",
+        "options": [
+          "Du riz",
+          "Des nouilles",
+          "Une pomme"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

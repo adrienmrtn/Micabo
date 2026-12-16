@@ -1,0 +1,284 @@
+{
+  "id": "c05",
+  "number": 5,
+  "title": "D’où je viens",
+  "hanzi": "第五章",
+  "lessons": [
+    {
+      "id": "from-l01",
+      "kind": "characters",
+      "title": "Les pays",
+      "trace": "中",
+      "words": [
+        {
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "meaning": "la Chine",
+          "tone": 1,
+          "art": "emoji:🇨🇳",
+          "hint": "中, c’est le milieu : la Chine est « le pays du milieu »."
+        },
+        {
+          "hanzi": "美国",
+          "pinyin": "Měiguó",
+          "meaning": "les États-Unis",
+          "tone": 3,
+          "art": "emoji:🇺🇸"
+        },
+        {
+          "hanzi": "英国",
+          "pinyin": "Yīngguó",
+          "meaning": "le Royaume-Uni",
+          "tone": 1,
+          "art": "emoji:🇬🇧"
+        },
+        {
+          "hanzi": "法国",
+          "pinyin": "Fǎguó",
+          "meaning": "la France",
+          "tone": 3,
+          "art": "emoji:🇫🇷"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "中国人",
+          "pinyin": "Zhōngguó rén",
+          "meaning": "un Chinois",
+          "tokens": [
+            "中国",
+            "人"
+          ],
+          "literal": "Chine + personne"
+        },
+        {
+          "hanzi": "美国人",
+          "pinyin": "Měiguó rén",
+          "meaning": "un Américain",
+          "tokens": [
+            "美国",
+            "人"
+          ],
+          "literal": "États-Unis + personne"
+        }
+      ]
+    },
+    {
+      "id": "from-l02",
+      "kind": "phrases",
+      "title": "Je viens de…",
+      "trace": "国",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你是哪国人？",
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "meaning": "Tu viens de quel pays ?",
+          "tokens": [
+            "你",
+            "是",
+            "哪国",
+            "人"
+          ],
+          "literal": "tu · es · quel pays · personne"
+        },
+        {
+          "hanzi": "我是美国人。",
+          "pinyin": "Wǒ shì Měiguó rén.",
+          "meaning": "Je suis américain.",
+          "tokens": [
+            "我",
+            "是",
+            "美国",
+            "人"
+          ],
+          "literal": "je · suis · États-Unis · personne"
+        },
+        {
+          "hanzi": "我是英国人。",
+          "pinyin": "Wǒ shì Yīngguó rén.",
+          "meaning": "Je suis britannique.",
+          "tokens": [
+            "我",
+            "是",
+            "英国",
+            "人"
+          ],
+          "literal": "je · suis · Royaume-Uni · personne"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你是哪国人？",
+          "reply": "我是美国人。"
+        }
+      ]
+    },
+    {
+      "id": "from-l03",
+      "kind": "phrases",
+      "title": "Non, je ne suis pas…",
+      "trace": "是",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "他是法国人吗？",
+          "pinyin": "Tā shì Fǎguó rén ma?",
+          "meaning": "Il est français ?",
+          "tokens": [
+            "他",
+            "是",
+            "法国",
+            "人",
+            "吗"
+          ],
+          "literal": "il · est · France · personne · ?"
+        },
+        {
+          "hanzi": "他不是法国人。",
+          "pinyin": "Tā bú shì Fǎguó rén.",
+          "meaning": "Il n’est pas français.",
+          "tokens": [
+            "他",
+            "不是",
+            "法国",
+            "人"
+          ],
+          "literal": "il · n’est pas · France · personne"
+        },
+        {
+          "hanzi": "我不是中国人。",
+          "pinyin": "Wǒ bú shì Zhōngguó rén.",
+          "meaning": "Je ne suis pas chinois.",
+          "tokens": [
+            "我",
+            "不是",
+            "中国",
+            "人"
+          ],
+          "literal": "je · ne suis pas · Chine · personne"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "他是法国人吗？",
+          "reply": "他不是法国人。"
+        }
+      ]
+    },
+    {
+      "id": "from-l04",
+      "kind": "phrases",
+      "title": "Les langues",
+      "trace": "文",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你说中文吗？",
+          "pinyin": "Nǐ shuō Zhōngwén ma?",
+          "meaning": "Tu parles chinois ?",
+          "tokens": [
+            "你",
+            "说",
+            "中文",
+            "吗"
+          ],
+          "literal": "tu · parles · chinois · ?"
+        },
+        {
+          "hanzi": "我说一点中文。",
+          "pinyin": "Wǒ shuō yìdiǎn Zhōngwén.",
+          "meaning": "Je parle un peu chinois.",
+          "tokens": [
+            "我",
+            "说",
+            "一点",
+            "中文"
+          ],
+          "literal": "je · parle · un peu · chinois"
+        },
+        {
+          "hanzi": "我说英文。",
+          "pinyin": "Wǒ shuō Yīngwén.",
+          "meaning": "Je parle anglais.",
+          "tokens": [
+            "我",
+            "说",
+            "英文"
+          ],
+          "literal": "je · parle · anglais"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你说中文吗？",
+          "reply": "我说一点中文。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Tu viens de quel pays ?",
+    "lines": [
+      {
+        "hanzi": "你好！你是哪国人？",
+        "pinyin": "Nǐ hǎo! Nǐ shì nǎ guó rén?",
+        "meaning": "Bonjour ! Tu viens de quel pays ?",
+        "art": "image:StoryGlobe"
+      },
+      {
+        "hanzi": "我是法国人。你是中国人吗？",
+        "pinyin": "Wǒ shì Fǎguó rén. Nǐ shì Zhōngguó rén ma?",
+        "meaning": "Je suis français. Tu es chinois ?",
+        "art": "emoji:🇫🇷"
+      },
+      {
+        "hanzi": "我不是中国人，我是美国人。",
+        "pinyin": "Wǒ bú shì Zhōngguó rén, wǒ shì Měiguó rén.",
+        "meaning": "Je ne suis pas chinois, je suis américain.",
+        "art": "emoji:🇺🇸"
+      },
+      {
+        "hanzi": "你说中文吗？",
+        "pinyin": "Nǐ shuō Zhōngwén ma?",
+        "meaning": "Tu parles chinois ?",
+        "art": "mika:surprised"
+      },
+      {
+        "hanzi": "我说一点中文。",
+        "pinyin": "Wǒ shuō yìdiǎn Zhōngwén.",
+        "meaning": "Je parle un peu chinois.",
+        "art": "mika:wink"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "D’où vient la première personne ?",
+        "options": [
+          "la France",
+          "la Chine",
+          "Le Royaume-Uni"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Quel est le niveau de chinois de l’Américain ?",
+        "options": [
+          "Aucun",
+          "Un peu",
+          "Il ne parle que chinois"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "Le pays du milieu",
+    "glyph": "中",
+    "pinyin": "zhōng · milieu",
+    "body": [
+      "中国, c’est « milieu » plus « pays » : le pays au centre.",
+      "Les autres pays sont nommés d’après leur sonorité, avec des caractères flatteurs. 美国 (les États-Unis) se lit « beau pays », 英国 (le Royaume-Uni) « pays des héros » et 法国 (la France) « pays de la loi »."
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "id": "c17",
+  "number": 17,
+  "title": "À la maison",
+  "hanzi": "第十七章",
+  "lessons": [
+    {
+      "id": "home-l01",
+      "kind": "mixed",
+      "title": "Les meubles",
+      "trace": "床",
+      "words": [
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi",
+          "meaning": "table",
+          "tone": 1,
+          "art": "image:HomeTable"
+        },
+        {
+          "hanzi": "椅子",
+          "pinyin": "yǐzi",
+          "meaning": "chaise",
+          "tone": 3,
+          "art": "image:HomeChair"
+        },
+        {
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "meaning": "lit",
+          "tone": 2,
+          "art": "image:HomeBed"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这是我的床。",
+          "pinyin": "Zhè shì wǒ de chuáng.",
+          "meaning": "C’est mon lit.",
+          "tokens": [
+            "这",
+            "是",
+            "我的",
+            "床"
+          ],
+          "literal": "ceci · est · mon · lit"
+        }
+      ]
+    },
+    {
+      "id": "home-l02",
+      "kind": "mixed",
+      "title": "Les pièces",
+      "trace": "门",
+      "words": [
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "meaning": "chambre",
+          "tone": 2,
+          "art": "image:HomeRoom"
+        },
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "meaning": "porte",
+          "tone": 2,
+          "art": "image:HomeDoor",
+          "hint": "C’est un encadrement de porte."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我的房间很小。",
+          "pinyin": "Wǒ de fángjiān hěn xiǎo.",
+          "meaning": "Ma chambre est petite.",
+          "tokens": [
+            "我的",
+            "房间",
+            "很",
+            "小"
+          ],
+          "literal": "ma · chambre · très · petit"
+        },
+        {
+          "hanzi": "这是我的房间。",
+          "pinyin": "Zhè shì wǒ de fángjiān.",
+          "meaning": "C’est ma chambre.",
+          "tokens": [
+            "这",
+            "是",
+            "我的",
+            "房间"
+          ],
+          "literal": "ceci · est · ma · chambre"
+        }
+      ]
+    },
+    {
+      "id": "home-l03",
+      "kind": "phrases",
+      "title": "C’est où ?",
+      "trace": "上",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "书在哪儿？",
+          "pinyin": "Shū zài nǎr?",
+          "meaning": "Où est le livre ?",
+          "tokens": [
+            "书",
+            "在",
+            "哪儿"
+          ],
+          "literal": "livre · à · où"
+        },
+        {
+          "hanzi": "书在桌子上。",
+          "pinyin": "Shū zài zhuōzi shàng.",
+          "meaning": "Le livre est sur la table.",
+          "tokens": [
+            "书",
+            "在",
+            "桌子",
+            "上"
+          ],
+          "literal": "livre · à · table · sur"
+        },
+        {
+          "hanzi": "猫在床上。",
+          "pinyin": "Māo zài chuáng shàng.",
+          "meaning": "Le chat est sur le lit.",
+          "tokens": [
+            "猫",
+            "在",
+            "床",
+            "上"
+          ],
+          "literal": "chat · à · lit · sur"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "书在哪儿？",
+          "reply": "书在桌子上。"
+        }
+      ]
+    },
+    {
+      "id": "home-l04",
+      "kind": "phrases",
+      "title": "À l’intérieur",
+      "trace": "里",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "手机在房间里。",
+          "pinyin": "Shǒujī zài fángjiān lǐ.",
+          "meaning": "Le téléphone est dans la chambre.",
+          "tokens": [
+            "手机",
+            "在",
+            "房间",
+            "里"
+          ],
+          "literal": "téléphone · à · chambre · dedans"
+        },
+        {
+          "hanzi": "家里有人吗？",
+          "pinyin": "Jiā lǐ yǒu rén ma?",
+          "meaning": "Il y a quelqu’un à la maison ?",
+          "tokens": [
+            "家",
+            "里",
+            "有",
+            "人",
+            "吗"
+          ],
+          "literal": "maison · dedans · avoir · personne · ?"
+        },
+        {
+          "hanzi": "家里没有人。",
+          "pinyin": "Jiā lǐ méiyǒu rén.",
+          "meaning": "Il n’y a personne à la maison.",
+          "tokens": [
+            "家",
+            "里",
+            "没有",
+            "人"
+          ],
+          "literal": "maison · dedans · ne pas avoir · personne"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "家里有人吗？",
+          "reply": "家里没有人。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Où est mon téléphone ?",
+    "lines": [
+      {
+        "hanzi": "我的手机在哪儿？",
+        "pinyin": "Wǒ de shǒujī zài nǎr?",
+        "meaning": "Où est mon téléphone ?",
+        "art": "image:ShopPhone"
+      },
+      {
+        "hanzi": "手机在桌子上吗？",
+        "pinyin": "Shǒujī zài zhuōzi shàng ma?",
+        "meaning": "Le téléphone est sur la table ?",
+        "art": "image:HomeTable"
+      },
+      {
+        "hanzi": "桌子上没有手机。",
+        "pinyin": "Zhuōzi shàng méiyǒu shǒujī.",
+        "meaning": "Il n’y a pas de téléphone sur la table.",
+        "art": "mika:oops"
+      },
+      {
+        "hanzi": "猫在床上。",
+        "pinyin": "Māo zài chuáng shàng.",
+        "meaning": "Le chat est sur le lit.",
+        "art": "image:AnimalCat"
+      },
+      {
+        "hanzi": "手机在床上！谢谢，猫！",
+        "pinyin": "Shǒujī zài chuáng shàng! Xièxie, māo!",
+        "meaning": "Le téléphone est sur le lit ! Merci, le chat !",
+        "art": "image:HomeBed"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Où est-ce que Mika cherche d’abord ?",
+        "options": [
+          "Sur la table",
+          "Sur la chaise",
+          "Dans la chambre"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Où est le téléphone finalement ?",
+        "options": [
+          "Sur la table",
+          "Sur le lit",
+          "À l’école"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "id": "c03",
+  "number": 3,
+  "title": "Les nombres",
+  "hanzi": "第三章",
+  "lessons": [
+    {
+      "id": "num-l01",
+      "kind": "characters",
+      "title": "Un, deux, trois",
+      "trace": "三",
+      "words": [
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "meaning": "un",
+          "tone": 1,
+          "art": "text:1",
+          "hint": "Un trait."
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "meaning": "deux",
+          "tone": 4,
+          "art": "text:2",
+          "hint": "Deux traits."
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān",
+          "meaning": "trois",
+          "tone": 1,
+          "art": "text:3",
+          "hint": "Trois traits."
+        }
+      ],
+      "sentences": []
+    },
+    {
+      "id": "num-l02",
+      "kind": "characters",
+      "title": "Quatre, cinq, six",
+      "trace": "五",
+      "words": [
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "meaning": "quatre",
+          "tone": 4,
+          "art": "text:4"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "meaning": "cinq",
+          "tone": 3,
+          "art": "text:5"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "meaning": "six",
+          "tone": 4,
+          "art": "text:6"
+        }
+      ],
+      "sentences": []
+    },
+    {
+      "id": "num-l03",
+      "kind": "characters",
+      "title": "De sept à dix",
+      "trace": "十",
+      "words": [
+        {
+          "hanzi": "七",
+          "pinyin": "qī",
+          "meaning": "sept",
+          "tone": 1,
+          "art": "text:7"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "meaning": "huit",
+          "tone": 1,
+          "art": "text:8"
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "meaning": "neuf",
+          "tone": 3,
+          "art": "text:9"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí",
+          "meaning": "dix",
+          "tone": 2,
+          "art": "text:10",
+          "hint": "Une croix : toutes les directions, le compte est complet."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "十一",
+          "pinyin": "shíyī",
+          "meaning": "onze",
+          "tokens": [
+            "十",
+            "一"
+          ],
+          "literal": "dix + un"
+        },
+        {
+          "hanzi": "二十",
+          "pinyin": "èrshí",
+          "meaning": "vingt",
+          "tokens": [
+            "二",
+            "十"
+          ],
+          "literal": "deux + dix"
+        },
+        {
+          "hanzi": "九十九",
+          "pinyin": "jiǔshíjiǔ",
+          "meaning": "quatre-vingt-dix-neuf",
+          "tokens": [
+            "九",
+            "十",
+            "九"
+          ],
+          "literal": "neuf + dix + neuf"
+        }
+      ]
+    },
+    {
+      "id": "num-l04",
+      "kind": "phrases",
+      "title": "Quel âge as-tu ?",
+      "trace": "几",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你几岁？",
+          "pinyin": "Nǐ jǐ suì?",
+          "meaning": "Quel âge as-tu ?",
+          "tokens": [
+            "你",
+            "几",
+            "岁"
+          ],
+          "literal": "tu · combien · ans"
+        },
+        {
+          "hanzi": "我二十岁。",
+          "pinyin": "Wǒ èrshí suì.",
+          "meaning": "J’ai vingt ans.",
+          "tokens": [
+            "我",
+            "二十",
+            "岁"
+          ],
+          "literal": "je · vingt · ans"
+        },
+        {
+          "hanzi": "我八岁。",
+          "pinyin": "Wǒ bā suì.",
+          "meaning": "J’ai huit ans.",
+          "tokens": [
+            "我",
+            "八",
+            "岁"
+          ],
+          "literal": "je · huit · ans"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你几岁？",
+          "reply": "我二十岁。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Quel âge as-tu ?",
+    "lines": [
+      {
+        "hanzi": "你好！你几岁？",
+        "pinyin": "Nǐ hǎo! Nǐ jǐ suì?",
+        "meaning": "Bonjour ! Quel âge as-tu ?",
+        "art": "mika:happy"
+      },
+      {
+        "hanzi": "我八岁。",
+        "pinyin": "Wǒ bā suì.",
+        "meaning": "J’ai huit ans.",
+        "art": "image:StoryKid"
+      },
+      {
+        "hanzi": "你几岁？",
+        "pinyin": "Nǐ jǐ suì?",
+        "meaning": "Et toi, quel âge as-tu ?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我二十岁。",
+        "pinyin": "Wǒ èrshí suì.",
+        "meaning": "J’ai vingt ans.",
+        "art": "text:20"
+      },
+      {
+        "hanzi": "二十！你很大！",
+        "pinyin": "Èrshí! Nǐ hěn dà!",
+        "meaning": "Vingt ans ! Tu es vieux !",
+        "art": "mika:surprised"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Quel âge a l’enfant ?",
+        "options": [
+          "Six ans",
+          "Huit ans",
+          "Dix ans"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Quel âge a Mika ?",
+        "options": [
+          "Douze ans",
+          "Vingt ans",
+          "Quatre-vingt-dix-neuf ans"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "Le 8 porte-bonheur, le 4 porte-malheur",
+    "glyph": "八",
+    "pinyin": "bā · huit",
+    "body": [
+      "四 (sì, quatre) se prononce presque comme 死 (sǐ, la mort). En Chine, beaucoup d’immeubles n’ont pas de 4e étage, et on évite le 4 dans les numéros de téléphone.",
+      "八 (bā, huit) ressemble à 发 (fā), comme dans « faire fortune ». Les Jeux olympiques de Pékin ont commencé le 08/08/2008 à 8 h 08 du soir.",
+      "On peut aussi compter jusqu’à dix d’une seule main. Le six, c’est le pouce et le petit doigt tendus, comme un téléphone."
+    ]
+  }
+}
