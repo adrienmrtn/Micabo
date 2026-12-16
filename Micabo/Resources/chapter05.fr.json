@@ -85,7 +85,7 @@
         {
           "hanzi": "我是美国人。",
           "pinyin": "Wǒ shì Měiguó rén.",
-          "meaning": "Je suis américain.",
+          "meaning": "Je suis américain(e).",
           "tokens": [
             "我",
             "是",
@@ -149,7 +149,7 @@
         {
           "hanzi": "我不是中国人。",
           "pinyin": "Wǒ bú shì Zhōngguó rén.",
-          "meaning": "Je ne suis pas chinois.",
+          "meaning": "Je ne suis pas chinois(e).",
           "tokens": [
             "我",
             "不是",
@@ -229,13 +229,13 @@
       {
         "hanzi": "我是法国人。你是中国人吗？",
         "pinyin": "Wǒ shì Fǎguó rén. Nǐ shì Zhōngguó rén ma?",
-        "meaning": "Je suis français. Tu es chinois ?",
+        "meaning": "Je suis français(e). Tu es chinois(e) ?",
         "art": "emoji:🇫🇷"
       },
       {
         "hanzi": "我不是中国人，我是美国人。",
         "pinyin": "Wǒ bú shì Zhōngguó rén, wǒ shì Měiguó rén.",
-        "meaning": "Je ne suis pas chinois, je suis américain.",
+        "meaning": "Je ne suis pas chinois(e), je suis américain(e).",
         "art": "emoji:🇺🇸"
       },
       {

@@ -5476,7 +5476,7 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connecté en tant que %@"
+            "value": "Connecté(e) en tant que %@"
           }
         }
       }
@@ -5486,7 +5486,7 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connecté en tant que %lld"
+            "value": "Connecté(e) en tant que %lld"
           }
         }
       }
