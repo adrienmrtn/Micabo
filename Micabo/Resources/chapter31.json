@@ -1,0 +1,271 @@
+{
+  "id": "c31",
+  "number": 31,
+  "title": "Fruit, rain and years",
+  "hanzi": "第三十一章",
+  "lessons": [
+    {
+      "id": "life-l01",
+      "kind": "mixed",
+      "title": "Fruit",
+      "trace": "苹",
+      "words": [
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐguǒ",
+          "meaning": "fruit",
+          "tone": 3,
+          "art": "image:FoodFruit",
+          "hint": "“Water fruit”: juicy things that grow on trees."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "你喜欢什么水果？",
+          "pinyin": "Nǐ xǐhuan shénme shuǐguǒ?",
+          "meaning": "What fruit do you like?",
+          "tokens": [
+            "你",
+            "喜欢",
+            "什么",
+            "水果"
+          ],
+          "literal": "you · like · what · fruit"
+        },
+        {
+          "hanzi": "我喜欢苹果。",
+          "pinyin": "Wǒ xǐhuan píngguǒ.",
+          "meaning": "I like apples.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "苹果"
+          ],
+          "literal": "I · like · apple"
+        },
+        {
+          "hanzi": "我爱吃水果。",
+          "pinyin": "Wǒ ài chī shuǐguǒ.",
+          "meaning": "I love eating fruit.",
+          "tokens": [
+            "我",
+            "爱",
+            "吃",
+            "水果"
+          ],
+          "literal": "I · love · eat · fruit"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你喜欢什么水果？",
+          "reply": "我喜欢苹果。"
+        }
+      ]
+    },
+    {
+      "id": "life-l02",
+      "kind": "phrases",
+      "title": "Is it raining?",
+      "trace": "今",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "今天下雨吗？",
+          "pinyin": "Jīntiān xià yǔ ma?",
+          "meaning": "Is it raining today?",
+          "tokens": [
+            "今天",
+            "下雨",
+            "吗"
+          ],
+          "literal": "today · rain · ?"
+        },
+        {
+          "hanzi": "今天不下雨。",
+          "pinyin": "Jīntiān bú xià yǔ.",
+          "meaning": "It isn’t raining today.",
+          "tokens": [
+            "今天",
+            "不",
+            "下雨"
+          ],
+          "literal": "today · not · rain"
+        },
+        {
+          "hanzi": "明天会下雨。",
+          "pinyin": "Míngtiān huì xià yǔ.",
+          "meaning": "It will rain tomorrow.",
+          "tokens": [
+            "明天",
+            "会",
+            "下雨"
+          ],
+          "literal": "tomorrow · will · rain"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "今天下雨吗？",
+          "reply": "今天不下雨。"
+        }
+      ]
+    },
+    {
+      "id": "life-l03",
+      "kind": "phrases",
+      "title": "How’s the weather?",
+      "trace": "样",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+          "meaning": "How’s the weather today?",
+          "tokens": [
+            "今天",
+            "天气",
+            "怎么样"
+          ],
+          "literal": "today · weather · how is it"
+        },
+        {
+          "hanzi": "今天天气很好。",
+          "pinyin": "Jīntiān tiānqì hěn hǎo.",
+          "meaning": "The weather is nice today.",
+          "tokens": [
+            "今天",
+            "天气",
+            "很",
+            "好"
+          ],
+          "literal": "today · weather · very · good"
+        },
+        {
+          "hanzi": "北京的冬天很冷。",
+          "pinyin": "Běijīng de dōngtiān hěn lěng.",
+          "meaning": "Winter in Beijing is cold.",
+          "tokens": [
+            "北京",
+            "的",
+            "冬天",
+            "很",
+            "冷"
+          ],
+          "literal": "Beijing · ’s · winter · very · cold"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "今天天气怎么样？",
+          "reply": "今天天气很好。"
+        }
+      ]
+    },
+    {
+      "id": "life-l04",
+      "kind": "phrases",
+      "title": "For years",
+      "trace": "岁",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你今年几岁？",
+          "pinyin": "Nǐ jīnnián jǐ suì?",
+          "meaning": "How old are you this year?",
+          "tokens": [
+            "你",
+            "今年",
+            "几",
+            "岁"
+          ],
+          "literal": "you · this year · how many · years old"
+        },
+        {
+          "hanzi": "我学了一年汉语。",
+          "pinyin": "Wǒ xué le yì nián Hànyǔ.",
+          "meaning": "I’ve studied Chinese for a year.",
+          "tokens": [
+            "我",
+            "学",
+            "了",
+            "一",
+            "年",
+            "汉语"
+          ],
+          "literal": "I · study · done · one · year · Chinese"
+        },
+        {
+          "hanzi": "我在北京住了三年。",
+          "pinyin": "Wǒ zài Běijīng zhù le sān nián.",
+          "meaning": "I lived in Beijing for three years.",
+          "tokens": [
+            "我",
+            "在",
+            "北京",
+            "住",
+            "了",
+            "三",
+            "年"
+          ],
+          "literal": "I · at · Beijing · live · done · three · year"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Rain in Beijing",
+    "lines": [
+      {
+        "hanzi": "今天天气怎么样？",
+        "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+        "meaning": "How’s the weather today?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "今天下雨，很冷。",
+        "pinyin": "Jīntiān xià yǔ, hěn lěng.",
+        "meaning": "It’s raining today, and it’s cold.",
+        "art": "image:StoryUmbrella"
+      },
+      {
+        "hanzi": "我在家吃水果。",
+        "pinyin": "Wǒ zài jiā chī shuǐguǒ.",
+        "meaning": "I’m at home eating fruit.",
+        "art": "image:FoodFruit"
+      },
+      {
+        "hanzi": "我在北京住了三年。",
+        "pinyin": "Wǒ zài Běijīng zhù le sān nián.",
+        "meaning": "I have lived in Beijing for three years.",
+        "art": "image:CityBeijing"
+      },
+      {
+        "hanzi": "北京的冬天很冷，我很喜欢北京。",
+        "pinyin": "Běijīng de dōngtiān hěn lěng, wǒ hěn xǐhuan Běijīng.",
+        "meaning": "Winter in Beijing is cold, and I really like Beijing.",
+        "art": "mika:happy"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the weather like today?",
+        "options": [
+          "Sunny",
+          "Rainy",
+          "Snowy"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "How long has Mika lived in Beijing?",
+        "options": [
+          "One year",
+          "Three years",
+          "Ten years"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "id": "c23",
+  "number": 23,
+  "title": "Family and love",
+  "hanzi": "第二十三章",
+  "lessons": [
+    {
+      "id": "love-l01",
+      "kind": "mixed",
+      "title": "Son and daughter",
+      "trace": "儿",
+      "words": [
+        {
+          "hanzi": "儿子",
+          "pinyin": "érzi",
+          "meaning": "son",
+          "tone": 2,
+          "art": "image:FamSon"
+        },
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ’ér",
+          "meaning": "daughter",
+          "tone": 3,
+          "art": "image:FamDaughter",
+          "hint": "女 is female, 儿 is child."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这是我儿子。",
+          "pinyin": "Zhè shì wǒ érzi.",
+          "meaning": "This is my son.",
+          "tokens": [
+            "这",
+            "是",
+            "我",
+            "儿子"
+          ],
+          "literal": "this · is · my · son"
+        },
+        {
+          "hanzi": "这是我女儿。",
+          "pinyin": "Zhè shì wǒ nǚ’ér.",
+          "meaning": "This is my daughter.",
+          "tokens": [
+            "这",
+            "是",
+            "我",
+            "女儿"
+          ],
+          "literal": "this · is · my · daughter"
+        }
+      ]
+    },
+    {
+      "id": "love-l02",
+      "kind": "phrases",
+      "title": "And",
+      "trace": "和",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我有一个儿子和一个女儿。",
+          "pinyin": "Wǒ yǒu yí ge érzi hé yí ge nǚ’ér.",
+          "meaning": "I have a son and a daughter.",
+          "tokens": [
+            "我",
+            "有",
+            "一个",
+            "儿子",
+            "和",
+            "一个",
+            "女儿"
+          ],
+          "literal": "I · have · one · son · and · one · daughter"
+        },
+        {
+          "hanzi": "我和哥哥去学校。",
+          "pinyin": "Wǒ hé gēge qù xuéxiào.",
+          "meaning": "My older brother and I go to school.",
+          "tokens": [
+            "我",
+            "和",
+            "哥哥",
+            "去",
+            "学校"
+          ],
+          "literal": "I · and · older brother · go · school"
+        },
+        {
+          "hanzi": "我喜欢猫和狗。",
+          "pinyin": "Wǒ xǐhuan māo hé gǒu.",
+          "meaning": "I like cats and dogs.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "猫",
+            "和",
+            "狗"
+          ],
+          "literal": "I · like · cat · and · dog"
+        }
+      ]
+    },
+    {
+      "id": "love-l03",
+      "kind": "phrases",
+      "title": "All of us",
+      "trace": "都",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我们都是学生。",
+          "pinyin": "Wǒmen dōu shì xuésheng.",
+          "meaning": "We are all students.",
+          "tokens": [
+            "我们",
+            "都",
+            "是",
+            "学生"
+          ],
+          "literal": "we · all · are · student"
+        },
+        {
+          "hanzi": "爸爸和妈妈都很好。",
+          "pinyin": "Bàba hé māma dōu hěn hǎo.",
+          "meaning": "Mum and dad are both well.",
+          "tokens": [
+            "爸爸",
+            "和",
+            "妈妈",
+            "都",
+            "很",
+            "好"
+          ],
+          "literal": "dad · and · mum · both · very · good"
+        },
+        {
+          "hanzi": "他们都喜欢喝茶。",
+          "pinyin": "Tāmen dōu xǐhuan hē chá.",
+          "meaning": "They all like drinking tea.",
+          "tokens": [
+            "他们",
+            "都",
+            "喜欢",
+            "喝",
+            "茶"
+          ],
+          "literal": "they · all · like · drink · tea"
+        }
+      ]
+    },
+    {
+      "id": "love-l04",
+      "kind": "mixed",
+      "title": "Love",
+      "trace": "爱",
+      "words": [
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning": "to love",
+          "tone": 4,
+          "art": "symbol:heart.fill"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我爱你。",
+          "pinyin": "Wǒ ài nǐ.",
+          "meaning": "I love you.",
+          "tokens": [
+            "我",
+            "爱",
+            "你"
+          ],
+          "literal": "I · love · you"
+        },
+        {
+          "hanzi": "妈妈爱我。",
+          "pinyin": "Māma ài wǒ.",
+          "meaning": "Mum loves me.",
+          "tokens": [
+            "妈妈",
+            "爱",
+            "我"
+          ],
+          "literal": "mum · love · me"
+        },
+        {
+          "hanzi": "我爱我的家。",
+          "pinyin": "Wǒ ài wǒ de jiā.",
+          "meaning": "I love my family.",
+          "tokens": [
+            "我",
+            "爱",
+            "我的",
+            "家"
+          ],
+          "literal": "I · love · my · family"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Mika’s family",
+    "lines": [
+      {
+        "hanzi": "这是我的家。",
+        "pinyin": "Zhè shì wǒ de jiā.",
+        "meaning": "This is my family.",
+        "art": "image:StoryFamily"
+      },
+      {
+        "hanzi": "我有一个儿子和一个女儿。",
+        "pinyin": "Wǒ yǒu yí ge érzi hé yí ge nǚ’ér.",
+        "meaning": "I have a son and a daughter.",
+        "art": "image:FamSon"
+      },
+      {
+        "hanzi": "我儿子八岁，我女儿六岁。",
+        "pinyin": "Wǒ érzi bā suì, wǒ nǚ’ér liù suì.",
+        "meaning": "My son is eight and my daughter is six.",
+        "art": "image:FamDaughter"
+      },
+      {
+        "hanzi": "他们都喜欢猫和狗。",
+        "pinyin": "Tāmen dōu xǐhuan māo hé gǒu.",
+        "meaning": "They both like cats and dogs.",
+        "art": "image:AnimalCat"
+      },
+      {
+        "hanzi": "我爱我的家！",
+        "pinyin": "Wǒ ài wǒ de jiā!",
+        "meaning": "I love my family!",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How many children are there?",
+        "options": [
+          "One",
+          "Two",
+          "Three"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "How old is the daughter?",
+        "options": [
+          "Six",
+          "Eight",
+          "Ten"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

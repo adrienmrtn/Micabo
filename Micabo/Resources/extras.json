@@ -525,6 +525,201 @@
    ],
    "note": "Small suns being born: stars."
   },
+  "和": {
+   "pinyin": "hé",
+   "meaning": "and",
+   "parts": [
+    {
+     "piece": "禾",
+     "gloss": "grain"
+    },
+    {
+     "piece": "口",
+     "gloss": "mouth"
+    }
+   ],
+   "note": "禾 (hé) gives the sound. 口 is the mouth."
+  },
+  "读": {
+   "pinyin": "dú",
+   "meaning": "to read",
+   "parts": [
+    {
+     "piece": "讠",
+     "gloss": "words"
+    },
+    {
+     "piece": "卖",
+     "gloss": "to sell"
+    }
+   ],
+   "note": "讠 on the left means words: reading is saying words aloud."
+  },
+  "语": {
+   "pinyin": "yǔ",
+   "meaning": "language",
+   "parts": [
+    {
+     "piece": "讠",
+     "gloss": "words"
+    },
+    {
+     "piece": "吾",
+     "gloss": "I, me"
+    }
+   ],
+   "note": "讠 on the left means words. 吾 (wú) gives the sound."
+  },
+  "认": {
+   "pinyin": "rèn",
+   "meaning": "to recognise",
+   "parts": [
+    {
+     "piece": "讠",
+     "gloss": "words"
+    },
+    {
+     "piece": "人",
+     "gloss": "person"
+    }
+   ],
+   "note": "Putting a name to a person: to recognise."
+  },
+  "请": {
+   "pinyin": "qǐng",
+   "meaning": "please",
+   "parts": [
+    {
+     "piece": "讠",
+     "gloss": "words"
+    },
+    {
+     "piece": "青",
+     "gloss": "green-blue"
+    }
+   ],
+   "note": "讠 on the left means words. 青 (qīng) gives the sound."
+  },
+  "杯": {
+   "pinyin": "bēi",
+   "meaning": "cup",
+   "parts": [
+    {
+     "piece": "木",
+     "gloss": "wood"
+    },
+    {
+     "piece": "不",
+     "gloss": "not"
+    }
+   ],
+   "note": "Cups were once carved from wood. 不 (bù) hints at the sound."
+  },
+  "住": {
+   "pinyin": "zhù",
+   "meaning": "to live",
+   "parts": [
+    {
+     "piece": "亻",
+     "gloss": "person"
+    },
+    {
+     "piece": "主",
+     "gloss": "master"
+    }
+   ],
+   "note": "A person who is master of the place: living there."
+  },
+  "姐": {
+   "pinyin": "jiě",
+   "meaning": "older sister",
+   "parts": [
+    {
+     "piece": "女",
+     "gloss": "female"
+    },
+    {
+     "piece": "且",
+     "gloss": "moreover"
+    }
+   ],
+   "note": "女 gives the meaning. 且 (qiě) gives the sound."
+  },
+  "哪": {
+   "pinyin": "nǎ",
+   "meaning": "which",
+   "parts": [
+    {
+     "piece": "口",
+     "gloss": "mouth"
+    },
+    {
+     "piece": "那",
+     "gloss": "that"
+    }
+   ],
+   "note": "那 (nà, that) with a mouth in front: asking “which?”."
+  },
+  "分": {
+   "pinyin": "fēn",
+   "meaning": "to divide, minute",
+   "parts": [
+    {
+     "piece": "八",
+     "gloss": "to split"
+    },
+    {
+     "piece": "刀",
+     "gloss": "knife"
+    }
+   ],
+   "note": "A knife splitting something in two. A minute is a slice of an hour."
+  },
+  "本": {
+   "pinyin": "běn",
+   "meaning": "root; counts books",
+   "parts": [
+    {
+     "piece": "木",
+     "gloss": "tree"
+    },
+    {
+     "piece": "一",
+     "gloss": "one line"
+    }
+   ],
+   "note": "A line marking the foot of the tree: the root, the origin."
+  },
+  "样": {
+   "pinyin": "yàng",
+   "meaning": "manner, kind",
+   "parts": [
+    {
+     "piece": "木",
+     "gloss": "wood"
+    },
+    {
+     "piece": "羊",
+     "gloss": "sheep"
+    }
+   ],
+   "note": "木 on the left. 羊 (yáng) gives the sound."
+  },
+  "苹": {
+   "pinyin": "píng",
+   "meaning": "apple",
+   "parts": [
+    {
+     "piece": "艹",
+     "gloss": "plant"
+    },
+    {
+     "piece": "平",
+     "gloss": "flat"
+    }
+   ],
+   "note": "艹 on top means plants. 平 (píng) gives the sound."
+  },
   "饭": {
    "pinyin": "fàn",
    "meaning": "meal, rice",
@@ -765,6 +960,24 @@
     "床",
     "猫",
     "红色"
+   ]
+  },
+  "hours-l01": {
+   "theme": "parts of the day",
+   "intruders": [
+    "书",
+    "猫",
+    "茶",
+    "车"
+   ]
+  },
+  "learn-l01": {
+   "theme": "study words",
+   "intruders": [
+    "狗",
+    "雨",
+    "床",
+    "肉"
    ]
   },
   "past-l04": {
