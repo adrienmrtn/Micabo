@@ -360,8 +360,12 @@ private struct ActivityCard: View {
 struct SettingsView: View {
     @EnvironmentObject private var model: AppModel
     @Environment(\.dismiss) private var dismiss
+    @EnvironmentObject private var auth: AuthController
     @State private var showPaywall = false
     @State private var confirmReset = false
+    @State private var showSignIn = false
+    @State private var confirmSignOut = false
+    @State private var confirmDelete = false
 
     private var version: String {
         Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "0.1.0"
@@ -374,6 +378,34 @@ struct SettingsView: View {
                     TextField("First name", text: $model.name)
                         .textContentType(.givenName)
                         .autocorrectionDisabled()
+                }
+
+                Section {
+                    if let user = auth.user {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(user.label)
+                                .font(.mi(16, .heavy))
+                            if let email = user.email, !email.isEmpty {
+                                Text(email)
+                                    .font(.mi(13, .semibold))
+                                    .foregroundStyle(Color.miMuted)
+                            }
+                        }
+                        Button("Sign out") { confirmSignOut = true }
+                        Button("Delete my account", role: .destructive) { confirmDelete = true }
+                    } else {
+                        Button {
+                            showSignIn = true
+                        } label: {
+                            Label("Sign in or create an account", systemImage: "person.crop.circle.badge.plus")
+                        }
+                    }
+                } header: {
+                    Text("Account")
+                } footer: {
+                    Text(auth.user == nil
+                         ? "Without an account, your progress stays on this iPhone only."
+                         : "Your progress is saved to your account and follows you to a new iPhone.")
                 }
 
                 Section("Learning") {
@@ -434,6 +466,25 @@ struct SettingsView: View {
             if model.remindersEnabled { scheduleReminder() }
         }
         .onChange(of: model.hapticsEnabled) { _, _ in Haptics.selection() }
+        .sheet(isPresented: $showSignIn) {
+            SignInView(title: "Save your progress", subtitle: "Sign in to keep your lessons and your streak on every device.")
+        }
+        .confirmationDialog("Sign out?", isPresented: $confirmSignOut, titleVisibility: .visible) {
+            Button("Sign out") {
+                Task { await auth.signOut() }
+            }
+            Button("Cancel", role: .cancel) {}
+        } message: {
+            Text("Your progress stays on this iPhone and on your account.")
+        }
+        .alert("Delete your account?", isPresented: $confirmDelete) {
+            Button("Delete", role: .destructive) {
+                Task { _ = await auth.deleteAccount() }
+            }
+            Button("Cancel", role: .cancel) {}
+        } message: {
+            Text("This permanently deletes your Micabo account and everything saved to it. It cannot be undone.")
+        }
         .confirmationDialog("Restart onboarding?", isPresented: $confirmReset, titleVisibility: .visible) {
             Button("Restart", role: .destructive) {
                 dismiss()

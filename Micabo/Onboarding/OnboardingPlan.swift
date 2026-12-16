@@ -604,6 +604,7 @@ enum Reminders {
 
 struct AccountStep: View {
     @EnvironmentObject private var flow: OnboardingState
+    @EnvironmentObject private var auth: AuthController
 
     var body: some View {
         OnboardingPage(
@@ -611,12 +612,27 @@ struct AccountStep: View {
             subtitle: "Keep your plan and your streak on every device."
         ) {
             VStack(spacing: 12) {
-                // Placeholders: wire to Sign in with Apple, Google and email auth.
-                PrimaryButton("Continue with Apple", kind: .dark, icon: "apple.logo") { flow.next() }
-                PrimaryButton("Continue with Google", kind: .outline, icon: "g.circle.fill") { flow.next() }
-                PrimaryButton("Continue with email", kind: .soft, icon: "envelope.fill") { flow.next() }
+                if let user = auth.user {
+                    HStack(spacing: 12) {
+                        CheckMark(size: 28, color: .miGreen)
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text("Signed in as \(user.label)")
+                                .font(.mi(16, .black))
+                                .foregroundStyle(Color.miInk)
+                            Text("Your progress is saved to your account.")
+                                .font(.mi(13, .semibold))
+                                .foregroundStyle(Color.miInk2)
+                        }
+                        Spacer(minLength: 0)
+                    }
+                    .padding(14)
+                    .background(Color.miGreenSoft, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+                    PrimaryButton("Continue") { flow.next() }
+                } else {
+                    SignInPanel()
+                }
 
-                Text("By continuing you agree to our [Terms](https://example.com/terms) and [Privacy Policy](https://example.com/privacy).")
+                Text("By continuing you agree to our [Terms](https://micabo.app/terms) and [Privacy Policy](https://micabo.app/privacy).")
                     .font(.mi(12, .semibold))
                     .foregroundStyle(Color.miMuted2)
                     .tint(.miBlue)
@@ -624,7 +640,12 @@ struct AccountStep: View {
                     .padding(.top, 8)
             }
         } footer: {
-            LinkButton("Maybe later") { flow.next() }
+            if auth.user == nil {
+                LinkButton("Maybe later") { flow.next() }
+            }
+        }
+        .onChange(of: auth.session?.user.id) { old, signedIn in
+            if old == nil, signedIn != nil { flow.next() }
         }
     }
 }
