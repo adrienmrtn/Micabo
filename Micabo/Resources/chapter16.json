@@ -192,5 +192,69 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "A sick day",
+    "lines": [
+      {
+        "hanzi": "你怎么了？",
+        "pinyin": "Nǐ zěnme le?",
+        "meaning": "What’s wrong?",
+        "art": "mika:surprised"
+      },
+      {
+        "hanzi": "我头疼，我很累。",
+        "pinyin": "Wǒ tóu téng, wǒ hěn lèi.",
+        "meaning": "I have a headache, I’m tired.",
+        "art": "image:BodyHead"
+      },
+      {
+        "hanzi": "我生病了。我去看医生。",
+        "pinyin": "Wǒ shēngbìng le. Wǒ qù kàn yīshēng.",
+        "meaning": "I’m sick. I’m going to see a doctor.",
+        "art": "image:BodyDoctor"
+      },
+      {
+        "hanzi": "多喝水。",
+        "pinyin": "Duō hē shuǐ.",
+        "meaning": "Drink more water.",
+        "art": "image:CharWater"
+      },
+      {
+        "hanzi": "我好多了，谢谢！",
+        "pinyin": "Wǒ hǎo duō le, xièxie!",
+        "meaning": "I’m much better, thank you!",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is wrong with Mika?",
+        "options": [
+          "A headache",
+          "Hunger",
+          "Nothing"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "What is the doctor’s advice?",
+        "options": [
+          "Sleep more",
+          "Drink more water",
+          "Eat noodles"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "Drink hot water",
+    "glyph": "水",
+    "pinyin": "shuǐ · water",
+    "body": [
+      "多喝热水, “drink more hot water”, is the advice you will hear for a cold, a headache or a bad day.",
+      "Many people drink their water warm all year round, and restaurants often serve it hot without being asked. Plenty of people carry a flask everywhere."
+    ]
+  }
 }

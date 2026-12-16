@@ -209,5 +209,69 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "A new friend",
+    "lines": [
+      {
+        "hanzi": "他是我朋友。他是学生。",
+        "pinyin": "Tā shì wǒ péngyou. Tā shì xuésheng.",
+        "meaning": "He’s my friend. He’s a student.",
+        "art": "image:FriendStudent"
+      },
+      {
+        "hanzi": "你会说中文吗？我会一点。",
+        "pinyin": "Nǐ huì shuō Zhōngwén ma? Wǒ huì yìdiǎn.",
+        "meaning": "Can you speak Chinese? I can a little.",
+        "art": "mika:wink"
+      },
+      {
+        "hanzi": "你想吃什么？我想吃面条。",
+        "pinyin": "Nǐ xiǎng chī shénme? Wǒ xiǎng chī miàntiáo.",
+        "meaning": "What do you want to eat? I want noodles.",
+        "art": "image:FoodNoodles"
+      },
+      {
+        "hanzi": "我们一起去，好吗？",
+        "pinyin": "Wǒmen yìqǐ qù, hǎo ma?",
+        "meaning": "Shall we go together?",
+        "art": "image:FriendFriends"
+      },
+      {
+        "hanzi": "太好了！我们是朋友。",
+        "pinyin": "Tài hǎo le! Wǒmen shì péngyou.",
+        "meaning": "Great! We’re friends.",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Mika’s friend do?",
+        "options": [
+          "He’s a teacher",
+          "He’s a student",
+          "He’s a doctor"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "What do they want to eat?",
+        "options": [
+          "Rice",
+          "Apples",
+          "Noodles"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "note": {
+    "title": "Old Wang, Little Li",
+    "glyph": "老",
+    "pinyin": "lǎo · old",
+    "body": [
+      "In a Chinese name the family name comes first. In 王小明, the family name is 王 (Wáng).",
+      "Friends and colleagues often call each other 老 (old) or 小 (little) plus the family name: 老王, 小李. “Old” is a mark of respect here. It is the same 老 as in 老师, teacher."
+    ]
+  }
 }

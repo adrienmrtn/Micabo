@@ -209,5 +209,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "Rain, snow, sun",
+    "lines": [
+      {
+        "hanzi": "今天天气怎么样？",
+        "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+        "meaning": "How’s the weather today?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "今天下雨，很冷。",
+        "pinyin": "Jīntiān xià yǔ, hěn lěng.",
+        "meaning": "It’s raining today, it’s cold.",
+        "art": "image:WxRain"
+      },
+      {
+        "hanzi": "明天下雪。",
+        "pinyin": "Míngtiān xià xuě.",
+        "meaning": "It will snow tomorrow.",
+        "art": "image:WxSnow"
+      },
+      {
+        "hanzi": "我不喜欢冬天。冬天太冷了！",
+        "pinyin": "Wǒ bù xǐhuan dōngtiān. Dōngtiān tài lěng le!",
+        "meaning": "I don’t like winter. Winter is too cold!",
+        "art": "image:SeasonWinter"
+      },
+      {
+        "hanzi": "我很喜欢夏天！",
+        "pinyin": "Wǒ hěn xǐhuan xiàtiān!",
+        "meaning": "I really like summer!",
+        "art": "image:SeasonSummer"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What will the weather be tomorrow?",
+        "options": [
+          "Rain",
+          "Snow",
+          "Wind"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Which season does Mika like?",
+        "options": [
+          "Winter",
+          "Spring",
+          "Summer"
+        ],
+        "answer": 2
+      }
+    ]
+  }
 }

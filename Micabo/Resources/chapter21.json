@@ -213,5 +213,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "Lost in the city",
+    "lines": [
+      {
+        "hanzi": "请问，医院在哪儿？",
+        "pinyin": "Qǐngwèn, yīyuàn zài nǎr?",
+        "meaning": "Excuse me, where is the hospital?",
+        "art": "image:PlaceHospital"
+      },
+      {
+        "hanzi": "往前走，往左走。",
+        "pinyin": "Wǎng qián zǒu, wǎng zuǒ zǒu.",
+        "meaning": "Go straight, then go left.",
+        "art": "image:DirRoad"
+      },
+      {
+        "hanzi": "医院很远。",
+        "pinyin": "Yīyuàn hěn yuǎn.",
+        "meaning": "The hospital is far.",
+        "art": "mika:oops"
+      },
+      {
+        "hanzi": "我坐地铁去。地铁在右边。",
+        "pinyin": "Wǒ zuò dìtiě qù. Dìtiě zài yòubian.",
+        "meaning": "I go by subway. The subway is on the right.",
+        "art": "image:DirSubway"
+      },
+      {
+        "hanzi": "谢谢你！不客气。",
+        "pinyin": "Xièxie nǐ! Bú kèqi.",
+        "meaning": "Thank you! You’re welcome.",
+        "art": "mika:happy"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is Mika looking for?",
+        "options": [
+          "The school",
+          "The hospital",
+          "The shop"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "How does Mika get there?",
+        "options": [
+          "By subway",
+          "By train",
+          "By car"
+        ],
+        "answer": 0
+      }
+    ]
+  }
 }

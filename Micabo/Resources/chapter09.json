@@ -209,5 +209,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "The trip",
+    "lines": [
+      {
+        "hanzi": "你去哪儿？",
+        "pinyin": "Nǐ qù nǎr?",
+        "meaning": "Where are you going?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我去学校。",
+        "pinyin": "Wǒ qù xuéxiào.",
+        "meaning": "I’m going to school.",
+        "art": "image:PlaceSchool"
+      },
+      {
+        "hanzi": "我坐火车。",
+        "pinyin": "Wǒ zuò huǒchē.",
+        "meaning": "I take the train.",
+        "art": "image:MoveTrain"
+      },
+      {
+        "hanzi": "明天我们去中国！",
+        "pinyin": "Míngtiān wǒmen qù Zhōngguó!",
+        "meaning": "Tomorrow we’re going to China!",
+        "art": "emoji:🇨🇳"
+      },
+      {
+        "hanzi": "我们坐飞机去中国。",
+        "pinyin": "Wǒmen zuò fēijī qù Zhōngguó.",
+        "meaning": "We’re flying to China.",
+        "art": "image:MovePlane"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How does Mika get to school?",
+        "options": [
+          "By car",
+          "By train",
+          "By plane"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Where are they going tomorrow?",
+        "options": [
+          "To the hospital",
+          "To the shop",
+          "To China"
+        ],
+        "answer": 2
+      }
+    ]
+  }
 }

@@ -69,7 +69,9 @@ Everything the learner does is kept on the device (`App/AppModel.swift`).
 
 Lessons are data, not screens. `Micabo/Resources/chapterNN.json` holds the words, sentences and traced
 character of each lesson. There are twenty-two chapters. A lesson is `characters` (picture-like characters, then combined),
-`phrases` (whole sentences, never grammar words on their own) or `mixed` (pictured words, then sentences); `Content/LessonEngine.swift` turns a lesson into its exercises. To add a
+`phrases` (whole sentences, never grammar words on their own) or `mixed` (pictured words, then sentences); `Content/LessonEngine.swift` turns a lesson into its exercises. Each chapter also
+has a `story` (five illustrated sentences made of the chapter's words, then two comprehension questions) shown after its last lesson, and about
+every other chapter a `note` (a short culture card from Mika, nothing to answer) shown after its second lesson; both live in `Story/StoryView.swift`. To add a
 chapter, add a `chapterNN.json` with the same shape and list it in `ContentStore`.
 
 Stroke outlines and stroke order in `Micabo/Resources/strokes.json` come from

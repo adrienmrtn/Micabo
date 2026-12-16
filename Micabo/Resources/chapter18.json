@@ -174,5 +174,70 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "At the restaurant",
+    "lines": [
+      {
+        "hanzi": "我饿了。我们去吃饭吧！",
+        "pinyin": "Wǒ è le. Wǒmen qù chīfàn ba!",
+        "meaning": "I’m hungry. Let’s go eat!",
+        "art": "image:VerbEat"
+      },
+      {
+        "hanzi": "服务员！我们要点菜。",
+        "pinyin": "Fúwùyuán! Wǒmen yào diǎn cài.",
+        "meaning": "Waiter! We’d like to order.",
+        "art": "image:StoryWaiter"
+      },
+      {
+        "hanzi": "我要这个菜。我不吃肉。",
+        "pinyin": "Wǒ yào zhège cài. Wǒ bù chī ròu.",
+        "meaning": "I’d like this dish. I don’t eat meat.",
+        "art": "image:EatVeg"
+      },
+      {
+        "hanzi": "好吃吗？非常好吃！",
+        "pinyin": "Hǎochī ma? Fēicháng hǎochī!",
+        "meaning": "Is it good? Really delicious!",
+        "art": "mika:bravo"
+      },
+      {
+        "hanzi": "服务员，买单！",
+        "pinyin": "Fúwùyuán, mǎidān!",
+        "meaning": "Waiter, the bill please!",
+        "art": "image:StoryBill"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Mika not eat?",
+        "options": [
+          "Vegetables",
+          "Eggs",
+          "Meat"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "How is the food?",
+        "options": [
+          "Really delicious",
+          "Not so good",
+          "Too expensive"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "note": {
+    "title": "At the table",
+    "glyph": "菜",
+    "pinyin": "cài · dish",
+    "body": [
+      "Dishes go in the middle of the table and everyone shares. You order for the table, not for yourself.",
+      "Never leave your chopsticks standing upright in a bowl of rice: it looks like incense burned for the dead.",
+      "When the bill comes, friends often argue over who gets to pay. Insisting is part of being polite."
+    ]
+  }
 }

@@ -220,5 +220,69 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "My day",
+    "lines": [
+      {
+        "hanzi": "早上我喝咖啡。",
+        "pinyin": "Zǎoshang wǒ hē kāfēi.",
+        "meaning": "In the morning I drink coffee.",
+        "art": "image:FoodCoffee"
+      },
+      {
+        "hanzi": "我今天工作。",
+        "pinyin": "Wǒ jīntiān gōngzuò.",
+        "meaning": "I work today.",
+        "art": "image:VerbWork"
+      },
+      {
+        "hanzi": "晚上我学习中文。",
+        "pinyin": "Wǎnshang wǒ xuéxí Zhōngwén.",
+        "meaning": "In the evening I study Chinese.",
+        "art": "image:VerbStudy"
+      },
+      {
+        "hanzi": "我看书，听音乐。",
+        "pinyin": "Wǒ kàn shū, tīng yīnyuè.",
+        "meaning": "I read and listen to music.",
+        "art": "image:VerbListen"
+      },
+      {
+        "hanzi": "我想睡觉。晚安！",
+        "pinyin": "Wǒ xiǎng shuìjiào. Wǎn’ān!",
+        "meaning": "I want to sleep. Good night!",
+        "art": "image:VerbSleep"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Mika do in the morning?",
+        "options": [
+          "Drinks coffee",
+          "Studies Chinese",
+          "Sleeps"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "When does Mika study Chinese?",
+        "options": [
+          "In the morning",
+          "In the evening",
+          "Tomorrow"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "Have you eaten?",
+    "glyph": "吃",
+    "pinyin": "chī · to eat",
+    "body": [
+      "Among neighbours and friends, 你吃了吗？ (“Have you eaten?”) is a warm way to say hello. It is not an invitation to lunch.",
+      "The usual answer is simply 吃了, “I have”. Food is how people show they care, so asking about it is asking about you."
+    ]
+  }
 }

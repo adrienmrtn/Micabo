@@ -196,5 +196,69 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "A phone call",
+    "lines": [
+      {
+        "hanzi": "喂，你好！我是 Mika。",
+        "pinyin": "Wéi, nǐ hǎo! Wǒ shì Mika.",
+        "meaning": "Hello? It’s Mika.",
+        "art": "image:ShopPhone"
+      },
+      {
+        "hanzi": "你今天有时间吗？",
+        "pinyin": "Nǐ jīntiān yǒu shíjiān ma?",
+        "meaning": "Do you have time today?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我今天很忙。我明天有时间。",
+        "pinyin": "Wǒ jīntiān hěn máng. Wǒ míngtiān yǒu shíjiān.",
+        "meaning": "I’m busy today. I have time tomorrow.",
+        "art": "image:VerbWork"
+      },
+      {
+        "hanzi": "我们七点见。我们在学校见。",
+        "pinyin": "Wǒmen qī diǎn jiàn. Wǒmen zài xuéxiào jiàn.",
+        "meaning": "Let’s meet at seven. Let’s meet at the school.",
+        "art": "image:PlaceSchool"
+      },
+      {
+        "hanzi": "好，明天见！",
+        "pinyin": "Hǎo, míngtiān jiàn!",
+        "meaning": "Okay, see you tomorrow!",
+        "art": "mika:wink"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When is Mika’s friend free?",
+        "options": [
+          "Today",
+          "Tomorrow",
+          "Never"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Where do they meet?",
+        "options": [
+          "At the school",
+          "At the shop",
+          "At home"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "note": {
+    "title": "Numbers that talk",
+    "glyph": "88",
+    "pinyin": "bā bā · bye-bye",
+    "body": [
+      "Online, numbers stand in for words that sound alike. 88 (bā bā) is “bye-bye”.",
+      "520 (wǔ èr líng) sounds a bit like 我爱你 (wǒ ài nǐ), “I love you”, so the 20th of May has become a day for couples. And 666 means “awesome”."
+    ]
+  }
 }

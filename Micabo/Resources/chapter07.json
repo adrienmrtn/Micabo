@@ -187,5 +187,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "At the market",
+    "lines": [
+      {
+        "hanzi": "我想买衣服。",
+        "pinyin": "Wǒ xiǎng mǎi yīfu.",
+        "meaning": "I want to buy clothes.",
+        "art": "image:ShopClothes"
+      },
+      {
+        "hanzi": "这个多少钱？",
+        "pinyin": "Zhège duōshao qián?",
+        "meaning": "How much is this one?",
+        "art": "image:StoryPriceTag"
+      },
+      {
+        "hanzi": "二十五块。",
+        "pinyin": "Èrshíwǔ kuài.",
+        "meaning": "Twenty-five yuan.",
+        "art": "text:25"
+      },
+      {
+        "hanzi": "太贵了！便宜一点，好吗？",
+        "pinyin": "Tài guì le! Piányi yìdiǎn, hǎo ma?",
+        "meaning": "Too expensive! A bit cheaper, okay?",
+        "art": "mika:surprised"
+      },
+      {
+        "hanzi": "十块。好，我要这个！",
+        "pinyin": "Shí kuài. Hǎo, wǒ yào zhège!",
+        "meaning": "Ten yuan. Okay, I’ll take this one!",
+        "art": "text:10"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the first price?",
+        "options": [
+          "10 yuan",
+          "20 yuan",
+          "25 yuan"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "How much does Mika pay in the end?",
+        "options": [
+          "10 yuan",
+          "15 yuan",
+          "25 yuan"
+        ],
+        "answer": 0
+      }
+    ]
+  }
 }

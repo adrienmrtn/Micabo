@@ -185,5 +185,70 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "How old are you?",
+    "lines": [
+      {
+        "hanzi": "你好！你几岁？",
+        "pinyin": "Nǐ hǎo! Nǐ jǐ suì?",
+        "meaning": "Hello! How old are you?",
+        "art": "mika:happy"
+      },
+      {
+        "hanzi": "我八岁。",
+        "pinyin": "Wǒ bā suì.",
+        "meaning": "I’m eight.",
+        "art": "image:StoryKid"
+      },
+      {
+        "hanzi": "你几岁？",
+        "pinyin": "Nǐ jǐ suì?",
+        "meaning": "And how old are you?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我二十岁。",
+        "pinyin": "Wǒ èrshí suì.",
+        "meaning": "I’m twenty.",
+        "art": "text:20"
+      },
+      {
+        "hanzi": "二十！你很大！",
+        "pinyin": "Èrshí! Nǐ hěn dà!",
+        "meaning": "Twenty! You’re so old!",
+        "art": "mika:surprised"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How old is the child?",
+        "options": [
+          "Six",
+          "Eight",
+          "Ten"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "How old is Mika?",
+        "options": [
+          "Twelve",
+          "Twenty",
+          "Ninety-nine"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "Lucky 8, unlucky 4",
+    "glyph": "八",
+    "pinyin": "bā · eight",
+    "body": [
+      "四 (sì, four) sounds almost like 死 (sǐ, death). Many buildings in China have no 4th floor, and people avoid 4 in phone numbers.",
+      "八 (bā, eight) sounds like 发 (fā), as in getting rich. The Beijing Olympics opened on 08/08/2008 at 8:08 in the evening.",
+      "You can also count to ten on one hand. Six is the thumb and little finger held out, like a phone."
+    ]
+  }
 }

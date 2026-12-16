@@ -223,5 +223,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "A hot day out",
+    "lines": [
+      {
+        "hanzi": "今天不冷，今天很热！",
+        "pinyin": "Jīntiān bù lěng, jīntiān hěn rè!",
+        "meaning": "It’s not cold today, it’s hot!",
+        "art": "image:DescHot"
+      },
+      {
+        "hanzi": "人很多。",
+        "pinyin": "Rén hěn duō.",
+        "meaning": "There are a lot of people.",
+        "art": "image:DescMany"
+      },
+      {
+        "hanzi": "他是我哥哥。他很高。",
+        "pinyin": "Tā shì wǒ gēge. Tā hěn gāo.",
+        "meaning": "He’s my older brother. He’s tall.",
+        "art": "image:DescTall"
+      },
+      {
+        "hanzi": "她是我姐姐。她很漂亮。",
+        "pinyin": "Tā shì wǒ jiějie. Tā hěn piàoliang.",
+        "meaning": "She’s my older sister. She’s pretty.",
+        "art": "image:DescPretty"
+      },
+      {
+        "hanzi": "我不高，我很小！",
+        "pinyin": "Wǒ bù gāo, wǒ hěn xiǎo!",
+        "meaning": "I’m not tall, I’m small!",
+        "art": "mika:wink"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the weather like?",
+        "options": [
+          "Cold",
+          "Hot",
+          "Not so good"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Who is tall?",
+        "options": [
+          "Mika",
+          "The older sister",
+          "The older brother"
+        ],
+        "answer": 2
+      }
+    ]
+  }
 }

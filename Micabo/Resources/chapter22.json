@@ -217,5 +217,69 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "A year of travels",
+    "lines": [
+      {
+        "hanzi": "去年我去了法国。",
+        "pinyin": "Qùnián wǒ qù le Fǎguó.",
+        "meaning": "Last year I went to France.",
+        "art": "emoji:🇫🇷"
+      },
+      {
+        "hanzi": "昨天我去了商店。我买了一本书。",
+        "pinyin": "Zuótiān wǒ qù le shāngdiàn. Wǒ mǎi le yì běn shū.",
+        "meaning": "Yesterday I went to the shop. I bought a book.",
+        "art": "image:ShopBook"
+      },
+      {
+        "hanzi": "今年我学习中文。",
+        "pinyin": "Jīnnián wǒ xuéxí Zhōngwén.",
+        "meaning": "This year I’m studying Chinese.",
+        "art": "image:VerbStudy"
+      },
+      {
+        "hanzi": "明年我想去中国。",
+        "pinyin": "Míngnián wǒ xiǎng qù Zhōngguó.",
+        "meaning": "Next year I want to go to China.",
+        "art": "image:MovePlane"
+      },
+      {
+        "hanzi": "我会说中文！太好了！",
+        "pinyin": "Wǒ huì shuō Zhōngwén! Tài hǎo le!",
+        "meaning": "I can speak Chinese! Great!",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where did Mika go last year?",
+        "options": [
+          "China",
+          "France",
+          "The USA"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "What did Mika buy yesterday?",
+        "options": [
+          "A phone",
+          "Clothes",
+          "A book"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "note": {
+    "title": "Twelve animals",
+    "glyph": "马",
+    "pinyin": "mǎ · horse",
+    "body": [
+      "Each year belongs to one of twelve animals: rat, ox, tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog and pig. Then the cycle starts again.",
+      "People ask 你属什么？ (“What is your animal?”). It is also a discreet way to work out someone’s age. You already know one of the twelve: 马."
+    ]
+  }
 }
