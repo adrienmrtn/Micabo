@@ -1,0 +1,284 @@
+{
+  "id": "c25",
+  "number": 25,
+  "title": "Learning Chinese",
+  "hanzi": "第二十五章",
+  "lessons": [
+    {
+      "id": "learn-l01",
+      "kind": "mixed",
+      "title": "Read and write",
+      "trace": "读",
+      "words": [
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "meaning": "to read aloud, to study",
+          "tone": 2,
+          "art": "image:VerbRead"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "meaning": "to write",
+          "tone": 3,
+          "art": "image:VerbWrite"
+        },
+        {
+          "hanzi": "字",
+          "pinyin": "zì",
+          "meaning": "character",
+          "tone": 4,
+          "art": "text:字"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我读书。",
+          "pinyin": "Wǒ dú shū.",
+          "meaning": "I read.",
+          "tokens": [
+            "我",
+            "读",
+            "书"
+          ],
+          "literal": "I · read · book"
+        },
+        {
+          "hanzi": "我写字。",
+          "pinyin": "Wǒ xiě zì.",
+          "meaning": "I write characters.",
+          "tokens": [
+            "我",
+            "写",
+            "字"
+          ],
+          "literal": "I · write · character"
+        },
+        {
+          "hanzi": "这个字很好看。",
+          "pinyin": "Zhège zì hěn hǎokàn.",
+          "meaning": "This character looks nice.",
+          "tokens": [
+            "这个",
+            "字",
+            "很",
+            "好看"
+          ],
+          "literal": "this · character · very · good-looking"
+        }
+      ]
+    },
+    {
+      "id": "learn-l02",
+      "kind": "mixed",
+      "title": "Classmates",
+      "trace": "同",
+      "words": [
+        {
+          "hanzi": "同学",
+          "pinyin": "tóngxué",
+          "meaning": "classmate",
+          "tone": 2,
+          "art": "image:FriendClassmates",
+          "hint": "同 is same, 学 is study: someone who studies with you."
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ",
+          "meaning": "the Chinese language",
+          "tone": 4,
+          "art": "text:汉语"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "他是我的同学。",
+          "pinyin": "Tā shì wǒ de tóngxué.",
+          "meaning": "He is my classmate.",
+          "tokens": [
+            "他",
+            "是",
+            "我的",
+            "同学"
+          ],
+          "literal": "he · is · my · classmate"
+        },
+        {
+          "hanzi": "我们学习汉语。",
+          "pinyin": "Wǒmen xuéxí Hànyǔ.",
+          "meaning": "We study Chinese.",
+          "tokens": [
+            "我们",
+            "学习",
+            "汉语"
+          ],
+          "literal": "we · study · Chinese"
+        }
+      ]
+    },
+    {
+      "id": "learn-l03",
+      "kind": "phrases",
+      "title": "A little",
+      "trace": "语",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你会说汉语吗？",
+          "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+          "meaning": "Can you speak Chinese?",
+          "tokens": [
+            "你",
+            "会",
+            "说",
+            "汉语",
+            "吗"
+          ],
+          "literal": "you · can · speak · Chinese · ?"
+        },
+        {
+          "hanzi": "我会说一点儿汉语。",
+          "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+          "meaning": "I can speak a little Chinese.",
+          "tokens": [
+            "我",
+            "会",
+            "说",
+            "一点儿",
+            "汉语"
+          ],
+          "literal": "I · can · speak · a little · Chinese"
+        },
+        {
+          "hanzi": "我会写一点儿汉字。",
+          "pinyin": "Wǒ huì xiě yìdiǎnr Hànzì.",
+          "meaning": "I can write a few Chinese characters.",
+          "tokens": [
+            "我",
+            "会",
+            "写",
+            "一点儿",
+            "汉字"
+          ],
+          "literal": "I · can · write · a little · Chinese characters"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你会说汉语吗？",
+          "reply": "我会说一点儿汉语。"
+        }
+      ]
+    },
+    {
+      "id": "learn-l04",
+      "kind": "phrases",
+      "title": "Counting books",
+      "trace": "本",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你有几本书？",
+          "pinyin": "Nǐ yǒu jǐ běn shū?",
+          "meaning": "How many books do you have?",
+          "tokens": [
+            "你",
+            "有",
+            "几",
+            "本",
+            "书"
+          ],
+          "literal": "you · have · how many · (volume) · book"
+        },
+        {
+          "hanzi": "我有三本书。",
+          "pinyin": "Wǒ yǒu sān běn shū.",
+          "meaning": "I have three books.",
+          "tokens": [
+            "我",
+            "有",
+            "三",
+            "本",
+            "书"
+          ],
+          "literal": "I · have · three · (volume) · book"
+        },
+        {
+          "hanzi": "这本书很好。",
+          "pinyin": "Zhè běn shū hěn hǎo.",
+          "meaning": "This book is good.",
+          "tokens": [
+            "这",
+            "本",
+            "书",
+            "很",
+            "好"
+          ],
+          "literal": "this · (volume) · book · very · good"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你有几本书？",
+          "reply": "我有三本书。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Chinese class",
+    "lines": [
+      {
+        "hanzi": "我和同学学习汉语。",
+        "pinyin": "Wǒ hé tóngxué xuéxí Hànyǔ.",
+        "meaning": "My classmates and I study Chinese.",
+        "art": "mika:happy"
+      },
+      {
+        "hanzi": "老师说，请读这个字。",
+        "pinyin": "Lǎoshī shuō, qǐng dú zhège zì.",
+        "meaning": "The teacher says: please read this character.",
+        "art": "image:FriendTeacher"
+      },
+      {
+        "hanzi": "我会读，我不会写。",
+        "pinyin": "Wǒ huì dú, wǒ bú huì xiě.",
+        "meaning": "I can read it, but I can’t write it.",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我有三本书。",
+        "pinyin": "Wǒ yǒu sān běn shū.",
+        "meaning": "I have three books.",
+        "art": "image:ShopBook"
+      },
+      {
+        "hanzi": "我会说一点儿汉语了！",
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ le!",
+        "meaning": "I can speak a little Chinese now!",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What can Mika not do yet?",
+        "options": [
+          "Read the character",
+          "Write the character",
+          "Speak"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "How many books does Mika have?",
+        "options": [
+          "Two",
+          "Three",
+          "Five"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

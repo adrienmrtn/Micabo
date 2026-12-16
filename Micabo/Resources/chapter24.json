@@ -1,0 +1,271 @@
+{
+  "id": "c24",
+  "number": 24,
+  "title": "My things",
+  "hanzi": "第二十四章",
+  "lessons": [
+    {
+      "id": "thing-l01",
+      "kind": "mixed",
+      "title": "Screens",
+      "trace": "脑",
+      "words": [
+        {
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo",
+          "meaning": "computer",
+          "tone": 4,
+          "art": "image:ThingComputer",
+          "hint": "“Electric brain”."
+        },
+        {
+          "hanzi": "电视",
+          "pinyin": "diànshì",
+          "meaning": "television",
+          "tone": 4,
+          "art": "image:ThingTV",
+          "hint": "“Electric vision”."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我有一个电脑。",
+          "pinyin": "Wǒ yǒu yí ge diànnǎo.",
+          "meaning": "I have a computer.",
+          "tokens": [
+            "我",
+            "有",
+            "一个",
+            "电脑"
+          ],
+          "literal": "I · have · one · computer"
+        },
+        {
+          "hanzi": "我晚上看电视。",
+          "pinyin": "Wǒ wǎnshang kàn diànshì.",
+          "meaning": "I watch television in the evening.",
+          "tokens": [
+            "我",
+            "晚上",
+            "看",
+            "电视"
+          ],
+          "literal": "I · evening · watch · television"
+        }
+      ]
+    },
+    {
+      "id": "thing-l02",
+      "kind": "mixed",
+      "title": "A cup and other things",
+      "trace": "杯",
+      "words": [
+        {
+          "hanzi": "杯子",
+          "pinyin": "bēizi",
+          "meaning": "cup, glass",
+          "tone": 1,
+          "art": "image:ThingCup"
+        },
+        {
+          "hanzi": "东西",
+          "pinyin": "dōngxi",
+          "meaning": "thing, stuff",
+          "tone": 1,
+          "art": "image:ThingStuff",
+          "hint": "Literally “east-west”: anything you can carry."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这是我的杯子。",
+          "pinyin": "Zhè shì wǒ de bēizi.",
+          "meaning": "This is my cup.",
+          "tokens": [
+            "这",
+            "是",
+            "我的",
+            "杯子"
+          ],
+          "literal": "this · is · my · cup"
+        },
+        {
+          "hanzi": "我想买东西。",
+          "pinyin": "Wǒ xiǎng mǎi dōngxi.",
+          "meaning": "I want to go shopping.",
+          "tokens": [
+            "我",
+            "想",
+            "买",
+            "东西"
+          ],
+          "literal": "I · would like · buy · things"
+        }
+      ]
+    },
+    {
+      "id": "thing-l03",
+      "kind": "phrases",
+      "title": "That one",
+      "trace": "那",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "那是什么？",
+          "pinyin": "Nà shì shénme?",
+          "meaning": "What is that?",
+          "tokens": [
+            "那",
+            "是",
+            "什么"
+          ],
+          "literal": "that · is · what"
+        },
+        {
+          "hanzi": "那是我的电脑。",
+          "pinyin": "Nà shì wǒ de diànnǎo.",
+          "meaning": "That is my computer.",
+          "tokens": [
+            "那",
+            "是",
+            "我的",
+            "电脑"
+          ],
+          "literal": "that · is · my · computer"
+        },
+        {
+          "hanzi": "那个杯子很漂亮。",
+          "pinyin": "Nàge bēizi hěn piàoliang.",
+          "meaning": "That cup is pretty.",
+          "tokens": [
+            "那个",
+            "杯子",
+            "很",
+            "漂亮"
+          ],
+          "literal": "that · cup · very · pretty"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "那是什么？",
+          "reply": "那是我的电脑。"
+        }
+      ]
+    },
+    {
+      "id": "thing-l04",
+      "kind": "phrases",
+      "title": "These and those",
+      "trace": "些",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "这些是什么？",
+          "pinyin": "Zhèxiē shì shénme?",
+          "meaning": "What are these?",
+          "tokens": [
+            "这些",
+            "是",
+            "什么"
+          ],
+          "literal": "these · are · what"
+        },
+        {
+          "hanzi": "这些是我的书。",
+          "pinyin": "Zhèxiē shì wǒ de shū.",
+          "meaning": "These are my books.",
+          "tokens": [
+            "这些",
+            "是",
+            "我的",
+            "书"
+          ],
+          "literal": "these · are · my · book"
+        },
+        {
+          "hanzi": "那些东西很贵。",
+          "pinyin": "Nàxiē dōngxi hěn guì.",
+          "meaning": "Those things are expensive.",
+          "tokens": [
+            "那些",
+            "东西",
+            "很",
+            "贵"
+          ],
+          "literal": "those · things · very · expensive"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "这些是什么？",
+          "reply": "这些是我的书。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Mika’s desk",
+    "lines": [
+      {
+        "hanzi": "这是我的桌子。",
+        "pinyin": "Zhè shì wǒ de zhuōzi.",
+        "meaning": "This is my desk.",
+        "art": "image:StoryDesk"
+      },
+      {
+        "hanzi": "这是我的电脑，那是我的杯子。",
+        "pinyin": "Zhè shì wǒ de diànnǎo, nà shì wǒ de bēizi.",
+        "meaning": "This is my computer and that is my cup.",
+        "art": "image:ThingComputer"
+      },
+      {
+        "hanzi": "这些书都是我的。",
+        "pinyin": "Zhèxiē shū dōu shì wǒ de.",
+        "meaning": "These books are all mine.",
+        "art": "image:ShopBook"
+      },
+      {
+        "hanzi": "那个电视很大，很贵！",
+        "pinyin": "Nàge diànshì hěn dà, hěn guì!",
+        "meaning": "That television is big and expensive!",
+        "art": "image:ThingTV"
+      },
+      {
+        "hanzi": "我喜欢我的东西。",
+        "pinyin": "Wǒ xǐhuan wǒ de dōngxi.",
+        "meaning": "I like my things.",
+        "art": "mika:happy"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is big and expensive?",
+        "options": [
+          "The cup",
+          "The television",
+          "The computer"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Whose books are they?",
+        "options": [
+          "Mika’s",
+          "A friend’s",
+          "The teacher’s"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "note": {
+    "title": "East-west means stuff",
+    "glyph": "东",
+    "pinyin": "dōng · east",
+    "body": [
+      "东西 is “east” plus “west”, and it means a thing. Chinese loves building a word from two opposites: 多少 (many-few) is “how much”, and 大小 (big-small) is “size”.",
+      "Modern inventions are named just as plainly. 电 is electricity: 电脑 is an electric brain, 电话 is electric speech and 电影 is electric shadows."
+    ]
+  }
+}

@@ -164,7 +164,11 @@ struct LearnView: View {
     }
 
     private var levelFraction: Double {
-        min(1, Double(model.learnedWords.count) / Double(ContentStore.levelWordCount))
+        min(1, Double(levelWordsMet) / Double(ContentStore.levelWordCount))
+    }
+
+    private var levelWordsMet: Int {
+        ContentStore.shared.levelWordsMet(in: model.completedLessons)
     }
 
     private var levelProgress: some View {
@@ -173,7 +177,7 @@ struct LearnView: View {
                 (Text("HSK 1").font(.mi(15, .black)).foregroundColor(.miInk)
                     + Text(" · Beginner").font(.mi(13, .bold)).foregroundColor(.miMuted))
                 Spacer()
-                Text("\(model.learnedWords.count) of \(ContentStore.levelWordCount) words")
+                Text("\(levelWordsMet) of \(ContentStore.levelWordCount) words")
                     .font(.mi(13, .bold))
                     .foregroundStyle(Color.miMuted)
                     .monospacedDigit()

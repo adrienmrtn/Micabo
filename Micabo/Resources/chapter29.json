@@ -1,0 +1,279 @@
+{
+  "id": "c29",
+  "number": 29,
+  "title": "Good manners",
+  "hanzi": "第二十九章",
+  "lessons": [
+    {
+      "id": "polite-l01",
+      "kind": "mixed",
+      "title": "Mr and Miss",
+      "trace": "先",
+      "words": [
+        {
+          "hanzi": "先生",
+          "pinyin": "xiānsheng",
+          "meaning": "Mr, sir",
+          "tone": 1,
+          "art": "image:PersonMr",
+          "hint": "Goes after the family name: 王先生."
+        },
+        {
+          "hanzi": "小姐",
+          "pinyin": "xiǎojiě",
+          "meaning": "Miss",
+          "tone": 3,
+          "art": "image:PersonMiss",
+          "hint": "After a family name: 李小姐. On its own it can sound rude today."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "王先生，你好！",
+          "pinyin": "Wáng xiānsheng, nǐ hǎo!",
+          "meaning": "Hello, Mr Wang!",
+          "tokens": [
+            "王",
+            "先生",
+            "你好"
+          ],
+          "literal": "Wang · Mr · hello"
+        },
+        {
+          "hanzi": "李小姐是老师。",
+          "pinyin": "Lǐ xiǎojiě shì lǎoshī.",
+          "meaning": "Miss Li is a teacher.",
+          "tokens": [
+            "李",
+            "小姐",
+            "是",
+            "老师"
+          ],
+          "literal": "Li · Miss · is · teacher"
+        }
+      ]
+    },
+    {
+      "id": "polite-l02",
+      "kind": "phrases",
+      "title": "Nice to meet you",
+      "trace": "认",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你认识他吗？",
+          "pinyin": "Nǐ rènshi tā ma?",
+          "meaning": "Do you know him?",
+          "tokens": [
+            "你",
+            "认识",
+            "他",
+            "吗"
+          ],
+          "literal": "you · know · him · ?"
+        },
+        {
+          "hanzi": "我不认识他。",
+          "pinyin": "Wǒ bú rènshi tā.",
+          "meaning": "I don’t know him.",
+          "tokens": [
+            "我",
+            "不",
+            "认识",
+            "他"
+          ],
+          "literal": "I · not · know · him"
+        },
+        {
+          "hanzi": "认识你很高兴。",
+          "pinyin": "Rènshi nǐ hěn gāoxìng.",
+          "meaning": "Nice to meet you.",
+          "tokens": [
+            "认识",
+            "你",
+            "很",
+            "高兴"
+          ],
+          "literal": "know · you · very · happy"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你认识他吗？",
+          "reply": "我不认识他。"
+        }
+      ]
+    },
+    {
+      "id": "polite-l03",
+      "kind": "phrases",
+      "title": "On the phone",
+      "trace": "姐",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我想打电话。",
+          "pinyin": "Wǒ xiǎng dǎ diànhuà.",
+          "meaning": "I’d like to make a phone call.",
+          "tokens": [
+            "我",
+            "想",
+            "打电话"
+          ],
+          "literal": "I · would like · make a call"
+        },
+        {
+          "hanzi": "妈妈在打电话。",
+          "pinyin": "Māma zài dǎ diànhuà.",
+          "meaning": "Mum is on the phone.",
+          "tokens": [
+            "妈妈",
+            "在",
+            "打电话"
+          ],
+          "literal": "mum · in the middle of · make a call"
+        },
+        {
+          "hanzi": "喂，王先生在吗？",
+          "pinyin": "Wéi, Wáng xiānsheng zài ma?",
+          "meaning": "Hello, is Mr Wang there?",
+          "tokens": [
+            "喂",
+            "王",
+            "先生",
+            "在",
+            "吗"
+          ],
+          "literal": "hello · Wang · Mr · there · ?"
+        }
+      ]
+    },
+    {
+      "id": "polite-l04",
+      "kind": "phrases",
+      "title": "Please and sorry",
+      "trace": "请",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "请坐。",
+          "pinyin": "Qǐng zuò.",
+          "meaning": "Please sit down.",
+          "tokens": [
+            "请",
+            "坐"
+          ],
+          "literal": "please · sit"
+        },
+        {
+          "hanzi": "请喝茶。",
+          "pinyin": "Qǐng hē chá.",
+          "meaning": "Please have some tea.",
+          "tokens": [
+            "请",
+            "喝",
+            "茶"
+          ],
+          "literal": "please · drink · tea"
+        },
+        {
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!",
+          "meaning": "Thank you!",
+          "tokens": [
+            "谢谢"
+          ]
+        },
+        {
+          "hanzi": "不客气。",
+          "pinyin": "Bú kèqi.",
+          "meaning": "You’re welcome.",
+          "tokens": [
+            "不客气"
+          ]
+        },
+        {
+          "hanzi": "对不起！",
+          "pinyin": "Duìbuqǐ!",
+          "meaning": "Sorry!",
+          "tokens": [
+            "对不起"
+          ]
+        },
+        {
+          "hanzi": "没关系。",
+          "pinyin": "Méi guānxi.",
+          "meaning": "It’s all right.",
+          "tokens": [
+            "没关系"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "谢谢！",
+          "reply": "不客气。"
+        },
+        {
+          "ask": "对不起！",
+          "reply": "没关系。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "A phone call",
+    "lines": [
+      {
+        "hanzi": "喂，王先生在吗？",
+        "pinyin": "Wéi, Wáng xiānsheng zài ma?",
+        "meaning": "Hello, is Mr Wang there?",
+        "art": "image:StoryPhoneCall"
+      },
+      {
+        "hanzi": "对不起，他不在。",
+        "pinyin": "Duìbuqǐ, tā bú zài.",
+        "meaning": "Sorry, he isn’t here.",
+        "art": "mika:oops"
+      },
+      {
+        "hanzi": "没关系。你认识李小姐吗？",
+        "pinyin": "Méi guānxi. Nǐ rènshi Lǐ xiǎojiě ma?",
+        "meaning": "That’s all right. Do you know Miss Li?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "认识，她是我的老师。",
+        "pinyin": "Rènshi, tā shì wǒ de lǎoshī.",
+        "meaning": "I do, she is my teacher.",
+        "art": "image:FriendTeacher"
+      },
+      {
+        "hanzi": "谢谢，再见！",
+        "pinyin": "Xièxie, zàijiàn!",
+        "meaning": "Thank you, goodbye!",
+        "art": "mika:wink"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Is Mr Wang there?",
+        "options": [
+          "Yes",
+          "No",
+          "He is asleep"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Who is Miss Li?",
+        "options": [
+          "A doctor",
+          "A classmate",
+          "A teacher"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}
