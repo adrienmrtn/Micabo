@@ -165,10 +165,10 @@
         {
           "hanzi": "女",
           "pinyin": "nǚ",
-          "meaning": "woman",
+          "meaning": "female",
           "tone": 3,
           "art": "image:CharWoman",
-          "hint": "It is a woman, drawn with a few strokes."
+          "hint": "A woman drawn with a few strokes. On its own it means female; add 人 (person) to say woman."
         },
         {
           "hanzi": "子",
@@ -196,7 +196,7 @@
             "女",
             "人"
           ],
-          "literal": "woman + person"
+          "literal": "female + person"
         },
         {
           "hanzi": "好人",
