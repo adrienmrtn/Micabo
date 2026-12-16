@@ -1,15 +1,93 @@
 import SwiftUI
 
-/// Premium screen. Prices are placeholders: wire the two plans to StoreKit products.
+/// Premium screen. Prices, the free trial and the purchase come from the App Store (`Store`).
 struct PaywallView: View {
-    enum Plan { case yearly, monthly }
+    enum Plan {
+        case yearly, weekly
+
+        var productID: String {
+            switch self {
+            case .yearly: Store.yearlyID
+            case .weekly: Store.weeklyID
+            }
+        }
+    }
 
     let onClose: () -> Void
 
-    @State private var plan: Plan = .yearly
+    @EnvironmentObject private var store: Store
+    @EnvironmentObject private var auth: AuthController
 
-    /// Placeholder until StoreKit provides localized prices.
+    @State private var plan: Plan = .yearly
+    @State private var isWorking = false
+    @State private var message: String?
+
     private let pricePlaceholder = "—"
+
+    private var trial: String? { store.trial(plan.productID) }
+
+    private var buttonTitle: String {
+        if let trial { return "Try \(trial) free" }
+        return "Continue"
+    }
+
+    /// What will be charged and when, as the App Store requires next to the button.
+    private var terms: String {
+        guard let price = store.price(plan.productID) else {
+            return store.catalog == .unavailable
+                ? "Prices could not be loaded. Check your connection."
+                : "Loading prices…"
+        }
+        let period = plan == .yearly ? "year" : "week"
+        if let trial {
+            return "\(trial) free, then \(price) per \(period). Renews until cancelled."
+        }
+        return "\(price) per \(period). Renews until cancelled."
+    }
+
+    private var yearlyDetail: String {
+        if let perMonth = store.yearlyPerMonth {
+            return "\(perMonth) per month, billed yearly"
+        }
+        return "Billed yearly"
+    }
+
+    private func purchase() {
+        guard !isWorking else { return }
+        isWorking = true
+        message = nil
+        Task {
+            let outcome = await store.buy(plan.productID, account: auth.session?.user.id)
+            isWorking = false
+            switch outcome {
+            case .purchased:
+                Haptics.success()
+                onClose()
+            case .cancelled:
+                break
+            case .pending:
+                message = "Your purchase is waiting for approval. Premium will open as soon as it is confirmed."
+            case .failed(let reason):
+                message = reason
+            }
+        }
+    }
+
+    private func restore() {
+        guard !isWorking else { return }
+        isWorking = true
+        message = nil
+        Task {
+            let found = await store.restore()
+            isWorking = false
+            if found {
+                Haptics.success()
+                onClose()
+            } else {
+                message = "No Premium subscription was found on this Apple account."
+            }
+        }
+    }
 
     private let features = [
         "Every chapter, from HSK 1 to HSK 3",
@@ -43,11 +121,22 @@ struct PaywallView: View {
                 .padding(.top, 22)
 
                 VStack(spacing: 12) {
-                    planCard(.yearly, title: "Yearly", detail: "\(pricePlaceholder) per month, billed yearly", badge: "Best value")
-                    planCard(.monthly, title: "Monthly", detail: "Cancel anytime", badge: nil)
+                    planCard(.yearly, title: "Yearly", detail: yearlyDetail, badge: "Best value")
+                    planCard(.weekly, title: "Weekly", detail: "Cancel anytime", badge: nil)
                 }
                 .padding(.horizontal, 24)
                 .padding(.top, 24)
+
+                if let message {
+                    Text(message)
+                        .font(.mi(14, .bold))
+                        .foregroundStyle(Color.miInk)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(14)
+                        .background(Color.miYellowSoft, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                        .padding(.horizontal, 24)
+                        .padding(.top, 16)
+                }
             }
         }
         .scrollBounceBehavior(.basedOnSize)
@@ -55,27 +144,44 @@ struct PaywallView: View {
         .background(Color.white)
         .safeAreaInset(edge: .bottom, spacing: 0) {
             VStack(spacing: 2) {
-                PrimaryButton("Continue") {
-                    // Placeholder: start the purchase for `plan` here.
-                    Haptics.success()
-                    onClose()
-                }
+                Text(terms)
+                    .font(.mi(13, .heavy))
+                    .foregroundStyle(Color.miInk2)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.bottom, 8)
+                PrimaryButton(buttonTitle, action: purchase)
+                    .disabled(isWorking || store.price(plan.productID) == nil)
+                    .overlay {
+                        if isWorking { ProgressView().tint(.white) }
+                    }
                 LinkButton("Continue for free", action: onClose)
                 HStack(spacing: 4) {
                     Text("Cancel anytime in your App Store settings ·")
-                    Button("Restore") {
-                        // Placeholder: AppStore.sync()
-                        Haptics.tap()
-                    }
-                    .foregroundStyle(Color.miBlue)
+                    Button("Restore", action: restore)
+                        .foregroundStyle(Color.miBlue)
+                        .disabled(isWorking)
                 }
                 .font(.mi(12, .bold))
                 .foregroundStyle(Color.miMuted)
+                Text("[Terms](https://micabo.app/terms) · [Privacy Policy](https://micabo.app/privacy)")
+                    .font(.mi(12, .bold))
+                    .foregroundStyle(Color.miMuted)
+                    .tint(.miBlue)
+                    .padding(.top, 4)
             }
             .padding(.horizontal, 24)
             .padding(.top, 8)
             .padding(.bottom, 12)
             .background(Color.white)
+        }
+        .task {
+            await store.refresh()
+            if store.isPremium {
+                onClose()
+                return
+            }
+            await store.load()
         }
     }
 
@@ -163,7 +269,7 @@ struct PaywallView: View {
                         .foregroundStyle(Color.miInk2)
                 }
                 Spacer(minLength: 8)
-                Text(pricePlaceholder)
+                Text(store.price(value.productID) ?? pricePlaceholder)
                     .font(.mi(16, .black))
                     .foregroundStyle(Color.miInk)
             }
@@ -196,4 +302,6 @@ struct PaywallView: View {
 
 #Preview {
     PaywallView {}
+        .environmentObject(Store())
+        .environmentObject(AuthController())
 }

@@ -429,10 +429,19 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    Button {
-                        showPaywall = true
-                    } label: {
-                        Label("Micabo Premium", systemImage: "crown.fill")
+                    if model.isPremium {
+                        LabeledContent {
+                            Text("Active")
+                        } label: {
+                            Label("Micabo Premium", systemImage: "crown.fill")
+                        }
+                        Link("Manage subscription", destination: URL(string: "https://apps.apple.com/account/subscriptions")!)
+                    } else {
+                        Button {
+                            showPaywall = true
+                        } label: {
+                            Label("Micabo Premium", systemImage: "crown.fill")
+                        }
                     }
                 }
 

@@ -17,7 +17,7 @@ To see the onboarding again: Profile → gear → *Restart onboarding*.
 | Area | Screens |
 | --- | --- |
 | Onboarding | 23 steps: welcome, 3 intro slides, questions, "Chinese in 60 seconds", plan, hold-to-commit, reminder, account |
-| Paywall | Premium screen with yearly / monthly plans |
+| Paywall | Premium screen with yearly / weekly plans, sold through StoreKit 2 (`Micabo/Store/Store.swift`) |
 | Learn | Course path for the current chapter |
 | Lesson | Listen and choose, build the sentence, say the tone, lesson complete |
 | Checkpoint | Result screen with the upsell to the next chapter |
@@ -68,7 +68,7 @@ The project is the one the previous Micabo app used, so existing accounts work. 
 
 ## Still placeholder
 
-- Purchases are not wired to StoreKit; prices show "—".
+- Premium is sold and restored, but it does not lock any content yet.
 - Speaking exercises are listen-and-repeat: the microphone is not used and nothing is graded.
 - Light appearance only.
 - Text face is SF Rounded; change `Font.mi` in `DesignSystem/Theme.swift` to use another font.
