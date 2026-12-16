@@ -13,7 +13,7 @@ name: App Store screenshots
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, claude/upbeat-wozniak-pba3vg]
     paths:
       - "AppStore/Screenshots/**"
       - ".github/workflows/appstore-screenshots.yml"
@@ -59,7 +59,8 @@ jobs:
 
       - name: Prepare the screenshots and the key
         run: |
-          mkdir -p "build/screenshots/$LOCALE"
+          # deliver asks to be set up, and stops, unless a metadata folder exists.
+          mkdir -p metadata "build/screenshots/$LOCALE"
           cp AppStore/Screenshots/*.png "build/screenshots/$LOCALE/"
           ls -l "build/screenshots/$LOCALE"
           ruby -rjson -e 'File.write("build/asc_key.json", JSON.generate({key_id: ENV["ASC_KEY_ID"], issuer_id: ENV["ASC_ISSUER_ID"], key: ENV["ASC_PRIVATE_KEY"], in_house: false}))'
