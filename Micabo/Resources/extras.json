@@ -1,0 +1,780 @@
+{
+ "parts": {
+  "好": {
+   "pinyin": "hǎo",
+   "meaning": "good",
+   "parts": [
+    {
+     "piece": "女",
+     "gloss": "female"
+    },
+    {
+     "piece": "子",
+     "gloss": "child"
+    }
+   ],
+   "note": "A woman with her child: that is good."
+  },
+  "明": {
+   "pinyin": "míng",
+   "meaning": "bright",
+   "parts": [
+    {
+     "piece": "日",
+     "gloss": "sun"
+    },
+    {
+     "piece": "月",
+     "gloss": "moon"
+    }
+   ],
+   "note": "The sun and the moon together: bright."
+  },
+  "妈": {
+   "pinyin": "mā",
+   "meaning": "mum",
+   "parts": [
+    {
+     "piece": "女",
+     "gloss": "female"
+    },
+    {
+     "piece": "马",
+     "gloss": "horse"
+    }
+   ],
+   "note": "女 gives the meaning. 马 (mǎ) is only there for the sound."
+  },
+  "们": {
+   "pinyin": "men",
+   "meaning": "plural for people",
+   "parts": [
+    {
+     "piece": "亻",
+     "gloss": "person"
+    },
+    {
+     "piece": "门",
+     "gloss": "door"
+    }
+   ],
+   "note": "亻 is 人 squeezed to the side. 门 (mén) gives the sound."
+  },
+  "他": {
+   "pinyin": "tā",
+   "meaning": "he",
+   "parts": [
+    {
+     "piece": "亻",
+     "gloss": "person"
+    },
+    {
+     "piece": "也",
+     "gloss": "also"
+    }
+   ],
+   "note": "亻 is 人 squeezed to the side: this character is about a person."
+  },
+  "国": {
+   "pinyin": "guó",
+   "meaning": "country",
+   "parts": [
+    {
+     "piece": "囗",
+     "gloss": "border"
+    },
+    {
+     "piece": "玉",
+     "gloss": "jade"
+    }
+   ],
+   "note": "A treasure kept inside its borders: a country."
+  },
+  "家": {
+   "pinyin": "jiā",
+   "meaning": "home",
+   "parts": [
+    {
+     "piece": "宀",
+     "gloss": "roof"
+    },
+    {
+     "piece": "豕",
+     "gloss": "pig"
+    }
+   ],
+   "note": "A pig under a roof. Long ago, that meant a home."
+  },
+  "看": {
+   "pinyin": "kàn",
+   "meaning": "to look",
+   "parts": [
+    {
+     "piece": "手",
+     "gloss": "hand"
+    },
+    {
+     "piece": "目",
+     "gloss": "eye"
+    }
+   ],
+   "note": "A hand held above the eye, to look far away."
+  },
+  "早": {
+   "pinyin": "zǎo",
+   "meaning": "early",
+   "parts": [
+    {
+     "piece": "日",
+     "gloss": "sun"
+    },
+    {
+     "piece": "十",
+     "gloss": "ten"
+    }
+   ],
+   "note": "The sun just above the horizon: early."
+  },
+  "间": {
+   "pinyin": "jiān",
+   "meaning": "room, space",
+   "parts": [
+    {
+     "piece": "门",
+     "gloss": "door"
+    },
+    {
+     "piece": "日",
+     "gloss": "sun"
+    }
+   ],
+   "note": "Sunlight coming through a doorway."
+  },
+  "问": {
+   "pinyin": "wèn",
+   "meaning": "to ask",
+   "parts": [
+    {
+     "piece": "门",
+     "gloss": "door"
+    },
+    {
+     "piece": "口",
+     "gloss": "mouth"
+    }
+   ],
+   "note": "A mouth at the door: someone is asking."
+  },
+  "机": {
+   "pinyin": "jī",
+   "meaning": "machine",
+   "parts": [
+    {
+     "piece": "木",
+     "gloss": "wood"
+    },
+    {
+     "piece": "几",
+     "gloss": "small table"
+    }
+   ],
+   "note": "木 says it was made of wood. 几 (jī) gives the sound."
+  },
+  "果": {
+   "pinyin": "guǒ",
+   "meaning": "fruit",
+   "parts": [
+    {
+     "piece": "田",
+     "gloss": "field"
+    },
+    {
+     "piece": "木",
+     "gloss": "tree"
+    }
+   ],
+   "note": "Something round growing on top of a tree."
+  },
+  "秋": {
+   "pinyin": "qiū",
+   "meaning": "autumn",
+   "parts": [
+    {
+     "piece": "禾",
+     "gloss": "grain"
+    },
+    {
+     "piece": "火",
+     "gloss": "fire"
+    }
+   ],
+   "note": "After the harvest, the fields were burned: autumn."
+  },
+  "床": {
+   "pinyin": "chuáng",
+   "meaning": "bed",
+   "parts": [
+    {
+     "piece": "广",
+     "gloss": "shelter"
+    },
+    {
+     "piece": "木",
+     "gloss": "wood"
+    }
+   ],
+   "note": "Something made of wood inside the house."
+  },
+  "吃": {
+   "pinyin": "chī",
+   "meaning": "to eat",
+   "parts": [
+    {
+     "piece": "口",
+     "gloss": "mouth"
+    },
+    {
+     "piece": "乞",
+     "gloss": "to beg"
+    }
+   ],
+   "note": "口 on the left marks what the mouth does."
+  },
+  "喝": {
+   "pinyin": "hē",
+   "meaning": "to drink",
+   "parts": [
+    {
+     "piece": "口",
+     "gloss": "mouth"
+    },
+    {
+     "piece": "曷",
+     "gloss": "an old word"
+    }
+   ],
+   "note": "口 on the left marks what the mouth does. 曷 (hé) gives the sound."
+  },
+  "唱": {
+   "pinyin": "chàng",
+   "meaning": "to sing",
+   "parts": [
+    {
+     "piece": "口",
+     "gloss": "mouth"
+    },
+    {
+     "piece": "昌",
+     "gloss": "flourishing"
+    }
+   ],
+   "note": "口 on the left marks what the mouth does. 昌 (chāng) gives the sound."
+  },
+  "睡": {
+   "pinyin": "shuì",
+   "meaning": "to sleep",
+   "parts": [
+    {
+     "piece": "目",
+     "gloss": "eye"
+    },
+    {
+     "piece": "垂",
+     "gloss": "to droop"
+    }
+   ],
+   "note": "Eyelids drooping: time to sleep."
+  },
+  "冷": {
+   "pinyin": "lěng",
+   "meaning": "cold",
+   "parts": [
+    {
+     "piece": "冫",
+     "gloss": "ice"
+    },
+    {
+     "piece": "令",
+     "gloss": "order"
+    }
+   ],
+   "note": "The two drops on the left are ice. 令 (lìng) gives the sound."
+  },
+  "猫": {
+   "pinyin": "māo",
+   "meaning": "cat",
+   "parts": [
+    {
+     "piece": "犭",
+     "gloss": "animal"
+    },
+    {
+     "piece": "苗",
+     "gloss": "sprout"
+    }
+   ],
+   "note": "犭 marks an animal. 苗 (miáo) gives the sound, almost a miaow."
+  },
+  "狗": {
+   "pinyin": "gǒu",
+   "meaning": "dog",
+   "parts": [
+    {
+     "piece": "犭",
+     "gloss": "animal"
+    },
+    {
+     "piece": "句",
+     "gloss": "sentence"
+    }
+   ],
+   "note": "犭 marks an animal. 句 (once read gōu) gives the sound."
+  },
+  "红": {
+   "pinyin": "hóng",
+   "meaning": "red",
+   "parts": [
+    {
+     "piece": "纟",
+     "gloss": "silk"
+    },
+    {
+     "piece": "工",
+     "gloss": "work"
+    }
+   ],
+   "note": "纟 is silk thread, which was dyed. 工 (gōng) gives the sound."
+  },
+  "跑": {
+   "pinyin": "pǎo",
+   "meaning": "to run",
+   "parts": [
+    {
+     "piece": "足",
+     "gloss": "foot"
+    },
+    {
+     "piece": "包",
+     "gloss": "to wrap"
+    }
+   ],
+   "note": "足 on the left marks what the feet do. 包 (bāo) gives the sound."
+  },
+  "打": {
+   "pinyin": "dǎ",
+   "meaning": "to hit, to play",
+   "parts": [
+    {
+     "piece": "扌",
+     "gloss": "hand"
+    },
+    {
+     "piece": "丁",
+     "gloss": "nail"
+    }
+   ],
+   "note": "扌 is 手 squeezed to the side: something the hand does."
+  },
+  "话": {
+   "pinyin": "huà",
+   "meaning": "speech",
+   "parts": [
+    {
+     "piece": "讠",
+     "gloss": "words"
+    },
+    {
+     "piece": "舌",
+     "gloss": "tongue"
+    }
+   ],
+   "note": "Words and a tongue: speech."
+  },
+  "时": {
+   "pinyin": "shí",
+   "meaning": "time",
+   "parts": [
+    {
+     "piece": "日",
+     "gloss": "sun"
+    },
+    {
+     "piece": "寸",
+     "gloss": "inch"
+    }
+   ],
+   "note": "Measuring the sun inch by inch: time."
+  },
+  "雪": {
+   "pinyin": "xuě",
+   "meaning": "snow",
+   "parts": [
+    {
+     "piece": "雨",
+     "gloss": "rain"
+    },
+    {
+     "piece": "彐",
+     "gloss": "broom"
+    }
+   ],
+   "note": "Rain that you can sweep away: snow."
+  },
+  "想": {
+   "pinyin": "xiǎng",
+   "meaning": "to want, to think",
+   "parts": [
+    {
+     "piece": "相",
+     "gloss": "each other"
+    },
+    {
+     "piece": "心",
+     "gloss": "heart"
+    }
+   ],
+   "note": "心 at the bottom is the heart, where thoughts were said to live."
+  },
+  "朋": {
+   "pinyin": "péng",
+   "meaning": "friend",
+   "parts": [
+    {
+     "piece": "月",
+     "gloss": "moon"
+    },
+    {
+     "piece": "月",
+     "gloss": "moon"
+    }
+   ],
+   "note": "Two of the same, side by side: friends."
+  },
+  "多": {
+   "pinyin": "duō",
+   "meaning": "many",
+   "parts": [
+    {
+     "piece": "夕",
+     "gloss": "evening"
+    },
+    {
+     "piece": "夕",
+     "gloss": "evening"
+    }
+   ],
+   "note": "Evening after evening: many."
+  },
+  "天": {
+   "pinyin": "tiān",
+   "meaning": "sky, day",
+   "parts": [
+    {
+     "piece": "一",
+     "gloss": "one"
+    },
+    {
+     "piece": "大",
+     "gloss": "big"
+    }
+   ],
+   "note": "The line above a person with arms out wide: the sky."
+  },
+  "菜": {
+   "pinyin": "cài",
+   "meaning": "vegetables, dish",
+   "parts": [
+    {
+     "piece": "艹",
+     "gloss": "plant"
+    },
+    {
+     "piece": "采",
+     "gloss": "to pick"
+    }
+   ],
+   "note": "Plants that you pick: vegetables."
+  },
+  "药": {
+   "pinyin": "yào",
+   "meaning": "medicine",
+   "parts": [
+    {
+     "piece": "艹",
+     "gloss": "plant"
+    },
+    {
+     "piece": "约",
+     "gloss": "agreement"
+    }
+   ],
+   "note": "艹 on top means plants: medicine came from herbs."
+  },
+  "星": {
+   "pinyin": "xīng",
+   "meaning": "star",
+   "parts": [
+    {
+     "piece": "日",
+     "gloss": "sun"
+    },
+    {
+     "piece": "生",
+     "gloss": "to be born"
+    }
+   ],
+   "note": "Small suns being born: stars."
+  },
+  "饭": {
+   "pinyin": "fàn",
+   "meaning": "meal, rice",
+   "parts": [
+    {
+     "piece": "饣",
+     "gloss": "food"
+    },
+    {
+     "piece": "反",
+     "gloss": "opposite"
+    }
+   ],
+   "note": "饣 on the left marks food. 反 (fǎn) gives the sound."
+  }
+ },
+ "odd": {
+  "num-l01": {
+   "theme": "numbers",
+   "intruders": [
+    "人",
+    "山",
+    "火",
+    "口"
+   ]
+  },
+  "num-l02": {
+   "theme": "numbers",
+   "intruders": [
+    "人",
+    "山",
+    "火",
+    "月"
+   ]
+  },
+  "num-l03": {
+   "theme": "numbers",
+   "intruders": [
+    "木",
+    "山",
+    "水",
+    "口"
+   ]
+  },
+  "fam-l01": {
+   "theme": "family words",
+   "intruders": [
+    "山",
+    "火",
+    "三",
+    "月"
+   ]
+  },
+  "fam-l02": {
+   "theme": "brothers and sisters",
+   "intruders": [
+    "山",
+    "六",
+    "火",
+    "月"
+   ]
+  },
+  "from-l01": {
+   "theme": "countries",
+   "intruders": [
+    "妈妈",
+    "山",
+    "八",
+    "哥哥"
+   ]
+  },
+  "food-l01": {
+   "theme": "drinks",
+   "intruders": [
+    "山",
+    "火",
+    "家",
+    "弟弟"
+   ]
+  },
+  "food-l02": {
+   "theme": "things to eat",
+   "intruders": [
+    "山",
+    "爸爸",
+    "中国",
+    "十"
+   ]
+  },
+  "shop-l02": {
+   "theme": "things you can buy",
+   "intruders": [
+    "妈妈",
+    "山",
+    "月",
+    "哥哥"
+   ]
+  },
+  "time-l01": {
+   "theme": "days",
+   "intruders": [
+    "苹果",
+    "书",
+    "茶",
+    "爸爸"
+   ]
+  },
+  "go-l01": {
+   "theme": "places",
+   "intruders": [
+    "苹果",
+    "手机",
+    "妈妈",
+    "茶"
+   ]
+  },
+  "go-l04": {
+   "theme": "ways to travel",
+   "intruders": [
+    "米饭",
+    "书",
+    "姐姐",
+    "茶"
+   ]
+  },
+  "day-l01": {
+   "theme": "things you do",
+   "intruders": [
+    "山",
+    "苹果",
+    "手机",
+    "学校"
+   ]
+  },
+  "day-l02": {
+   "theme": "things you do",
+   "intruders": [
+    "茶",
+    "医院",
+    "飞机",
+    "苹果"
+   ]
+  },
+  "plan-l01": {
+   "theme": "people",
+   "intruders": [
+    "车",
+    "茶",
+    "医院",
+    "苹果"
+   ]
+  },
+  "wx-l01": {
+   "theme": "weather words",
+   "intruders": [
+    "书",
+    "车",
+    "米饭",
+    "手机"
+   ]
+  },
+  "wx-l03": {
+   "theme": "seasons",
+   "intruders": [
+    "书",
+    "茶",
+    "学校",
+    "朋友"
+   ]
+  },
+  "col-l01": {
+   "theme": "colours",
+   "intruders": [
+    "雨",
+    "车",
+    "老师",
+    "面条"
+   ]
+  },
+  "col-l02": {
+   "theme": "colours",
+   "intruders": [
+    "雪",
+    "书",
+    "学生",
+    "咖啡"
+   ]
+  },
+  "ani-l02": {
+   "theme": "animals",
+   "intruders": [
+    "雪",
+    "红色",
+    "书",
+    "车"
+   ]
+  },
+  "body-l01": {
+   "theme": "parts of the body",
+   "intruders": [
+    "猫",
+    "雨",
+    "茶",
+    "车"
+   ]
+  },
+  "home-l01": {
+   "theme": "furniture",
+   "intruders": [
+    "狗",
+    "雨",
+    "头",
+    "苹果"
+   ]
+  },
+  "eat-l01": {
+   "theme": "food",
+   "intruders": [
+    "床",
+    "手",
+    "雪",
+    "车"
+   ]
+  },
+  "hob-l02": {
+   "theme": "sports",
+   "intruders": [
+    "桌子",
+    "鸡蛋",
+    "黑色",
+    "医生"
+   ]
+  },
+  "dir-l01": {
+   "theme": "directions",
+   "intruders": [
+    "肉",
+    "床",
+    "猫",
+    "红色"
+   ]
+  },
+  "past-l04": {
+   "theme": "years",
+   "intruders": [
+    "椅子",
+    "狗",
+    "菜",
+    "路"
+   ]
+  }
+ }
+}

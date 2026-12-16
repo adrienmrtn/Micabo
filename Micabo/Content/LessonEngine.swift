@@ -21,6 +21,16 @@ struct LessonStep: Identifiable {
         case fill(Sentence, blank: Int, options: [String])
         /// Read a question, choose the answer.
         case reply(ask: Sentence, answer: Sentence, options: [Sentence])
+        /// Pair characters and meanings in one mixed grid, against the clock.
+        case pairs([Word])
+        /// See a character, choose the two pieces it is made of.
+        case parts(character: String, info: CharacterParts, options: [[CharacterPiece]])
+        /// Four words, one of which does not belong.
+        case odd(options: [Word], odd: Word, theme: String)
+        /// Read an answer, choose the question that came before it.
+        case ask(reply: Sentence, ask: Sentence, options: [Sentence])
+        /// A run of quick true-or-false cards.
+        case blitz([BlitzItem])
         /// Listen and repeat.
         case speak(Word)
         /// Trace a character.
@@ -47,6 +57,7 @@ extension LessonStep.Kind {
         case .tone(let word): return word.hanzi
         case .build(let sentence, _, _), .fill(let sentence, _, _): return sentence.hanzi
         case .reply(_, let answer, _): return answer.hanzi
+        case .ask(_, let ask, _): return ask.hanzi
         default: return nil
         }
     }
@@ -183,6 +194,26 @@ enum LessonEngine {
             kinds.append(contentsOf: rotated(practice, by: seed))
         }
 
+        // Two of the extra modules, picked by the lesson's position so neighbours differ.
+        var extras: [LessonStep.Kind] = []
+        let pairWords = distinct(words + knownWords.shuffled(), limit: 4)
+        if !words.isEmpty, pairWords.count >= 3 {
+            extras.append(.pairs(pairWords))
+        }
+        if let step = partsStep(for: lesson, seed: seed) {
+            extras.append(step)
+        }
+        if let step = oddStep(for: lesson, known: knownWords) {
+            extras.append(step)
+        }
+        if !combine, let step = askStep(for: lesson, known: knownSentences, seed: seed) {
+            extras.append(step)
+        }
+        if let step = blitzStep(fresh: lesson.items, pool: words.isEmpty ? phrasePool : wordPool) {
+            extras.append(step)
+        }
+        kinds.append(contentsOf: rotated(extras, by: seed).prefix(2))
+
         // Say one thing out loud, then write.
         if combine || sentences.isEmpty {
             if !words.isEmpty {
@@ -290,6 +321,95 @@ enum LessonEngine {
         }
 
         return kinds.enumerated().map { LessonStep(id: $0.offset, kind: $0.element) }
+    }
+
+    // MARK: Extra modules
+
+    /// The first `limit` words with different characters and different meanings.
+    private static func distinct(_ words: [Word], limit: Int) -> [Word] {
+        var hanzi: Set<String> = []
+        var meanings: Set<String> = []
+        var result: [Word] = []
+        for word in words where !hanzi.contains(word.hanzi) && !meanings.contains(word.meaning) {
+            hanzi.insert(word.hanzi)
+            meanings.insert(word.meaning)
+            result.append(word)
+            if result.count == limit { break }
+        }
+        return result
+    }
+
+    /// A character of the lesson that splits into two pieces, with two wrong pairs.
+    private static func partsStep(for lesson: Lesson, seed: Int) -> LessonStep.Kind? {
+        let store = ExtrasStore.shared
+        var characters: [String] = []
+        let text = lesson.words.map { $0.hanzi }.joined() + lesson.trace + lesson.sentences.map { $0.hanzi }.joined()
+        for character in text.map({ String($0) }) where store.parts[character] != nil && !characters.contains(character) {
+            characters.append(character)
+        }
+        guard !characters.isEmpty else { return nil }
+        let character = characters[seed % characters.count]
+        guard let info = store.parts[character], info.parts.count == 2 else { return nil }
+
+        func key(_ pieces: [CharacterPiece]) -> String {
+            pieces.map { $0.piece }.joined(separator: "+")
+        }
+        var options: [[CharacterPiece]] = [info.parts]
+        var keys: Set<String> = [key(info.parts)]
+        // One wrong pair that keeps the first piece, so the choice is not obvious.
+        let others = store.parts.values.shuffled()
+        if let second = others.first(where: { $0.parts.count == 2 && $0.parts[1].piece != info.parts[1].piece && $0.parts[1].piece != info.parts[0].piece }) {
+            let pair = [info.parts[0], second.parts[1]]
+            if keys.insert(key(pair)).inserted { options.append(pair) }
+        }
+        for other in others where other.parts.count == 2 && keys.insert(key(other.parts)).inserted {
+            options.append(other.parts)
+            if options.count == 3 { break }
+        }
+        guard options.count == 3 else { return nil }
+        return .parts(character: character, info: info, options: options.shuffled())
+    }
+
+    /// Three words of the lesson and one earlier word that clearly does not fit.
+    private static func oddStep(for lesson: Lesson, known: [Word]) -> LessonStep.Kind? {
+        guard let theme = ExtrasStore.shared.odd[lesson.id], lesson.words.count >= 3 else { return nil }
+        let intruders = theme.intruders.compactMap { hanzi in known.first { $0.hanzi == hanzi } }
+        guard let odd = intruders.shuffled().first else { return nil }
+        let group = Array(lesson.words.shuffled().prefix(3))
+        return .odd(options: (group + [odd]).shuffled(), odd: odd, theme: theme.theme)
+    }
+
+    /// An answer of the lesson, and the question that leads to it among other questions.
+    private static func askStep(for lesson: Lesson, known: [Sentence], seed: Int) -> LessonStep.Kind? {
+        let dialogues = lesson.dialogues ?? []
+        guard !dialogues.isEmpty else { return nil }
+        let dialogue = dialogues[seed % dialogues.count]
+        guard let ask = lesson.sentences.first(where: { $0.hanzi == dialogue.ask }),
+              let reply = lesson.sentences.first(where: { $0.hanzi == dialogue.reply }) else { return nil }
+        var options: [Sentence] = [ask]
+        for other in (lesson.sentences + known).shuffled()
+        where other.hanzi.hasSuffix("？") && !options.contains(where: { $0.hanzi == other.hanzi }) {
+            options.append(other)
+            if options.count == 3 { break }
+        }
+        guard options.count >= 2 else { return nil }
+        return .ask(reply: reply, ask: ask, options: options.shuffled())
+    }
+
+    /// Six quick cards: the lesson's items first, half of them shown with a wrong meaning.
+    private static func blitzStep(fresh: [Word], pool: [Word]) -> LessonStep.Kind? {
+        let candidates = distinct(fresh.shuffled() + pool.shuffled(), limit: 6)
+        guard candidates.count >= 4 else { return nil }
+        var items: [BlitzItem] = []
+        for (index, word) in candidates.enumerated() {
+            let wrong = candidates.filter { $0.hanzi != word.hanzi }.randomElement()
+            if index % 2 == 1, let wrong {
+                items.append(BlitzItem(word: word, shown: wrong.meaning, isTrue: false))
+            } else {
+                items.append(BlitzItem(word: word, shown: word.meaning, isTrue: true))
+            }
+        }
+        return .blitz(items.shuffled())
     }
 
     private static func rotated<Item>(_ items: [Item], by offset: Int) -> [Item] {

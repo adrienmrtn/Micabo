@@ -166,6 +166,16 @@ struct LessonFlowView: View {
             FillExercise(sentence: sentence, blank: blank, options: options, onResult: show)
         case .reply(let ask, let answer, let options):
             ReplyExercise(ask: ask, answer: answer, options: options, onResult: show)
+        case .pairs(let words):
+            PairsExercise(words: words, onResult: show)
+        case .parts(let character, let info, let options):
+            PartsExercise(character: character, info: info, options: options, onResult: show)
+        case .odd(let options, let odd, let theme):
+            OddExercise(options: options, odd: odd, theme: theme, onResult: show)
+        case .ask(let reply, let ask, let options):
+            AskExercise(reply: reply, ask: ask, options: options, onResult: show)
+        case .blitz(let items):
+            BlitzExercise(items: items, onResult: show)
         case .speak(let word):
             SpeakExercise(word: word, onContinue: advance)
         case .trace(let character):
@@ -295,7 +305,7 @@ struct FeedbackPanel: View {
 
 // MARK: - Exercise scaffold
 
-private struct ExercisePage<Content: View>: View {
+struct ExercisePage<Content: View>: View {
     let eyebrow: String
     let title: String
     var action: String? = nil
