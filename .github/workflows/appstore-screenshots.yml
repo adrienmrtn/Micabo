@@ -13,10 +13,9 @@ name: App Store screenshots
 on:
   workflow_dispatch:
   push:
-    branches: [main, claude/upbeat-wozniak-pba3vg]
+    branches: [main]
     paths:
       - "AppStore/Screenshots/**"
-      - ".github/workflows/appstore-screenshots.yml"
 
 concurrency:
   group: appstore-screenshots
