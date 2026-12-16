@@ -153,6 +153,62 @@ final class ContentStore {
     }
 }
 
+// MARK: - Extra modules
+
+/// One piece of a character, with what it stands for.
+struct CharacterPiece: Codable, Hashable {
+    let piece: String
+    let gloss: String
+}
+
+/// How a character splits into two pieces, and the story that links them.
+struct CharacterParts: Codable, Hashable {
+    let pinyin: String
+    let meaning: String
+    let parts: [CharacterPiece]
+    let note: String
+}
+
+/// What the words of a lesson have in common, and earlier words that clearly do not fit.
+struct OddTheme: Codable, Hashable {
+    let theme: String
+    let intruders: [String]
+}
+
+/// One true-or-false card: a word and the meaning shown next to it.
+struct BlitzItem: Hashable {
+    let word: Word
+    let shown: String
+    let isTrue: Bool
+}
+
+/// Hand-written data for the extra lesson modules (`extras.json`).
+final class ExtrasStore {
+    static let shared = ExtrasStore()
+
+    private struct File: Codable {
+        let parts: [String: CharacterParts]
+        let odd: [String: OddTheme]
+    }
+
+    /// Characters that split into two pieces, by character.
+    let parts: [String: CharacterParts]
+    /// Odd-one-out themes, by lesson id.
+    let odd: [String: OddTheme]
+
+    private init() {
+        if let url = Bundle.main.url(forResource: "extras", withExtension: "json"),
+           let data = try? Data(contentsOf: url),
+           let decoded = try? JSONDecoder().decode(File.self, from: data) {
+            parts = decoded.parts
+            odd = decoded.odd
+        } else {
+            parts = [:]
+            odd = [:]
+        }
+    }
+}
+
 // MARK: - Strokes
 
 /// Stroke outlines and centre lines of one character, in a unit square (0…1, y down).
