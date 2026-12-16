@@ -42,5 +42,5 @@ struct MainTabView: View {
 }
 
 #Preview {
-    RootView().environmentObject(AppModel())
+    RootView().environmentObject(AppModel()).environmentObject(AuthController())
 }

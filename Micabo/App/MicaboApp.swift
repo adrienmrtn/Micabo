@@ -4,6 +4,7 @@ import UIKit
 @main
 struct MicaboApp: App {
     @StateObject private var model = AppModel()
+    @StateObject private var auth = AuthController()
 
     init() {
         Self.configureAppearance()
@@ -13,10 +14,19 @@ struct MicaboApp: App {
         WindowGroup {
             RootView()
                 .environmentObject(model)
+                .environmentObject(auth)
                 .tint(.miBlue)
                 // The design is light-only for now.
                 .preferredColorScheme(.light)
                 .dynamicTypeSize(...DynamicTypeSize.xxLarge)
+                // The return of an emailed sign-in link.
+                .onOpenURL { url in
+                    Task { await auth.handle(callback: url) }
+                }
+                .task {
+                    auth.attach(model)
+                    await auth.restore()
+                }
         }
     }
 

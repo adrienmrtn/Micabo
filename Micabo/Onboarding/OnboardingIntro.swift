@@ -5,6 +5,7 @@ import SwiftUI
 struct WelcomeStep: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var flow: OnboardingState
+    @State private var showSignIn = false
 
     private struct Tile: Identifiable {
         let id: Int
@@ -76,8 +77,13 @@ struct WelcomeStep: View {
             PrimaryButton("Get started") { flow.next() }
                 .appearUp(delay: 0.65)
             LinkButton("I already have an account") {
-                // Placeholder: goes straight to the app until sign-in exists.
-                model.hasOnboarded = true
+                showSignIn = true
+            }
+            .sheet(isPresented: $showSignIn) {
+                SignInView {
+                    // Someone with an account has been through the introduction already.
+                    model.hasOnboarded = true
+                }
             }
             .padding(.top, 4)
             .appearUp(delay: 0.7)

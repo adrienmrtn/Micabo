@@ -56,12 +56,20 @@ Everything the learner does is kept on the device (`App/AppModel.swift`).
 - A checkpoint is a graded test on its chapter (listening, words, tones, writing); 70% passes.
 - Profile shows the real streak, the words learned over four weeks and five weeks of activity.
 
+## Accounts
+
+Sign-in is real: Apple (native sheet), Google (system web session with PKCE) and an emailed link, all through
+Supabase Auth over plain HTTP (`Micabo/Auth/`, no SDK). The session lives in the keychain. Once signed in, progress
+is saved to the `micabo_progress` table (`supabase/micabo_progress.sql`) and merged on every device: nothing is
+overwritten, sets are joined and counts keep the larger value. Settings has sign out and account deletion.
+
+The project is the one the previous Micabo app used, so existing accounts work. `Micabo-Info.plist` declares the
+`micabo://auth-callback` return scheme and `Micabo.entitlements` the Sign in with Apple capability.
+
 ## Still placeholder
 
-- Sign in (Apple, Google, email) only moves to the next screen.
 - Purchases are not wired to StoreKit; prices show "—".
 - Speaking exercises are listen-and-repeat: the microphone is not used and nothing is graded.
-- Progress is not synced between devices.
 - Light appearance only.
 - Text face is SF Rounded; change `Font.mi` in `DesignSystem/Theme.swift` to use another font.
 

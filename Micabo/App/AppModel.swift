@@ -3,7 +3,7 @@ import SwiftUI
 /// App-wide state, kept on the device in `UserDefaults`.
 /// How well one word or phrase is known. `box` goes from 1 (new or just missed) to 5 (solid);
 /// each correct answer moves it up one box and pushes the next review further away.
-struct ItemProgress: Codable {
+struct ItemProgress: Codable, Equatable {
     var box: Int
     var due: Date
     var seen: Int = 0
@@ -11,6 +11,51 @@ struct ItemProgress: Codable {
 
     /// Days to wait before the next review, by box.
     static let intervals: [Double] = [0, 1, 2, 4, 8, 16]
+}
+
+/// Everything the learner has earned, in the shape saved to their account.
+struct ProgressSnapshot: Codable, Equatable {
+    var name = ""
+    var completedLessons: [String] = []
+    var gems = 0
+    var progress: [String: ItemProgress] = [:]
+    var saved: [String] = []
+    var activity: [String: Int] = [:]
+    var lessonDates: [String: Date] = [:]
+    var written: [String: Int] = [:]
+    var checkpoints: [String: Int] = [:]
+    var storiesRead: [String] = []
+    var notesRead: [String] = []
+
+    init() {}
+
+    /// Tolerant of missing fields, so an older snapshot still loads after the app gains new ones.
+    init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        name = (try? container.decodeIfPresent(String.self, forKey: .name)) ?? ""
+        completedLessons = (try? container.decodeIfPresent([String].self, forKey: .completedLessons)) ?? []
+        gems = (try? container.decodeIfPresent(Int.self, forKey: .gems)) ?? 0
+        progress = (try? container.decodeIfPresent([String: ItemProgress].self, forKey: .progress)) ?? [:]
+        saved = (try? container.decodeIfPresent([String].self, forKey: .saved)) ?? []
+        activity = (try? container.decodeIfPresent([String: Int].self, forKey: .activity)) ?? [:]
+        lessonDates = (try? container.decodeIfPresent([String: Date].self, forKey: .lessonDates)) ?? [:]
+        written = (try? container.decodeIfPresent([String: Int].self, forKey: .written)) ?? [:]
+        checkpoints = (try? container.decodeIfPresent([String: Int].self, forKey: .checkpoints)) ?? [:]
+        storiesRead = (try? container.decodeIfPresent([String].self, forKey: .storiesRead)) ?? []
+        notesRead = (try? container.decodeIfPresent([String].self, forKey: .notesRead)) ?? []
+    }
+
+    static let encoder: JSONEncoder = {
+        let encoder = JSONEncoder()
+        encoder.dateEncodingStrategy = .secondsSince1970
+        return encoder
+    }()
+
+    static let decoder: JSONDecoder = {
+        let decoder = JSONDecoder()
+        decoder.dateDecodingStrategy = .secondsSince1970
+        return decoder
+    }()
 }
 
 final class AppModel: ObservableObject {
@@ -125,6 +170,60 @@ final class AppModel: ObservableObject {
     private static func load<Value: Decodable>(_ key: String) -> Value? {
         guard let data = UserDefaults.standard.data(forKey: key) else { return nil }
         return try? JSONDecoder().decode(Value.self, from: data)
+    }
+
+    // MARK: Account sync
+
+    /// The progress as it is saved to the learner's account.
+    func snapshot() -> ProgressSnapshot {
+        var snapshot = ProgressSnapshot()
+        snapshot.name = name
+        snapshot.completedLessons = completedLessons.sorted()
+        snapshot.gems = gems
+        snapshot.progress = progress
+        snapshot.saved = saved.sorted()
+        snapshot.activity = activity
+        snapshot.lessonDates = lessonDates
+        snapshot.written = written
+        snapshot.checkpoints = checkpoints
+        snapshot.storiesRead = storiesRead.sorted()
+        snapshot.notesRead = notesRead.sorted()
+        return snapshot
+    }
+
+    /// Folds in the progress saved on the account. Nothing is ever lost: sets are joined,
+    /// counts keep the larger value, and each word keeps the state that has seen more reviews.
+    func merge(_ remote: ProgressSnapshot) {
+        if name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty, !remote.name.isEmpty {
+            name = remote.name
+        }
+        let lessons = completedLessons.union(remote.completedLessons)
+        if lessons != completedLessons { completedLessons = lessons }
+        if remote.gems > gems { gems = remote.gems }
+
+        var items = progress
+        for (key, theirs) in remote.progress {
+            if let ours = items[key], ours.seen >= theirs.seen { continue }
+            items[key] = theirs
+        }
+        if items != progress { progress = items }
+
+        let kept = saved.union(remote.saved)
+        if kept != saved { saved = kept }
+
+        let days = activity.merging(remote.activity) { max($0, $1) }
+        if days != activity { activity = days }
+        let dates = lessonDates.merging(remote.lessonDates) { min($0, $1) }
+        if dates != lessonDates { lessonDates = dates }
+        let traced = written.merging(remote.written) { max($0, $1) }
+        if traced != written { written = traced }
+        let scores = checkpoints.merging(remote.checkpoints) { max($0, $1) }
+        if scores != checkpoints { checkpoints = scores }
+
+        let stories = storiesRead.union(remote.storiesRead)
+        if stories != storiesRead { storiesRead = stories }
+        let notes = notesRead.union(remote.notesRead)
+        if notes != notesRead { notesRead = notes }
     }
 
     // MARK: Lessons
