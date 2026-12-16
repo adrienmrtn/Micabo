@@ -27,29 +27,32 @@ struct PaywallView: View {
     private var trial: String? { store.trial(plan.productID) }
 
     private var buttonTitle: String {
-        if let trial { return "Try \(trial) free" }
-        return "Continue"
+        if let trial { return String(localized: "Try \(trial) free") }
+        return String(localized: "Continue")
     }
 
     /// What will be charged and when, as the App Store requires next to the button.
     private var terms: String {
         guard let price = store.price(plan.productID) else {
             return store.catalog == .unavailable
-                ? "Prices could not be loaded. Check your connection."
-                : "Loading prices…"
+                ? String(localized: "Prices could not be loaded. Check your connection.")
+                : String(localized: "Loading prices…")
         }
-        let period = plan == .yearly ? "year" : "week"
         if let trial {
-            return "\(trial) free, then \(price) per \(period). Renews until cancelled."
+            return plan == .yearly
+                ? String(localized: "\(trial) free, then \(price) per year. Renews until cancelled.")
+                : String(localized: "\(trial) free, then \(price) per week. Renews until cancelled.")
         }
-        return "\(price) per \(period). Renews until cancelled."
+        return plan == .yearly
+            ? String(localized: "\(price) per year. Renews until cancelled.")
+            : String(localized: "\(price) per week. Renews until cancelled.")
     }
 
     private var yearlyDetail: String {
         if let perMonth = store.yearlyPerMonth {
-            return "\(perMonth) per month, billed yearly"
+            return String(localized: "\(perMonth) per month, billed yearly")
         }
-        return "Billed yearly"
+        return String(localized: "Billed yearly")
     }
 
     private func purchase() {
@@ -66,7 +69,7 @@ struct PaywallView: View {
             case .cancelled:
                 break
             case .pending:
-                message = "Your purchase is waiting for approval. Premium will open as soon as it is confirmed."
+                message = String(localized: "Your purchase is waiting for approval. Premium will open as soon as it is confirmed.")
             case .failed(let reason):
                 message = reason
             }
@@ -84,16 +87,16 @@ struct PaywallView: View {
                 Haptics.success()
                 onClose()
             } else {
-                message = "No Premium subscription was found on this Apple account."
+                message = String(localized: "No Premium subscription was found on this Apple account.")
             }
         }
     }
 
     private let features = [
-        "Every chapter, from HSK 1 to HSK 3",
-        "Unlimited reviews and checkpoints",
-        "Trace every character you learn",
-        "Lessons offline"
+        String(localized: "Every chapter, from HSK 1 to HSK 3"),
+        String(localized: "Unlimited reviews and checkpoints"),
+        String(localized: "Trace every character you learn"),
+        String(localized: "Lessons offline")
     ]
 
     var body: some View {
@@ -121,8 +124,8 @@ struct PaywallView: View {
                 .padding(.top, 22)
 
                 VStack(spacing: 12) {
-                    planCard(.yearly, title: "Yearly", detail: yearlyDetail, badge: "Best value")
-                    planCard(.weekly, title: "Weekly", detail: "Cancel anytime", badge: nil)
+                    planCard(.yearly, title: String(localized: "Yearly"), detail: yearlyDetail, badge: String(localized: "Best value"))
+                    planCard(.weekly, title: String(localized: "Weekly"), detail: String(localized: "Cancel anytime"), badge: nil)
                 }
                 .padding(.horizontal, 24)
                 .padding(.top, 24)
@@ -155,7 +158,7 @@ struct PaywallView: View {
                     .overlay {
                         if isWorking { ProgressView().tint(.white) }
                     }
-                LinkButton("Continue for free", action: onClose)
+                LinkButton(String(localized: "Continue for free"), action: onClose)
                 HStack(spacing: 4) {
                     Text("Cancel anytime in your App Store settings ·")
                     Button("Restore", action: restore)
@@ -199,7 +202,7 @@ struct PaywallView: View {
 
                 Spacer()
 
-                IconButton(systemName: "xmark", iconSize: 18, foreground: .white, label: "Close", action: onClose)
+                IconButton(systemName: "xmark", iconSize: 18, foreground: .white, label: String(localized: "Close"), action: onClose)
             }
 
             HStack(alignment: .center, spacing: 8) {

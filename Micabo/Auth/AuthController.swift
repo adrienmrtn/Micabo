@@ -105,7 +105,7 @@ final class AuthController: ObservableObject {
                 if (error as? ASAuthorizationError)?.code == .canceled {
                     throw AuthError.cancelled
                 }
-                throw AuthError.server("Apple could not sign you in. Please try again.")
+                throw AuthError.server(String(localized: "Apple could not sign you in. Please try again."))
             case .success(let authorization):
                 guard let credential = authorization.credential as? ASAuthorizationAppleIDCredential,
                       let data = credential.identityToken,
@@ -155,7 +155,7 @@ final class AuthController: ObservableObject {
     func sendMagicLink(to email: String) async {
         let address = email.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
         guard Self.isValid(email: address) else {
-            errorMessage = "That does not look like an email address."
+            errorMessage = String(localized: "That does not look like an email address.")
             return
         }
         linkSentTo = nil
@@ -249,7 +249,7 @@ final class AuthController: ObservableObject {
             forget()
             return true
         } catch {
-            errorMessage = "The account could not be deleted. Please try again."
+            errorMessage = String(localized: "The account could not be deleted. Please try again.")
             return false
         }
     }

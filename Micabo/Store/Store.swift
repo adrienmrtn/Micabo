@@ -87,7 +87,7 @@ final class Store: ObservableObject {
     /// Buys a plan. `account` ties the purchase to the signed-in account when there is one.
     func buy(_ productID: String, account: UUID?) async -> Outcome {
         guard let product = products[productID] else {
-            return .failed("This plan is not available right now.")
+            return .failed(String(localized: "This plan is not available right now."))
         }
         var options: Set<Product.PurchaseOption> = []
         if let account {
@@ -98,7 +98,7 @@ final class Store: ObservableObject {
             switch result {
             case .success(let verification):
                 guard case .verified(let transaction) = verification else {
-                    return .failed("The App Store could not verify this purchase.")
+                    return .failed(String(localized: "The App Store could not verify this purchase."))
                 }
                 await transaction.finish()
                 await refresh()
@@ -109,13 +109,13 @@ final class Store: ObservableObject {
             case .pending:
                 return .pending
             @unknown default:
-                return .failed("The purchase did not go through.")
+                return .failed(String(localized: "The purchase did not go through."))
             }
         } catch {
             if error is URLError {
-                return .failed("Check your connection and try again.")
+                return .failed(String(localized: "Check your connection and try again."))
             }
-            return .failed("The purchase did not go through. You have not been charged.")
+            return .failed(String(localized: "The purchase did not go through. You have not been charged."))
         }
     }
 
@@ -147,14 +147,12 @@ final class Store: ObservableObject {
 
     private static func length(_ period: Product.SubscriptionPeriod) -> String {
         let count = period.value
-        let unit: String
         switch period.unit {
-        case .day: unit = "day"
-        case .week: unit = "week"
-        case .month: unit = "month"
-        case .year: unit = "year"
-        @unknown default: unit = "period"
+        case .day: return count == 1 ? String(localized: "1 day") : String(localized: "\(count) days")
+        case .week: return count == 1 ? String(localized: "1 week") : String(localized: "\(count) weeks")
+        case .month: return count == 1 ? String(localized: "1 month") : String(localized: "\(count) months")
+        case .year: return count == 1 ? String(localized: "1 year") : String(localized: "\(count) years")
+        @unknown default: return count == 1 ? String(localized: "1 period") : String(localized: "\(count) periods")
         }
-        return count == 1 ? "1 \(unit)" : "\(count) \(unit)s"
     }
 }

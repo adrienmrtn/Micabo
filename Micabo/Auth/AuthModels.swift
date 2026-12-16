@@ -23,7 +23,7 @@ struct AuthUser: Codable, Equatable, Identifiable {
         if let email, !email.isEmpty {
             return email.split(separator: "@").first.map(String.init) ?? email
         }
-        return "Learner"
+        return String(localized: "Learner")
     }
 
     private enum CodingKeys: String, CodingKey {
@@ -123,15 +123,15 @@ enum AuthError: LocalizedError, Equatable {
 
     var errorDescription: String? {
         switch self {
-        case .network: return "No connection. Check your network and try again."
-        case .invalidResponse: return "Something went wrong on our side. Please try again."
-        case .invalidCredentials: return "That email or password is not right."
-        case .emailNotConfirmed: return "Open the link we emailed you to confirm your address first."
-        case .providerNotEnabled: return "This way of signing in is not available right now."
-        case .sessionExpired: return "Your session has ended. Please sign in again."
+        case .network: return String(localized: "No connection. Check your network and try again.")
+        case .invalidResponse: return String(localized: "Something went wrong on our side. Please try again.")
+        case .invalidCredentials: return String(localized: "That email or password is not right.")
+        case .emailNotConfirmed: return String(localized: "Open the link we emailed you to confirm your address first.")
+        case .providerNotEnabled: return String(localized: "This way of signing in is not available right now.")
+        case .sessionExpired: return String(localized: "Your session has ended. Please sign in again.")
         case .cancelled, .transient: return nil
-        case .rateLimited: return "Please wait a minute before asking for another link."
-        case .linkExpired: return "That link has expired or was already used. Ask for a new one."
+        case .rateLimited: return String(localized: "Please wait a minute before asking for another link.")
+        case .linkExpired: return String(localized: "That link has expired or was already used. Ask for a new one.")
         case .server(let message): return message
         }
     }

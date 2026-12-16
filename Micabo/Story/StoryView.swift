@@ -67,16 +67,16 @@ struct StoryView: View {
     }
 
     private var buttonTitle: String {
-        if isEnd { return "Continue" }
-        if page == story.lines.count - 1 { return "Answer the questions" }
-        return "Continue"
+        if isEnd { return String(localized: "Continue") }
+        if page == story.lines.count - 1 { return String(localized: "Answer the questions") }
+        return String(localized: "Continue")
     }
 
     // MARK: Chrome
 
     private var topBar: some View {
         HStack(spacing: 12) {
-            IconButton(systemName: "xmark", label: "Close") {
+            IconButton(systemName: "xmark", label: String(localized: "Close")) {
                 confirmQuit = true
             }
             ProgressBar(value: Double(page) / Double(max(total, 1)), height: 10)
@@ -90,7 +90,7 @@ struct StoryView: View {
 
     private func linePage(_ line: StoryLine) -> some View {
         VStack(spacing: 0) {
-            Eyebrow("Story · \(page + 1) of \(story.lines.count)")
+            Eyebrow(String(localized: "Story · \(page + 1) of \(story.lines.count)"))
             Text(story.title)
                 .font(.mi(22, .black))
                 .foregroundStyle(Color.miInk)
@@ -119,7 +119,7 @@ struct StoryView: View {
                     Haptics.selection()
                     withAnimation(.miSnappy) { showMeaning.toggle() }
                 } label: {
-                    Text(showMeaning ? line.meaning : "Show the translation")
+                    Text(showMeaning ? line.meaning : String(localized: "Show the translation"))
                         .font(.mi(15, .bold))
                         .foregroundStyle(showMeaning ? Color.miInk : Color.miMuted)
                         .multilineTextAlignment(.leading)
@@ -137,7 +137,7 @@ struct StoryView: View {
 
     private func questionPage(_ question: StoryQuestion) -> some View {
         VStack(alignment: .leading, spacing: 0) {
-            Eyebrow("Did you follow?")
+            Eyebrow(String(localized: "Did you follow?"))
             Text(question.prompt)
                 .font(.mi(24, .black))
                 .foregroundStyle(Color.miInk)
@@ -206,9 +206,9 @@ struct StoryView: View {
                     top: .miOrange,
                     bottom: Color(hex: 0xE8590C),
                     stars: CelebrationHero<Mika>.stars(correct: correct, total: story.questions.count),
-                    title: correct == story.questions.count ? "You read it all!" : "Story read!",
+                    title: correct == story.questions.count ? String(localized: "You read it all!") : String(localized: "Story read!"),
                     hanzi: "真不错！",
-                    subtitle: "Zhēn búcuò · Your first lines of real Chinese"
+                    subtitle: String(localized: "Zhēn búcuò · Your first lines of real Chinese")
                 ) {
                     Mika(mood: .bravo, width: 150)
                         .appearPop(delay: 0.05)
@@ -216,9 +216,9 @@ struct StoryView: View {
 
                 VStack(spacing: 0) {
                     HStack(spacing: 10) {
-                        RewardTile(symbol: "text.book.closed.fill", tint: .miOrange, fill: .miOrangeSoft, value: story.lines.count, label: "sentences", delay: 0.45)
-                        RewardTile(symbol: "checkmark", tint: .miGreen, fill: .miGreenSoft, value: correct, suffix: "/\(story.questions.count)", label: "questions", delay: 0.55)
-                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: earned, prefix: "+", label: "points", delay: 0.65)
+                        RewardTile(symbol: "text.book.closed.fill", tint: .miOrange, fill: .miOrangeSoft, value: story.lines.count, label: String(localized: "sentences"), delay: 0.45)
+                        RewardTile(symbol: "checkmark", tint: .miGreen, fill: .miGreenSoft, value: correct, suffix: "/\(story.questions.count)", label: String(localized: "questions"), delay: 0.55)
+                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: earned, prefix: "+", label: String(localized: "points"), delay: 0.65)
                     }
                     .padding(.top, 20)
 
@@ -329,7 +329,7 @@ struct CultureNoteView: View {
         }
         .background(Color.white)
         .safeAreaInset(edge: .bottom, spacing: 0) {
-            PrimaryButton("Good to know!", icon: "hand.thumbsup.fill") {
+            PrimaryButton(String(localized: "Good to know!"), icon: "hand.thumbsup.fill") {
                 Haptics.success()
                 model.notesRead.insert(chapter.id)
                 dismiss()
