@@ -191,5 +191,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "My pets",
+    "lines": [
+      {
+        "hanzi": "我有两只猫。",
+        "pinyin": "Wǒ yǒu liǎng zhī māo.",
+        "meaning": "I have two cats.",
+        "art": "image:AnimalCat"
+      },
+      {
+        "hanzi": "这只猫很小。它很漂亮。",
+        "pinyin": "Zhè zhī māo hěn xiǎo. Tā hěn piàoliang.",
+        "meaning": "This cat is small. It’s pretty.",
+        "art": "image:DescSmall"
+      },
+      {
+        "hanzi": "我没有狗。我喜欢狗。",
+        "pinyin": "Wǒ méiyǒu gǒu. Wǒ xǐhuan gǒu.",
+        "meaning": "I don’t have a dog. I like dogs.",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "你有狗吗？你的狗很大！",
+        "pinyin": "Nǐ yǒu gǒu ma? Nǐ de gǒu hěn dà!",
+        "meaning": "Do you have a dog? Your dog is big!",
+        "art": "image:AnimalDog"
+      },
+      {
+        "hanzi": "鱼在水里。猫喜欢鱼！",
+        "pinyin": "Yú zài shuǐ lǐ. Māo xǐhuan yú!",
+        "meaning": "The fish is in the water. Cats like fish!",
+        "art": "image:AnimalFish"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How many cats does Mika have?",
+        "options": [
+          "One",
+          "Two",
+          "None"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Where is the fish?",
+        "options": [
+          "On the bed",
+          "In the water",
+          "At home"
+        ],
+        "answer": 1
+      }
+    ]
+  }
 }

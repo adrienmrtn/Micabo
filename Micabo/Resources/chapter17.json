@@ -198,5 +198,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "Where is my phone?",
+    "lines": [
+      {
+        "hanzi": "我的手机在哪儿？",
+        "pinyin": "Wǒ de shǒujī zài nǎr?",
+        "meaning": "Where is my phone?",
+        "art": "image:ShopPhone"
+      },
+      {
+        "hanzi": "手机在桌子上吗？",
+        "pinyin": "Shǒujī zài zhuōzi shàng ma?",
+        "meaning": "Is the phone on the table?",
+        "art": "image:HomeTable"
+      },
+      {
+        "hanzi": "桌子上没有手机。",
+        "pinyin": "Zhuōzi shàng méiyǒu shǒujī.",
+        "meaning": "There’s no phone on the table.",
+        "art": "mika:oops"
+      },
+      {
+        "hanzi": "猫在床上。",
+        "pinyin": "Māo zài chuáng shàng.",
+        "meaning": "The cat is on the bed.",
+        "art": "image:AnimalCat"
+      },
+      {
+        "hanzi": "手机在床上！谢谢，猫！",
+        "pinyin": "Shǒujī zài chuáng shàng! Xièxie, māo!",
+        "meaning": "The phone is on the bed! Thanks, cat!",
+        "art": "image:HomeBed"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where does Mika look first?",
+        "options": [
+          "On the table",
+          "On the chair",
+          "In the room"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Where is the phone in the end?",
+        "options": [
+          "On the table",
+          "On the bed",
+          "At school"
+        ],
+        "answer": 1
+      }
+    ]
+  }
 }

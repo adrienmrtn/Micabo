@@ -202,5 +202,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "At the café",
+    "lines": [
+      {
+        "hanzi": "你好！你要什么？",
+        "pinyin": "Nǐ hǎo! Nǐ yào shénme?",
+        "meaning": "Hello! What would you like?",
+        "art": "mika:happy"
+      },
+      {
+        "hanzi": "我要一杯茶。",
+        "pinyin": "Wǒ yào yì bēi chá.",
+        "meaning": "I’d like a cup of tea.",
+        "art": "image:FoodTea"
+      },
+      {
+        "hanzi": "我不喜欢咖啡。",
+        "pinyin": "Wǒ bù xǐhuan kāfēi.",
+        "meaning": "I don’t like coffee.",
+        "art": "image:FoodCoffee"
+      },
+      {
+        "hanzi": "我要一碗面条。",
+        "pinyin": "Wǒ yào yì wǎn miàntiáo.",
+        "meaning": "I’d like a bowl of noodles.",
+        "art": "image:FoodNoodles"
+      },
+      {
+        "hanzi": "很好吃！谢谢！",
+        "pinyin": "Hěn hǎochī! Xièxie!",
+        "meaning": "It’s delicious! Thank you!",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Mika drink?",
+        "options": [
+          "Coffee",
+          "Water",
+          "Tea"
+        ],
+        "answer": 2
+      },
+      {
+        "prompt": "What does Mika eat?",
+        "options": [
+          "Rice",
+          "Noodles",
+          "An apple"
+        ],
+        "answer": 1
+      }
+    ]
+  }
 }

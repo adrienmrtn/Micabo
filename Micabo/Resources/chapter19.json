@@ -196,5 +196,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "The weekend",
+    "lines": [
+      {
+        "hanzi": "你喜欢做什么？",
+        "pinyin": "Nǐ xǐhuan zuò shénme?",
+        "meaning": "What do you like doing?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我喜欢游泳。",
+        "pinyin": "Wǒ xǐhuan yóuyǒng.",
+        "meaning": "I like swimming.",
+        "art": "image:HobbySwim"
+      },
+      {
+        "hanzi": "我每天跑步。",
+        "pinyin": "Wǒ měitiān pǎobù.",
+        "meaning": "I run every day.",
+        "art": "image:HobbyRun"
+      },
+      {
+        "hanzi": "我不会跳舞。",
+        "pinyin": "Wǒ bú huì tiàowǔ.",
+        "meaning": "I can’t dance.",
+        "art": "image:HobbyDance"
+      },
+      {
+        "hanzi": "你会打篮球吗？我们一起打吧！",
+        "pinyin": "Nǐ huì dǎ lánqiú ma? Wǒmen yìqǐ dǎ ba!",
+        "meaning": "Can you play basketball? Let’s play together!",
+        "art": "image:HobbyBasketball"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Mika do every day?",
+        "options": [
+          "Swim",
+          "Run",
+          "Dance"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "What can’t Mika do?",
+        "options": [
+          "Dance",
+          "Swim",
+          "Play basketball"
+        ],
+        "answer": 0
+      }
+    ]
+  }
 }

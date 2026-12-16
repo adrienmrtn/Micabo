@@ -77,6 +77,14 @@ final class AppModel: ObservableObject {
         didSet { save(checkpoints, Keys.checkpoints) }
     }
 
+    /// Chapters whose story was read to the end, and whose culture note was opened.
+    @Published var storiesRead: Set<String> {
+        didSet { defaults.set(Array(storiesRead), forKey: Keys.storiesRead) }
+    }
+    @Published var notesRead: Set<String> {
+        didSet { defaults.set(Array(notesRead), forKey: Keys.notesRead) }
+    }
+
     @Published var isPremium = false
 
     init() {
@@ -102,6 +110,8 @@ final class AppModel: ObservableObject {
         lessonDates = Self.load(Keys.lessonDates) ?? [:]
         written = Self.load(Keys.written) ?? [:]
         checkpoints = Self.load(Keys.checkpoints) ?? [:]
+        storiesRead = Set(defaults.stringArray(forKey: Keys.storiesRead) ?? [])
+        notesRead = Set(defaults.stringArray(forKey: Keys.notesRead) ?? [])
         Haptics.isEnabled = haptics
         Speaker.shared.isEnabled = sound
     }
@@ -231,6 +241,15 @@ final class AppModel: ObservableObject {
         return result
     }
 
+    /// Records a story read to the end. Returns the points earned: five the first time, none after.
+    func finishStory(_ chapterID: String) -> Int {
+        recordActivity()
+        guard !storiesRead.contains(chapterID) else { return 0 }
+        storiesRead.insert(chapterID)
+        gems += 5
+        return 5
+    }
+
     func markWritten(_ character: String) {
         written[character, default: 0] += 1
         recordActivity()
@@ -273,5 +292,7 @@ final class AppModel: ObservableObject {
         static let lessonDates = "lessonDates"
         static let written = "writtenCharacters"
         static let checkpoints = "checkpointScores"
+        static let storiesRead = "storiesRead"
+        static let notesRead = "notesRead"
     }
 }

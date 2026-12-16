@@ -209,5 +209,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "A family photo",
+    "lines": [
+      {
+        "hanzi": "这是我家。",
+        "pinyin": "Zhè shì wǒ jiā.",
+        "meaning": "This is my family.",
+        "art": "image:FamHome"
+      },
+      {
+        "hanzi": "这是我妈妈，这是我爸爸。",
+        "pinyin": "Zhè shì wǒ māma, zhè shì wǒ bàba.",
+        "meaning": "This is my mum, this is my dad.",
+        "art": "image:FamMum"
+      },
+      {
+        "hanzi": "我有一个哥哥。",
+        "pinyin": "Wǒ yǒu yí ge gēge.",
+        "meaning": "I have an older brother.",
+        "art": "image:FamBigBro"
+      },
+      {
+        "hanzi": "我没有弟弟。",
+        "pinyin": "Wǒ méiyǒu dìdi.",
+        "meaning": "I don’t have a younger brother.",
+        "art": "image:FamLittleBro"
+      },
+      {
+        "hanzi": "她是谁？她是我姐姐。",
+        "pinyin": "Tā shì shéi? Tā shì wǒ jiějie.",
+        "meaning": "Who is she? She’s my older sister.",
+        "art": "image:FamBigSis"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Who is missing from this family?",
+        "options": [
+          "An older brother",
+          "A younger brother",
+          "An older sister"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Who is 她 in the last picture?",
+        "options": [
+          "The mum",
+          "The older sister",
+          "The younger sister"
+        ],
+        "answer": 1
+      }
+    ]
+  }
 }

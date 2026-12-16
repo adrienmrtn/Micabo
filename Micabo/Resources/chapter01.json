@@ -165,10 +165,10 @@
         {
           "hanzi": "女",
           "pinyin": "nǚ",
-          "meaning": "woman",
+          "meaning": "female",
           "tone": 3,
           "art": "image:CharWoman",
-          "hint": "It is a woman, drawn with a few strokes."
+          "hint": "A woman drawn with a few strokes. On its own it means female; add 人 (person) to say woman."
         },
         {
           "hanzi": "子",
@@ -196,7 +196,7 @@
             "女",
             "人"
           ],
-          "literal": "woman + person"
+          "literal": "female + person"
         },
         {
           "hanzi": "好人",
@@ -210,5 +210,69 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "The big mountain",
+    "lines": [
+      {
+        "hanzi": "大山。",
+        "pinyin": "Dà shān.",
+        "meaning": "A big mountain.",
+        "art": "image:CharMountain"
+      },
+      {
+        "hanzi": "山水，好！",
+        "pinyin": "Shānshuǐ, hǎo!",
+        "meaning": "The landscape: lovely!",
+        "art": "image:StoryLandscape"
+      },
+      {
+        "hanzi": "火山！",
+        "pinyin": "Huǒshān!",
+        "meaning": "A volcano!",
+        "art": "image:StoryVolcano"
+      },
+      {
+        "hanzi": "人，大人，女人…",
+        "pinyin": "Rén, dàren, nǚrén…",
+        "meaning": "People, adults, women…",
+        "art": "image:CharPerson"
+      },
+      {
+        "hanzi": "好人！",
+        "pinyin": "Hǎorén!",
+        "meaning": "Good people!",
+        "art": "image:CharGood"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is 火山?",
+        "options": [
+          "A volcano",
+          "A landscape",
+          "A big mountain"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Which word means “woman”?",
+        "options": [
+          "大人",
+          "女人",
+          "好人"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "Characters, not letters",
+    "glyph": "字",
+    "pinyin": "zì · character",
+    "body": [
+      "Chinese has no alphabet. Each character is one syllable and carries its own meaning.",
+      "Around 3,000 characters cover almost everything in a newspaper. It sounds like a lot, but most are built from smaller pieces you already know: 女 and 子 side by side make 好."
+    ]
+  }
 }

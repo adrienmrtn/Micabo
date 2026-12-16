@@ -1,86 +1,111 @@
 import SwiftUI
 
-/// End of lesson: rewards, streak and the words just learned.
+/// End of lesson: stars, rewards, streak and the words just learned.
 struct LessonCompleteView: View {
     let lesson: Lesson
     let earned: Int
+    var correct: Int = 0
+    var total: Int = 0
     let onContinue: () -> Void
 
     @EnvironmentObject private var model: AppModel
-    @State private var points = 0
 
-    private var words: [(hanzi: String, pinyin: String, note: String)] {
-        lesson.items.map { (hanzi: $0.hanzi, pinyin: $0.pinyin, note: $0.meaning) }
+    private var words: [Word] { lesson.items }
+
+    private var stars: Int {
+        CelebrationHero<Mika>.stars(correct: correct, total: total)
+    }
+
+    private var title: String {
+        guard total > 0 else { return "Lesson complete!" }
+        switch stars {
+        case 3: return "Perfect lesson!"
+        case 2: return "Great work!"
+        default: return "Lesson complete!"
+        }
+    }
+
+    private var streakText: String {
+        let days = model.streak
+        if days <= 1 { return "Day one of your streak. Come back tomorrow to make it two." }
+        return "\(days) days in a row. Come back tomorrow to keep the flame alive."
     }
 
     var body: some View {
         ScrollView {
             VStack(spacing: 0) {
-                hero
-                    .padding(.top, 28)
-
-                VStack(spacing: 4) {
-                    Text("Lesson complete!")
-                        .font(.mi(30, .black))
-                        .foregroundStyle(Color.miInk)
-                    Text("你真棒！")
-                        .font(.hanzi(18))
-                        .foregroundStyle(Color.miBlue)
-                    Text("Nǐ zhēn bàng · You're doing great")
-                        .font(.mi(14, .bold))
-                        .foregroundStyle(Color.miMuted)
+                CelebrationHero(
+                    top: .miBlue,
+                    bottom: .miBlueDark,
+                    stars: stars,
+                    title: title,
+                    hanzi: "你真棒！",
+                    subtitle: "Nǐ zhēn bàng · You’re doing great"
+                ) {
+                    Mika(mood: .bravo, width: 150)
+                        .appearPop(delay: 0.05)
                 }
-                .multilineTextAlignment(.center)
-                .padding(.top, 14)
-                .appearUp(delay: 0.25)
-
-                HStack(spacing: 10) {
-                    stat(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: "+\(points)", label: "points")
-                    stat(symbol: "flame.fill", tint: .miOrange, fill: .miOrangeSoft, value: "\(model.streak)", label: "day streak")
-                    stat(symbol: "book.closed.fill", tint: .miGreenDark, fill: .miGreenSoft, value: "\(words.count)", label: "new words")
-                }
-                .padding(.top, 22)
-                .appearUp(delay: 0.4)
 
                 VStack(spacing: 0) {
-                    ForEach(words.indices, id: \.self) { index in
-                        let word = words[index]
-                        HStack(spacing: 12) {
-                            Text(word.hanzi)
-                                .font(.hanzi(22))
-                                .foregroundStyle(Color.miInk)
-                                .frame(minWidth: 66, alignment: .leading)
-                            VStack(alignment: .leading, spacing: 0) {
-                                Text(word.pinyin)
-                                    .font(.mi(15, .heavy))
+                    HStack(spacing: 10) {
+                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: earned, prefix: "+", label: "points", delay: 0.45)
+                        RewardTile(symbol: "flame.fill", tint: .miOrange, fill: .miOrangeSoft, value: model.streak, label: "day streak", delay: 0.55)
+                        RewardTile(symbol: "book.closed.fill", tint: .miGreen, fill: .miGreenSoft, value: words.count, label: lesson.isCharacters ? "characters" : "new items", delay: 0.65)
+                    }
+                    .padding(.top, 20)
+
+                    CheerBanner(symbol: "flame.fill", tint: .miOrange, fill: .miOrangeSoft, text: streakText)
+                        .padding(.top, 12)
+                        .appearUp(delay: 0.75)
+
+                    HStack {
+                        Eyebrow("You just learned")
+                        Spacer()
+                    }
+                    .padding(.top, 22)
+                    .appearUp(delay: 0.8)
+
+                    VStack(spacing: 0) {
+                        ForEach(words.indices, id: \.self) { index in
+                            let word = words[index]
+                            HStack(spacing: 12) {
+                                Text(word.hanzi)
+                                    .font(.hanzi(22))
                                     .foregroundStyle(Color.miInk)
-                                Text(word.note)
-                                    .font(.mi(13, .semibold))
-                                    .foregroundStyle(Color.miMuted)
+                                    .frame(minWidth: 66, alignment: .leading)
+                                VStack(alignment: .leading, spacing: 0) {
+                                    Text(word.pinyin)
+                                        .font(.mi(15, .heavy))
+                                        .foregroundStyle(Color.miInk)
+                                    Text(word.meaning)
+                                        .font(.mi(13, .semibold))
+                                        .foregroundStyle(Color.miMuted)
+                                }
+                                Spacer()
+                                SpeakButton(text: word.hanzi)
                             }
-                            Spacer()
-                            SpeakButton(text: word.hanzi)
-                        }
-                        .padding(.horizontal, 14)
-                        .frame(minHeight: 60)
-                        if index < words.count - 1 {
-                            Divider().overlay(Color.miLine).padding(.leading, 14)
+                            .padding(.horizontal, 14)
+                            .frame(minHeight: 60)
+                            if index < words.count - 1 {
+                                Divider().overlay(Color.miLine).padding(.leading, 14)
+                            }
                         }
                     }
+                    .cardBorder(radius: 20)
+                    .padding(.top, 10)
+                    .appearUp(delay: 0.85)
                 }
-                .cardBorder(radius: 20)
-                .padding(.top, 18)
-                .appearUp(delay: 0.55)
+                .padding(.horizontal, 24)
+                .padding(.bottom, 24)
             }
-            .padding(.horizontal, 24)
-            .padding(.bottom, 24)
         }
         .scrollBounceBehavior(.basedOnSize)
         .background(alignment: .top) {
-            ConfettiView()
-                .frame(height: 420)
-                .mask(LinearGradient(colors: [.black, .black, .clear], startPoint: .top, endPoint: .bottom))
+            Color.miBlue
+                .frame(height: 320)
+                .ignoresSafeArea(edges: .top)
         }
+        .background(Color.white)
         .safeAreaInset(edge: .bottom, spacing: 0) {
             PrimaryButton("Continue", action: onContinue)
                 .padding(.horizontal, 24)
@@ -88,36 +113,7 @@ struct LessonCompleteView: View {
                 .padding(.bottom, 12)
                 .background(Color.white)
         }
-        .onAppear {
-            withAnimation(.easeOut(duration: 0.9).delay(0.5)) { points = earned }
-        }
-    }
-
-    private var hero: some View {
-        Mika(mood: .bravo, width: 160)
-            .frame(height: 156)
-        .appearPop(delay: 0.05)
-        .accessibilityHidden(true)
-    }
-
-    private func stat(symbol: String, tint: Color, fill: Color, value: String, label: String) -> some View {
-        VStack(spacing: 2) {
-            Image(systemName: symbol)
-                .font(.system(size: 18))
-                .foregroundStyle(tint)
-            Text(value)
-                .font(.mi(20, .black))
-                .foregroundStyle(Color.miInk)
-                .monospacedDigit()
-                .contentTransition(.numericText())
-            Text(label)
-                .font(.mi(12, .bold))
-                .foregroundStyle(Color.miInk2)
-        }
-        .frame(maxWidth: .infinity)
-        .padding(.vertical, 14)
-        .background(fill, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-        .accessibilityElement(children: .combine)
+        .onAppear { Haptics.success() }
     }
 }
 
@@ -129,68 +125,72 @@ struct ReviewCompleteView: View {
 
     @EnvironmentObject private var model: AppModel
 
+    private var stars: Int {
+        CelebrationHero<Mika>.stars(correct: correct, total: total)
+    }
+
+    private var title: String {
+        if total == 0 { return "All caught up!" }
+        switch stars {
+        case 3: return "Memory of steel!"
+        case 2: return "Review done!"
+        default: return "Good effort!"
+        }
+    }
+
     private var message: String {
-        if total == 0 { return "Nothing to review right now." }
-        if correct == total { return "Every answer was right." }
-        if correct * 2 >= total { return "The ones you missed will come back sooner." }
-        return "These words need a little more time. They will come back tomorrow."
+        if total == 0 { return "Nothing to review right now. Enjoy the break." }
+        if correct == total { return "Every answer was right. These words will come back later and later." }
+        if correct * 2 >= total { return "The ones you missed will come back sooner, until they stick." }
+        return "These words need a little more time. They will be back tomorrow, and so will you."
     }
 
     var body: some View {
-        VStack(spacing: 0) {
-            Spacer(minLength: 20)
-            Mika(mood: correct * 2 >= total ? .bravo : .happy, width: 150)
-                .appearPop(delay: 0.05)
-            Text("Review done!")
-                .font(.mi(30, .black))
-                .foregroundStyle(Color.miInk)
-                .padding(.top, 14)
-                .appearUp(delay: 0.2)
-            Text(message)
-                .font(.mi(15, .bold))
-                .foregroundStyle(Color.miMuted)
-                .multilineTextAlignment(.center)
-                .padding(.top, 4)
-                .padding(.horizontal, 32)
-                .appearUp(delay: 0.25)
+        ScrollView {
+            VStack(spacing: 0) {
+                CelebrationHero(
+                    top: .miGreen,
+                    bottom: .miGreenDark,
+                    stars: total == 0 ? nil : stars,
+                    title: title,
+                    hanzi: "加油！",
+                    subtitle: "Jiāyóu · Keep it up"
+                ) {
+                    Mika(mood: stars >= 2 ? .bravo : .happy, width: 150)
+                        .appearPop(delay: 0.05)
+                }
 
-            HStack(spacing: 10) {
-                tile(symbol: "checkmark.circle.fill", tint: .miGreen, fill: .miGreenSoft, value: "\(correct)/\(total)", label: "correct")
-                tile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: "+\(correct)", label: "points")
-                tile(symbol: "flame.fill", tint: .miOrange, fill: .miOrangeSoft, value: "\(model.streak)", label: "day streak")
+                VStack(spacing: 0) {
+                    HStack(spacing: 10) {
+                        RewardTile(symbol: "checkmark", tint: .miGreen, fill: .miGreenSoft, value: correct, suffix: "/\(total)", label: "correct", delay: 0.45)
+                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: correct, prefix: "+", label: "points", delay: 0.55)
+                        RewardTile(symbol: "flame.fill", tint: .miOrange, fill: .miOrangeSoft, value: model.streak, label: "day streak", delay: 0.65)
+                    }
+                    .padding(.top, 20)
+
+                    CheerBanner(symbol: "brain.head.profile", tint: .miGreenDark, fill: .miGreenSoft, text: message)
+                        .padding(.top, 12)
+                        .appearUp(delay: 0.75)
+                }
+                .padding(.horizontal, 24)
+                .padding(.bottom, 24)
             }
-            .padding(.horizontal, 24)
-            .padding(.top, 24)
-            .appearUp(delay: 0.35)
-            Spacer(minLength: 20)
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .scrollBounceBehavior(.basedOnSize)
+        .background(alignment: .top) {
+            Color.miGreen
+                .frame(height: 320)
+                .ignoresSafeArea(edges: .top)
+        }
         .background(Color.white)
         .safeAreaInset(edge: .bottom, spacing: 0) {
             PrimaryButton("Continue", action: onContinue)
                 .padding(.horizontal, 24)
                 .padding(.top, 8)
                 .padding(.bottom, 12)
+                .background(Color.white)
         }
-    }
-
-    private func tile(symbol: String, tint: Color, fill: Color, value: String, label: String) -> some View {
-        VStack(spacing: 2) {
-            Image(systemName: symbol)
-                .font(.system(size: 18))
-                .foregroundStyle(tint)
-            Text(value)
-                .font(.mi(20, .black))
-                .foregroundStyle(Color.miInk)
-                .monospacedDigit()
-            Text(label)
-                .font(.mi(12, .bold))
-                .foregroundStyle(Color.miInk2)
-        }
-        .frame(maxWidth: .infinity)
-        .padding(.vertical, 14)
-        .background(fill, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-        .accessibilityElement(children: .combine)
+        .onAppear { Haptics.success() }
     }
 }
 
@@ -229,73 +229,100 @@ struct CheckpointView: View {
         ContentStore.shared.chapters.first { $0.number == chapter.number + 1 }
     }
 
+    private var percent: Int {
+        results.isEmpty ? 0 : correct * 100 / results.count
+    }
+
     var body: some View {
         ScrollView {
             VStack(spacing: 0) {
-                medal
-                    .padding(.top, 8)
-                    .saturation(passed ? 1 : 0.15)
-
-                Text(passed ? "Checkpoint passed!" : "Not quite yet")
-                    .font(.mi(28, .black))
-                    .foregroundStyle(Color.miInk)
-                    .padding(.top, 10)
-                    .appearUp(delay: 0.25)
-                Text("Chapter \(chapter.number) · \(chapter.title) · \(correct)/\(results.count)")
-                    .font(.mi(15, .bold))
-                    .foregroundStyle(Color.miYellowInk)
-                    .multilineTextAlignment(.center)
-                    .padding(.top, 2)
-                    .appearUp(delay: 0.3)
-                if !passed {
-                    Text("You need \(Self.passMark)% to pass. Replay the lessons you found hard, then try again.")
-                        .font(.mi(14, .semibold))
-                        .foregroundStyle(Color.miMuted)
-                        .multilineTextAlignment(.center)
-                        .padding(.top, 8)
-                        .appearUp(delay: 0.35)
+                if passed {
+                    CelebrationHero(
+                        top: .miYellowSoft,
+                        bottom: .miYellowPale,
+                        foreground: .miInk,
+                        rays: Color.miYellow.opacity(0.28),
+                        title: percent == 100 ? "Flawless checkpoint!" : "Checkpoint passed!",
+                        hanzi: "太棒了！",
+                        subtitle: "Tài bàng le · Chapter \(chapter.number) · \(chapter.title)"
+                    ) {
+                        medal
+                    }
+                } else {
+                    CelebrationHero(
+                        top: .miBlueSoft,
+                        bottom: .miBlueSoft,
+                        foreground: .miInk,
+                        festive: false,
+                        title: "So close!",
+                        hanzi: "再来一次！",
+                        subtitle: "Zài lái yí cì · One more try"
+                    ) {
+                        Mika(mood: .thinking, width: 140)
+                            .appearPop(delay: 0.05)
+                    }
                 }
 
                 VStack(spacing: 0) {
-                    ForEach(Array(skills.enumerated()), id: \.element.id) { index, skill in
-                        skillRow(skill, index: index)
+                    HStack(spacing: 10) {
+                        RewardTile(symbol: "percent", tint: .miYellowDark, fill: .miYellowSoft, value: percent, suffix: "%", label: "score", delay: 0.45)
+                        RewardTile(symbol: "checkmark", tint: .miGreen, fill: .miGreenSoft, value: correct, suffix: "/\(results.count)", label: "correct", delay: 0.55)
+                        RewardTile(symbol: "diamond.fill", tint: .miBlue, fill: .miBlueSoft, value: passed ? 10 : 0, prefix: "+", label: "points", delay: 0.65)
                     }
-                }
-                .padding(.horizontal, 14)
-                .padding(.vertical, 6)
-                .background(.white, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
-                .cardBorder(radius: 20)
-                .padding(.top, 22)
-                .appearUp(delay: 0.4)
+                    .padding(.top, 20)
 
-                if passed, let next {
-                    HStack(spacing: 12) {
-                        Text(next.lessons.first?.trace ?? "")
-                            .font(.hanzi(22))
-                            .foregroundStyle(Color.miInk)
-                            .frame(width: 48, height: 48)
-                            .background(.white, in: Circle())
-                        VStack(alignment: .leading, spacing: 1) {
-                            Eyebrow("Up next · Chapter \(next.number)")
-                            Text(next.title)
-                                .font(.mi(17, .black))
-                                .foregroundStyle(Color.miInk)
-                        }
-                        Spacer(minLength: 4)
+                    if !passed {
+                        CheerBanner(
+                            symbol: "arrow.clockwise",
+                            tint: .miBlue,
+                            fill: .miBlueSoft,
+                            text: "You need \(Self.passMark)% to pass. Replay the lessons you found hard, then come back: you are nearly there."
+                        )
+                        .padding(.top, 12)
+                        .appearUp(delay: 0.7)
                     }
-                    .padding(14)
-                    .background(Color.miBlueSoft, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+
+                    VStack(spacing: 0) {
+                        ForEach(Array(skills.enumerated()), id: \.element.id) { index, skill in
+                            skillRow(skill, index: index)
+                        }
+                    }
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 6)
+                    .background(.white, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+                    .cardBorder(radius: 20)
                     .padding(.top, 14)
-                    .appearUp(delay: 0.5)
+                    .appearUp(delay: 0.75)
+
+                    if passed, let next {
+                        HStack(spacing: 12) {
+                            Text(next.lessons.first?.trace ?? "")
+                                .font(.hanzi(22))
+                                .foregroundStyle(Color.miInk)
+                                .frame(width: 48, height: 48)
+                                .background(.white, in: Circle())
+                            VStack(alignment: .leading, spacing: 1) {
+                                Eyebrow("Up next · Chapter \(next.number)")
+                                Text(next.title)
+                                    .font(.mi(17, .black))
+                                    .foregroundStyle(Color.miInk)
+                            }
+                            Spacer(minLength: 4)
+                        }
+                        .padding(14)
+                        .background(Color.miBlueSoft, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+                        .padding(.top, 14)
+                        .appearUp(delay: 0.85)
+                    }
                 }
+                .padding(.horizontal, 24)
+                .padding(.bottom, 24)
             }
-            .padding(.horizontal, 24)
-            .padding(.bottom, 24)
         }
         .scrollBounceBehavior(.basedOnSize)
         .background(alignment: .top) {
-            Color.miYellowSoft
-                .frame(height: 300)
+            (passed ? Color.miYellowSoft : Color.miBlueSoft)
+                .frame(height: 320)
                 .ignoresSafeArea(edges: .top)
         }
         .background(Color.white)

@@ -152,5 +152,60 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "Mika meets Lin",
+    "lines": [
+      {
+        "hanzi": "你好！",
+        "pinyin": "Nǐ hǎo!",
+        "meaning": "Hello!",
+        "art": "image:StoryHello"
+      },
+      {
+        "hanzi": "你叫什么名字？",
+        "pinyin": "Nǐ jiào shénme míngzi?",
+        "meaning": "What’s your name?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我叫 Mika。你好吗？",
+        "pinyin": "Wǒ jiào Mika. Nǐ hǎo ma?",
+        "meaning": "My name is Mika. How are you?",
+        "art": "mika:happy"
+      },
+      {
+        "hanzi": "我很好，谢谢！",
+        "pinyin": "Wǒ hěn hǎo, xièxie!",
+        "meaning": "I’m fine, thank you!",
+        "art": "mika:wink"
+      },
+      {
+        "hanzi": "我很高兴。再见！",
+        "pinyin": "Wǒ hěn gāoxìng. Zàijiàn!",
+        "meaning": "I’m happy. Goodbye!",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Lin ask first?",
+        "options": [
+          "Mika’s name",
+          "Mika’s age",
+          "Where Mika is from"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "How does the story end?",
+        "options": [
+          "With “sorry”",
+          "With “goodbye”",
+          "With “hello”"
+        ],
+        "answer": 1
+      }
+    ]
+  }
 }

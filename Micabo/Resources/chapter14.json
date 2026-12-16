@@ -185,5 +185,69 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "Which colour?",
+    "lines": [
+      {
+        "hanzi": "我想买衣服。",
+        "pinyin": "Wǒ xiǎng mǎi yīfu.",
+        "meaning": "I want to buy clothes.",
+        "art": "image:ShopClothes"
+      },
+      {
+        "hanzi": "你喜欢什么颜色？",
+        "pinyin": "Nǐ xǐhuan shénme yánsè?",
+        "meaning": "What colour do you like?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我的衣服是黑色的。",
+        "pinyin": "Wǒ de yīfu shì hēisè de.",
+        "meaning": "My clothes are black.",
+        "art": "color:252B2F"
+      },
+      {
+        "hanzi": "白色的很漂亮。",
+        "pinyin": "Báisè de hěn piàoliang.",
+        "meaning": "The white one is pretty.",
+        "art": "color:FFFFFF"
+      },
+      {
+        "hanzi": "我喜欢红色。我要红色的！",
+        "pinyin": "Wǒ xǐhuan hóngsè. Wǒ yào hóngsè de!",
+        "meaning": "I like red. I want the red one!",
+        "art": "color:E0483A"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What colour are Mika’s clothes now?",
+        "options": [
+          "Black",
+          "White",
+          "Blue"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Which one does Mika buy?",
+        "options": [
+          "The white one",
+          "The black one",
+          "The red one"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "note": {
+    "title": "Red means luck",
+    "glyph": "红",
+    "pinyin": "hóng · red",
+    "body": [
+      "Red is the colour of joy and good fortune: weddings, New Year decorations, and the red envelopes of money called 红包 (hóngbāo).",
+      "White is traditionally worn at funerals. And one thing to avoid: writing someone’s name in red ink is considered bad luck."
+    ]
+  }
 }

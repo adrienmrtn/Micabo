@@ -57,12 +57,45 @@ struct Lesson: Codable, Hashable, Identifiable {
     }
 }
 
+/// One sentence of a chapter story, with the picture shown above it (same format as `Word.art`).
+struct StoryLine: Codable, Hashable {
+    let hanzi: String
+    let pinyin: String
+    let meaning: String
+    var art: String? = nil
+}
+
+/// A comprehension question on a story. `answer` is the index of the right option.
+struct StoryQuestion: Codable, Hashable {
+    let prompt: String
+    let options: [String]
+    let answer: Int
+}
+
+/// The short story that closes a chapter, written with the chapter's own words.
+struct Story: Codable, Hashable {
+    let title: String
+    let lines: [StoryLine]
+    let questions: [StoryQuestion]
+}
+
+/// A short card on Chinese culture, read between two lessons. Nothing to answer.
+struct CultureNote: Codable, Hashable {
+    let title: String
+    /// One or two characters shown large, with their reading in `pinyin`.
+    let glyph: String
+    let pinyin: String
+    let body: [String]
+}
+
 struct Chapter: Codable, Identifiable {
     let id: String
     let number: Int
     let title: String
     let hanzi: String
     let lessons: [Lesson]
+    var story: Story? = nil
+    var note: CultureNote? = nil
 }
 
 // MARK: - Store

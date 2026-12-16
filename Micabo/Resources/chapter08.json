@@ -204,5 +204,69 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "Mika’s Friday",
+    "lines": [
+      {
+        "hanzi": "早上好！今天星期五。",
+        "pinyin": "Zǎoshang hǎo! Jīntiān xīngqīwǔ.",
+        "meaning": "Good morning! Today is Friday.",
+        "art": "image:StorySunrise"
+      },
+      {
+        "hanzi": "现在几点？现在八点半。",
+        "pinyin": "Xiànzài jǐ diǎn? Xiànzài bā diǎn bàn.",
+        "meaning": "What time is it? It’s half past eight.",
+        "art": "image:StoryClock"
+      },
+      {
+        "hanzi": "今天很好。",
+        "pinyin": "Jīntiān hěn hǎo.",
+        "meaning": "Today is good.",
+        "art": "image:CharSun"
+      },
+      {
+        "hanzi": "晚上好！",
+        "pinyin": "Wǎnshang hǎo!",
+        "meaning": "Good evening!",
+        "art": "image:CharMoon"
+      },
+      {
+        "hanzi": "晚安！明天见！",
+        "pinyin": "Wǎn’ān! Míngtiān jiàn!",
+        "meaning": "Good night! See you tomorrow!",
+        "art": "mika:sleepy"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What day is it?",
+        "options": [
+          "Friday",
+          "Sunday",
+          "Tomorrow"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "What time is it in the morning?",
+        "options": [
+          "Three o’clock",
+          "Eight o’clock",
+          "Half past eight"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "note": {
+    "title": "A week you can count",
+    "glyph": "一",
+    "pinyin": "yī · one",
+    "body": [
+      "Chinese has no names for the days. Monday is 星期一, “week one”, Tuesday is 星期二, and so on up to Saturday, 星期六. Only Sunday is different: 星期天.",
+      "Months work the same way. January is 一月, “month one”, and December is 十二月, “month twelve”. If you can count, you already know the calendar."
+    ]
+  }
 }

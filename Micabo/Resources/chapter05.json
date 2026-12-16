@@ -216,5 +216,69 @@
         }
       ]
     }
-  ]
+  ],
+  "story": {
+    "title": "Where are you from?",
+    "lines": [
+      {
+        "hanzi": "你好！你是哪国人？",
+        "pinyin": "Nǐ hǎo! Nǐ shì nǎ guó rén?",
+        "meaning": "Hello! Where are you from?",
+        "art": "image:StoryGlobe"
+      },
+      {
+        "hanzi": "我是法国人。你是中国人吗？",
+        "pinyin": "Wǒ shì Fǎguó rén. Nǐ shì Zhōngguó rén ma?",
+        "meaning": "I’m French. Are you Chinese?",
+        "art": "emoji:🇫🇷"
+      },
+      {
+        "hanzi": "我不是中国人，我是美国人。",
+        "pinyin": "Wǒ bú shì Zhōngguó rén, wǒ shì Měiguó rén.",
+        "meaning": "I’m not Chinese, I’m American.",
+        "art": "emoji:🇺🇸"
+      },
+      {
+        "hanzi": "你说中文吗？",
+        "pinyin": "Nǐ shuō Zhōngwén ma?",
+        "meaning": "Do you speak Chinese?",
+        "art": "mika:surprised"
+      },
+      {
+        "hanzi": "我说一点中文。",
+        "pinyin": "Wǒ shuō yìdiǎn Zhōngwén.",
+        "meaning": "I speak a little Chinese.",
+        "art": "mika:wink"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where is the first person from?",
+        "options": [
+          "France",
+          "China",
+          "The UK"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "How much Chinese does the American speak?",
+        "options": [
+          "None",
+          "A little",
+          "They only speak Chinese"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "The Middle Country",
+    "glyph": "中",
+    "pinyin": "zhōng · middle",
+    "body": [
+      "中国 is “middle” plus “country”: the land at the centre.",
+      "Other countries are named by sound, with flattering characters. 美国 (the USA) reads “beautiful country”, 英国 (the UK) “hero country” and 法国 (France) “law country”."
+    ]
+  }
 }

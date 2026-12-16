@@ -10,6 +10,8 @@ struct LearnView: View {
     /// A finished chapter picked for replay. `nil` follows the learner's progress.
     @State private var browsedChapterID: String?
     @State private var showChapters = false
+    @State private var storyChapter: Chapter?
+    @State private var noteChapter: Chapter?
 
     var body: some View {
         NavigationStack {
@@ -77,6 +79,18 @@ struct LearnView: View {
         .fullScreenCover(isPresented: $showCheckpoint) {
             if let chapter {
                 LessonFlowView(checkpoint: chapter)
+            }
+        }
+        .fullScreenCover(item: $storyChapter) { chapter in
+            if let story = chapter.story {
+                StoryView(chapter: chapter, story: story)
+            }
+        }
+        .sheet(item: $noteChapter) { chapter in
+            if let note = chapter.note {
+                CultureNoteView(chapter: chapter, note: note)
+                    .presentationDetents([.large])
+                    .presentationDragIndicator(.visible)
             }
         }
         .fullScreenCover(isPresented: $showPaywall) {
@@ -215,6 +229,13 @@ struct LearnView: View {
         VStack(alignment: .leading, spacing: 14) {
             ForEach(Array(lessons.enumerated()), id: \.element.id) { index, lesson in
                 lessonRow(lesson, index: index)
+                if index == noteIndex, let chapter, let note = chapter.note {
+                    noteRow(note, chapter: chapter, delay: 0.13 + Double(index) * 0.06)
+                }
+            }
+
+            if let chapter, let story = chapter.story {
+                storyRow(story, chapter: chapter, delay: 0.1 + Double(lessons.count) * 0.06)
             }
 
             Button {
@@ -225,7 +246,7 @@ struct LearnView: View {
                     withAnimation(.linear(duration: 0.4)) { lockedShakes += 1 }
                 }
             } label: {
-                pathRow(delay: 0.1 + Double(lessons.count) * 0.06) {
+                pathRow(delay: 0.16 + Double(lessons.count) * 0.06) {
                     Image(systemName: "star.fill")
                         .font(.system(size: 20))
                         .foregroundStyle(currentLesson == nil ? Color.white : Color.miFaint)
@@ -248,6 +269,72 @@ struct LearnView: View {
                 .padding(.vertical, 20)
                 .padding(.leading, 23)
         }
+    }
+
+    /// The culture note sits after the second lesson (or the last one in a short chapter).
+    private var noteIndex: Int {
+        min(1, lessons.count - 1)
+    }
+
+    private func lockedTap() {
+        Haptics.warning()
+        withAnimation(.linear(duration: 0.4)) { lockedShakes += 1 }
+    }
+
+    private func noteRow(_ note: CultureNote, chapter: Chapter, delay: Double) -> some View {
+        let open = doneCount > noteIndex
+        let read = model.notesRead.contains(chapter.id)
+        return Button {
+            if open {
+                noteChapter = chapter
+            } else {
+                lockedTap()
+            }
+        } label: {
+            pathRow(delay: delay) {
+                Image(systemName: read ? "checkmark" : "lightbulb.fill")
+                    .font(.system(size: 18, weight: .black))
+                    .foregroundStyle(open ? Color.white : Color.miFaint)
+                    .frame(width: 50, height: 50)
+                    .background(open ? (read ? Color.miGreen : Color.miOrange) : Color.miFill, in: Circle())
+            } text: {
+                nodeText(
+                    "Mika’s note · \(note.title)",
+                    detail: open ? "A short read, nothing to answer" : "Opens after lesson \(noteIndex + 1)",
+                    locked: !open
+                )
+            }
+        }
+        .buttonStyle(PressableStyle(scale: 0.98, haptic: open))
+    }
+
+    private func storyRow(_ story: Story, chapter: Chapter, delay: Double) -> some View {
+        let open = currentLesson == nil
+        let read = model.storiesRead.contains(chapter.id)
+        return Button {
+            if open {
+                storyChapter = chapter
+            } else {
+                lockedTap()
+            }
+        } label: {
+            pathRow(delay: delay) {
+                Image(systemName: read ? "checkmark" : "book.fill")
+                    .font(.system(size: 18, weight: .black))
+                    .foregroundStyle(open ? Color.white : Color.miFaint)
+                    .frame(width: 50, height: 50)
+                    .background(open ? (read ? Color.miGreen : Color.miBlue) : Color.miFill, in: Circle())
+            } text: {
+                nodeText(
+                    "Story · \(story.title)",
+                    detail: open
+                        ? (read ? "Read · tap to read again" : "\(story.lines.count) sentences with everything from this chapter")
+                        : "Finish the \(lessons.count) lessons to unlock",
+                    locked: !open
+                )
+            }
+        }
+        .buttonStyle(PressableStyle(scale: 0.98, haptic: open))
     }
 
     private var checkpointDetail: String {
