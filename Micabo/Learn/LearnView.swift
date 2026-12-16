@@ -46,6 +46,7 @@ struct LearnView: View {
                     }
                     .accessibilityElement(children: .ignore)
                     .accessibilityLabel("\(model.gems) points")
+                    if !model.isPremium {
                     Button {
                         showPaywall = true
                     } label: {
@@ -57,6 +58,7 @@ struct LearnView: View {
                     }
                     .buttonStyle(PressableStyle(scale: 0.9))
                     .accessibilityLabel("Micabo Premium")
+                    }
                 }
             }
         }

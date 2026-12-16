@@ -5,6 +5,7 @@ import UIKit
 struct MicaboApp: App {
     @StateObject private var model = AppModel()
     @StateObject private var auth = AuthController()
+    @StateObject private var store = Store()
 
     init() {
         Self.configureAppearance()
@@ -15,6 +16,7 @@ struct MicaboApp: App {
             RootView()
                 .environmentObject(model)
                 .environmentObject(auth)
+                .environmentObject(store)
                 .tint(.miBlue)
                 // The design is light-only for now.
                 .preferredColorScheme(.light)
@@ -22,6 +24,14 @@ struct MicaboApp: App {
                 // The return of an emailed sign-in link.
                 .onOpenURL { url in
                     Task { await auth.handle(callback: url) }
+                }
+                .onChange(of: store.isPremium) { _, premium in
+                    model.isPremium = premium
+                }
+                .task {
+                    store.start()
+                    await store.refresh()
+                    await store.load()
                 }
                 .task {
                     auth.attach(model)
