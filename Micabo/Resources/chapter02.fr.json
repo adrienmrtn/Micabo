@@ -94,7 +94,7 @@
         {
           "hanzi": "我很高兴。",
           "pinyin": "Wǒ hěn gāoxìng.",
-          "meaning": "Je suis content.",
+          "meaning": "Je suis content(e).",
           "tokens": [
             "我",
             "很",
@@ -183,7 +183,7 @@
       {
         "hanzi": "我很高兴。再见！",
         "pinyin": "Wǒ hěn gāoxìng. Zàijiàn!",
-        "meaning": "Je suis content. Au revoir !",
+        "meaning": "Je suis content(e). Au revoir !",
         "art": "mika:bravo"
       }
     ],

@@ -164,7 +164,7 @@
         {
           "hanzi": "我不高。",
           "pinyin": "Wǒ bù gāo.",
-          "meaning": "Je ne suis pas grand.",
+          "meaning": "Je ne suis pas grand(e).",
           "tokens": [
             "我",
             "不",
@@ -254,7 +254,7 @@
       {
         "hanzi": "我不高，我很小！",
         "pinyin": "Wǒ bù gāo, wǒ hěn xiǎo!",
-        "meaning": "Je ne suis pas grand, je suis petit !",
+        "meaning": "Je ne suis pas grand(e), je suis petit(e) !",
         "art": "mika:wink"
       }
     ],
