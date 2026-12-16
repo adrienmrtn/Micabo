@@ -260,7 +260,7 @@ struct LearnView: View {
                         .background(currentLesson == nil ? Color.miYellow : Color.miFill, in: Circle())
                 } text: {
                     nodeText(
-                        "Checkpoint",
+                        String(localized: "Checkpoint"),
                         detail: checkpointDetail,
                         locked: currentLesson != nil
                     )
@@ -305,8 +305,8 @@ struct LearnView: View {
                     .background(open ? (read ? Color.miGreen : Color.miOrange) : Color.miFill, in: Circle())
             } text: {
                 nodeText(
-                    "Mika’s note · \(note.title)",
-                    detail: open ? "A short read, nothing to answer" : "Opens after lesson \(noteIndex + 1)",
+                    String(localized: "Mika’s note · \(note.title)"),
+                    detail: open ? String(localized: "A short read, nothing to answer") : String(localized: "Opens after lesson \(noteIndex + 1)"),
                     locked: !open
                 )
             }
@@ -332,10 +332,10 @@ struct LearnView: View {
                     .background(open ? (read ? Color.miGreen : Color.miBlue) : Color.miFill, in: Circle())
             } text: {
                 nodeText(
-                    "Story · \(story.title)",
+                    String(localized: "Story · \(story.title)"),
                     detail: open
-                        ? (read ? "Read · tap to read again" : "\(story.lines.count) sentences with everything from this chapter")
-                        : "Finish the \(lessons.count) lessons to unlock",
+                        ? (read ? String(localized: "Read · tap to read again") : String(localized: "\(story.lines.count) sentences with everything from this chapter"))
+                        : String(localized: "Finish the \(lessons.count) lessons to unlock"),
                     locked: !open
                 )
             }
@@ -344,9 +344,9 @@ struct LearnView: View {
     }
 
     private var checkpointDetail: String {
-        if currentLesson != nil { return "Finish the \(lessons.count) lessons to unlock" }
-        if let id = chapter?.id, let best = model.checkpoints[id] { return "Best score \(best)% · tap to retake" }
-        return "Test what you learned in this chapter"
+        if currentLesson != nil { return String(localized: "Finish the \(lessons.count) lessons to unlock") }
+        if let id = chapter?.id, let best = model.checkpoints[id] { return String(localized: "Best score \(best)% · tap to retake") }
+        return String(localized: "Test what you learned in this chapter")
     }
 
     private func wordList(_ lesson: Lesson) -> String {
@@ -389,7 +389,7 @@ struct LearnView: View {
                         .overlay { Circle().strokeBorder(Color.miLine, lineWidth: 2) }
                         .shake(trigger: lockedShakes)
                 } text: {
-                    nodeText(lesson.title, detail: "\(lesson.items.count) new \(lesson.isCharacters ? "characters" : "phrases")", locked: true)
+                    nodeText(lesson.title, detail: lesson.isCharacters ? String(localized: "\(lesson.items.count) new characters") : String(localized: "\(lesson.items.count) new phrases"), locked: true)
                 }
             }
             .buttonStyle(.plain)

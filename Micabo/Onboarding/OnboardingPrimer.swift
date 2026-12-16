@@ -8,15 +8,15 @@ struct MemoryStep: View {
 
     var body: some View {
         OnboardingPage(
-            title: "Why most people forget, and how you won’t",
-            subtitle: "With \(model.dailyMinutes) minutes a day, \(model.displayName)"
+            title: String(localized: "Why most people forget, and how you won’t"),
+            subtitle: String(localized: "With \(model.dailyMinutes) minutes a day, \(model.displayName)")
         ) {
             VStack(alignment: .leading, spacing: 14) {
                 VStack(alignment: .leading, spacing: 12) {
                     ForgettingCurveChart()
                     VStack(alignment: .leading, spacing: 8) {
-                        legendRow(color: .miBlue, title: "With Micabo", detail: "reviews at the right time")
-                        legendRow(color: Color(hex: 0xA3AFB8), title: "On your own", detail: "learn, forget, repeat")
+                        legendRow(color: .miBlue, title: String(localized: "With Micabo"), detail: String(localized: "reviews at the right time"))
+                        legendRow(color: Color(hex: 0xA3AFB8), title: String(localized: "On your own"), detail: String(localized: "learn, forget, repeat"))
                     }
                 }
                 .padding(16)
@@ -28,7 +28,7 @@ struct MemoryStep: View {
                     .lineSpacing(2)
             }
         } footer: {
-            PrimaryButton("Continue") { flow.next() }
+            PrimaryButton(String(localized: "Continue")) { flow.next() }
         }
     }
 
@@ -124,8 +124,8 @@ struct PinyinStep: View {
 
     var body: some View {
         OnboardingPage(
-            eyebrow: "Chinese in 60 seconds · 1/4",
-            title: "Pinyin shows you how to say it"
+            eyebrow: String(localized: "Chinese in 60 seconds · 1/4"),
+            title: String(localized: "Pinyin shows you how to say it")
         ) {
             VStack(spacing: 20) {
                 VStack(spacing: 10) {
@@ -158,10 +158,10 @@ struct PinyinStep: View {
                 .frame(maxWidth: .infinity)
                 .background(Color.miBlueSoft, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
 
-                Callout("No new alphabet to learn first: pinyin uses letters you know, plus tone marks like ǐ and ǎ.")
+                Callout(String(localized: "No new alphabet to learn first: pinyin uses letters you know, plus tone marks like ǐ and ǎ."))
             }
         } footer: {
-            PrimaryButton("Next") { flow.next() }
+            PrimaryButton(String(localized: "Next")) { flow.next() }
         }
     }
 
@@ -198,10 +198,10 @@ struct Tone: Identifiable {
     }
 
     static let all = [
-        Tone(id: 1, pinyin: "mā", hanzi: "妈", meaning: "mother", color: .miBlue),
-        Tone(id: 2, pinyin: "má", hanzi: "麻", meaning: "hemp", color: .miGreen),
-        Tone(id: 3, pinyin: "mǎ", hanzi: "马", meaning: "horse", color: .miYellowDark),
-        Tone(id: 4, pinyin: "mà", hanzi: "骂", meaning: "to scold", color: .miRed)
+        Tone(id: 1, pinyin: "mā", hanzi: "妈", meaning: String(localized: "mother"), color: .miBlue),
+        Tone(id: 2, pinyin: "má", hanzi: "麻", meaning: String(localized: "hemp"), color: .miGreen),
+        Tone(id: 3, pinyin: "mǎ", hanzi: "马", meaning: String(localized: "horse"), color: .miYellowDark),
+        Tone(id: 4, pinyin: "mà", hanzi: "骂", meaning: String(localized: "to scold"), color: .miRed)
     ]
 }
 
@@ -237,9 +237,9 @@ struct TonesStep: View {
 
     var body: some View {
         OnboardingPage(
-            eyebrow: "Chinese in 60 seconds · 2/4",
-            title: "4 tones, 4 meanings",
-            subtitle: "Same sound, different pitch."
+            eyebrow: String(localized: "Chinese in 60 seconds · 2/4"),
+            title: String(localized: "4 tones, 4 meanings"),
+            subtitle: String(localized: "Same sound, different pitch.")
         ) {
             VStack(spacing: 20) {
                 LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 12) {
@@ -247,10 +247,10 @@ struct TonesStep: View {
                         toneCard(tone)
                     }
                 }
-                Callout("Don’t worry: Micabo trains your ear one tone at a time.")
+                Callout(String(localized: "Don’t worry: Micabo trains your ear one tone at a time."))
             }
         } footer: {
-            PrimaryButton("Next") { flow.next() }
+            PrimaryButton(String(localized: "Next")) { flow.next() }
         }
         .onAppear { drawn = true }
     }
@@ -313,9 +313,9 @@ struct PicturesStep: View {
 
     var body: some View {
         OnboardingPage(
-            eyebrow: "Chinese in 60 seconds · 3/4",
-            title: "Characters started as pictures",
-            subtitle: "Which one means “person”?"
+            eyebrow: String(localized: "Chinese in 60 seconds · 3/4"),
+            title: String(localized: "Characters started as pictures"),
+            subtitle: String(localized: "Which one means “person”?")
         ) {
             VStack(spacing: 16) {
                 PersonPictograph()
@@ -343,7 +343,7 @@ struct PicturesStep: View {
                 }
             }
         } footer: {
-            PrimaryButton("Next") { flow.next() }
+            PrimaryButton(String(localized: "Next")) { flow.next() }
                 .disabled(!solved)
         }
     }
@@ -428,9 +428,9 @@ struct TraceStep: View {
 
     var body: some View {
         OnboardingPage(
-            eyebrow: "Chinese in 60 seconds · 4/4",
-            title: "Trace your first character",
-            subtitle: "人 rén · person · 2 strokes",
+            eyebrow: String(localized: "Chinese in 60 seconds · 4/4"),
+            title: String(localized: "Trace your first character"),
+            subtitle: String(localized: "人 rén · person · 2 strokes"),
             scrolls: false
         ) {
             VStack(spacing: 16) {
@@ -449,11 +449,11 @@ struct TraceStep: View {
                     }
 
                 HStack(spacing: 10) {
-                    pill("Show me", icon: "play.fill") {
+                    pill(String(localized: "Show me"), icon: "play.fill") {
                         demo += 1
                     }
                     if !strokes.isEmpty {
-                        pill("Clear", icon: "arrow.uturn.backward") {
+                        pill(String(localized: "Clear"), icon: "arrow.uturn.backward") {
                             strokes.removeAll()
                         }
                         .transition(.scale.combined(with: .opacity))
@@ -463,7 +463,7 @@ struct TraceStep: View {
             }
             .frame(maxWidth: .infinity)
         } footer: {
-            PrimaryButton("Done") {
+            PrimaryButton(String(localized: "Done")) {
                 Haptics.success()
                 flow.next()
             }

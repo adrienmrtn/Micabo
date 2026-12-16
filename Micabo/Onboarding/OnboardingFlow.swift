@@ -195,7 +195,7 @@ struct OnboardingHeader: View {
                 systemName: "chevron.left",
                 iconSize: 20,
                 foreground: dark ? .white : .miMuted,
-                label: "Back"
+                label: String(localized: "Back")
             ) {
                 flow.back()
             }
@@ -309,7 +309,7 @@ struct SignedOverlay: View {
                     .padding(.top, 12)
                     .appearUp(delay: 0.45)
                 Spacer()
-                PrimaryButton("Continue", kind: .whiteBlue) {
+                PrimaryButton(String(localized: "Continue"), kind: .whiteBlue) {
                     withAnimation(.easeInOut(duration: 0.3)) { flow.signed = false }
                     flow.next()
                 }

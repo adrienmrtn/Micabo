@@ -364,7 +364,7 @@ final class AppModel: ObservableObject {
     /// Name used in copy. Falls back to a neutral word when the user skipped the name step.
     var displayName: String {
         let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
-        return trimmed.isEmpty ? "friend" : trimmed
+        return trimmed.isEmpty ? String(localized: "friend") : trimmed
     }
 
     var initial: String {

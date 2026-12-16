@@ -85,9 +85,9 @@ struct WriteView: View {
                             .foregroundStyle(Color.miInk)
                         Spacer()
                         HStack(spacing: 10) {
-                            legend("Mastered", .miGreen)
-                            legend("Practising", .miYellow)
-                            legend("New", .miBlue)
+                            legend(String(localized: "Mastered"), .miGreen)
+                            legend(String(localized: "Practising"), .miYellow)
+                            legend(String(localized: "New"), .miBlue)
                         }
                     }
                     .padding(.top, 22)
@@ -128,7 +128,7 @@ struct WriteView: View {
             .frame(width: 96, height: 96)
 
             VStack(alignment: .leading, spacing: 2) {
-                Eyebrow(character.stage == .new ? "New character" : "Keep practising")
+                Eyebrow(character.stage == .new ? String(localized: "New character") : String(localized: "Keep practising"))
                 Text("\(character.pinyin) · \(character.meaning)")
                     .font(.mi(20, .black))
                     .foregroundStyle(Color.miInk)
@@ -236,15 +236,15 @@ struct WritePracticeView: View {
 
     private var tip: String {
         if misses >= 3 {
-            return "Tap “Show me” to watch the order, then try again. The orange stroke is the one to draw next."
+            return String(localized: "Tap “Show me” to watch the order, then try again. The orange stroke is the one to draw next.")
         }
-        return "Draw the strokes in order. Each one snaps into place when it is right."
+        return String(localized: "Draw the strokes in order. Each one snaps into place when it is right.")
     }
 
     var body: some View {
         VStack(spacing: 0) {
             HStack(spacing: 8) {
-                IconButton(systemName: "xmark", iconSize: 18, label: "Close") { dismiss() }
+                IconButton(systemName: "xmark", iconSize: 18, label: String(localized: "Close")) { dismiss() }
                 ProgressBar(value: Double(min(strokes.count, character.strokes)) / Double(max(character.strokes, 1)))
                 Text("\(min(strokes.count, character.strokes))/\(character.strokes)")
                     .font(.mi(13, .heavy))
@@ -259,7 +259,7 @@ struct WritePracticeView: View {
 
             HStack(alignment: .center) {
                 VStack(alignment: .leading, spacing: 4) {
-                    Eyebrow("Trace the strokes")
+                    Eyebrow(String(localized: "Trace the strokes"))
                     (Text(character.hanzi).font(.hanzi(26))
                         + Text(" \(character.pinyin) · \(character.meaning)").font(.mi(26, .black)))
                         .foregroundStyle(Color.miInk)
@@ -280,15 +280,15 @@ struct WritePracticeView: View {
                 .padding(.top, 16)
 
             HStack(spacing: 28) {
-                control("Show me", symbol: "play.fill", fill: .miBlueSoft, ink: .miBlue) {
+                control(String(localized: "Show me"), symbol: "play.fill", fill: .miBlueSoft, ink: .miBlue) {
                     demo += 1
                 }
-                control("Undo", symbol: "arrow.uturn.backward", fill: .miFill, ink: .miInk2) {
+                control(String(localized: "Undo"), symbol: "arrow.uturn.backward", fill: .miFill, ink: .miInk2) {
                     if !strokes.isEmpty { strokes.removeLast() }
                 }
                 .disabled(strokes.isEmpty)
                 .opacity(strokes.isEmpty ? 0.5 : 1)
-                control(showGuide ? "Hide guide" : "Show guide", symbol: showGuide ? "eye.slash" : "eye", fill: .miFill, ink: .miInk2) {
+                control(showGuide ? String(localized: "Hide guide") : String(localized: "Show guide"), symbol: showGuide ? "eye.slash" : "eye", fill: .miFill, ink: .miInk2) {
                     showGuide.toggle()
                 }
             }
@@ -306,7 +306,7 @@ struct WritePracticeView: View {
 
             Spacer(minLength: 8)
 
-            PrimaryButton(finished ? "Done" : "Finish later", kind: finished ? .blue : .muted) {
+            PrimaryButton(finished ? String(localized: "Done") : String(localized: "Finish later"), kind: finished ? .blue : .muted) {
                 if finished { Haptics.success() }
                 dismiss()
             }

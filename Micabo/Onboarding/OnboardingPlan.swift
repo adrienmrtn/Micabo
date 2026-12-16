@@ -10,10 +10,10 @@ struct BuildingStep: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private let steps = [
-        "Reading your answers",
-        "Choosing your first chapter",
-        "Scheduling smart reviews",
-        "Setting your daily rhythm"
+        String(localized: "Reading your answers"),
+        String(localized: "Choosing your first chapter"),
+        String(localized: "Scheduling smart reviews"),
+        String(localized: "Setting your daily rhythm")
     ]
 
     var body: some View {
@@ -71,7 +71,7 @@ struct BuildingStep: View {
 
             ZStack {
                 if percent >= 100 {
-                    PrimaryButton("See my plan") { flow.flyToPlan(reduceMotion: reduceMotion) }
+                    PrimaryButton(String(localized: "See my plan")) { flow.flyToPlan(reduceMotion: reduceMotion) }
                         .transition(.opacity.combined(with: .offset(y: 16)))
                 } else {
                     Text("Almost there…")
@@ -116,29 +116,29 @@ struct PlanStep: View {
 
     private var focus: (title: String, detail: String) {
         switch flow.priority ?? 1 {
-        case 0: return ("Speaking", "Tones in every lesson")
-        case 2: return ("Listening", "Real audio every lesson")
-        default: return ("Writing", "Tracing every lesson")
+        case 0: return (String(localized: "Speaking"), String(localized: "Tones in every lesson"))
+        case 2: return (String(localized: "Listening"), String(localized: "Real audio every lesson"))
+        default: return (String(localized: "Writing"), String(localized: "Tracing every lesson"))
         }
     }
 
     private var lessons: String {
         switch model.dailyMinutes {
-        case 5: return "1 short lesson"
-        case 15: return "2 lessons + reviews"
-        case 20: return "3 lessons + reviews"
-        default: return "1 lesson + reviews"
+        case 5: return String(localized: "1 short lesson")
+        case 15: return String(localized: "2 lessons + reviews")
+        case 20: return String(localized: "3 lessons + reviews")
+        default: return String(localized: "1 lesson + reviews")
         }
     }
 
     var body: some View {
-        OnboardingPage(title: "\(model.displayName), your plan is ready", onBlue: true) {
+        OnboardingPage(title: String(localized: "\(model.displayName), your plan is ready"), onBlue: true) {
             VStack(alignment: .leading, spacing: 22) {
                 planCard
                     .appearUp(delay: 0.1)
 
                 VStack(alignment: .leading, spacing: 10) {
-                    Eyebrow("Already learned", color: .white)
+                    Eyebrow(String(localized: "Already learned"), color: .white)
                     HStack(spacing: 10) {
                         ForEach(Array(["人", "大", "口"].enumerated()), id: \.offset) { index, character in
                             HanziTile(character: character, background: .white, foreground: .miBlue)
@@ -148,7 +148,7 @@ struct PlanStep: View {
                 }
             }
         } footer: {
-            PrimaryButton("See my first 30 days", kind: .whiteBlue) { flow.next() }
+            PrimaryButton(String(localized: "See my first 30 days"), kind: .whiteBlue) { flow.next() }
         }
     }
 
@@ -186,10 +186,10 @@ struct PlanStep: View {
             .background(Color.miBlueSoft)
 
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], alignment: .leading, spacing: 16) {
-                fact("Daily", "\(model.dailyMinutes) min", lessons)
-                fact("Focus", focus.title, focus.detail)
-                fact("Reviews", "Smart", "Before you forget")
-                fact("Start", "Chapter 1", "Greetings")
+                fact(String(localized: "Daily"), String(localized: "\(model.dailyMinutes) min"), lessons)
+                fact(String(localized: "Focus"), focus.title, focus.detail)
+                fact(String(localized: "Reviews"), String(localized: "Smart"), String(localized: "Before you forget"))
+                fact(String(localized: "Start"), String(localized: "Chapter 1"), String(localized: "Greetings"))
             }
             .padding(18)
             .background(Color.white)
@@ -236,15 +236,15 @@ struct JourneyStep: View {
 
     private var weeks: [Week] {
         [
-            Week(id: 0, label: "Week 1 · Now", title: "Hello & pinyin", phrase: "“你好，我叫 \(model.displayName)。”", tint: .miBlue, fill: .miBlueTint, symbol: "bubble.left.fill"),
-            Week(id: 1, label: "Week 2", title: "Numbers & food", phrase: "“我要一碗面。”", tint: Color(hex: 0x8A6100), fill: .miYellowSoft, symbol: nil),
-            Week(id: 2, label: "Week 3", title: "At the market", phrase: "“这个多少钱？”", tint: .miGreenDark, fill: .miGreenSoft, symbol: "bag.fill"),
-            Week(id: 3, label: "Week 4", title: "First dialogue", phrase: "“我在学中文。”", tint: Color(hex: 0xC0392B), fill: .miRedSoft, symbol: "bubble.left.and.bubble.right.fill")
+            Week(id: 0, label: String(localized: "Week 1 · Now"), title: String(localized: "Hello & pinyin"), phrase: "“你好，我叫 \(model.displayName)。”", tint: .miBlue, fill: .miBlueTint, symbol: "bubble.left.fill"),
+            Week(id: 1, label: String(localized: "Week 2"), title: String(localized: "Numbers & food"), phrase: "“我要一碗面。”", tint: Color(hex: 0x8A6100), fill: .miYellowSoft, symbol: nil),
+            Week(id: 2, label: String(localized: "Week 3"), title: String(localized: "At the market"), phrase: "“这个多少钱？”", tint: .miGreenDark, fill: .miGreenSoft, symbol: "bag.fill"),
+            Week(id: 3, label: String(localized: "Week 4"), title: String(localized: "First dialogue"), phrase: "“我在学中文。”", tint: Color(hex: 0xC0392B), fill: .miRedSoft, symbol: "bubble.left.and.bubble.right.fill")
         ]
     }
 
     var body: some View {
-        OnboardingPage(title: "Your journey to day 30") {
+        OnboardingPage(title: String(localized: "Your journey to day 30")) {
             VStack(spacing: 14) {
                 VStack(spacing: 0) {
                     ForEach(weeks) { week in
@@ -269,7 +269,7 @@ struct JourneyStep: View {
             }
             .padding(.top, -8)
         } footer: {
-            PrimaryButton("I’m in") { flow.next() }
+            PrimaryButton(String(localized: "I’m in")) { flow.next() }
         }
         .onAppear { drawn = true }
     }
@@ -352,13 +352,13 @@ struct CommitStep: View {
     @State private var holding = false
 
     private let promises = [
-        "I’ll show up, even on busy days",
-        "I’ll let Micabo remind me once a day",
-        "I’ll be kind to myself when I make mistakes"
+        String(localized: "I’ll show up, even on busy days"),
+        String(localized: "I’ll let Micabo remind me once a day"),
+        String(localized: "I’ll be kind to myself when I make mistakes")
     ]
 
     var body: some View {
-        OnboardingPage(title: "Make it official") {
+        OnboardingPage(title: String(localized: "Make it official")) {
             VStack(spacing: 22) {
                 contract
                 holdButton
@@ -476,9 +476,9 @@ struct ReminderStep: View {
     @State private var requesting = false
 
     private let presets: [(symbol: String, title: String, hour: Int, minute: Int)] = [
-        ("sun.max", "Morning", 8, 0),
-        ("clock", "Lunch", 12, 30),
-        ("moon", "Evening", 19, 0)
+        ("sun.max", String(localized: "Morning"), 8, 0),
+        ("clock", String(localized: "Lunch"), 12, 30),
+        ("moon", String(localized: "Evening"), 19, 0)
     ]
 
     private var timeLabel: String {
@@ -487,8 +487,8 @@ struct ReminderStep: View {
 
     var body: some View {
         OnboardingPage(
-            title: "When should we remind you?",
-            subtitle: "One gentle nudge a day. That’s it."
+            title: String(localized: "When should we remind you?"),
+            subtitle: String(localized: "One gentle nudge a day. That’s it.")
         ) {
             VStack(spacing: 10) {
                 ForEach(presets.indices, id: \.self) { index in
@@ -505,7 +505,7 @@ struct ReminderStep: View {
                 }
                 OptionRow(
                     icon: .symbol("plus"),
-                    title: "Pick a time",
+                    title: String(localized: "Pick a time"),
                     selected: flow.reminderChoice == 3
                 ) {
                     flow.reminderChoice = 3
@@ -524,11 +524,11 @@ struct ReminderStep: View {
             }
             .animation(.miSmooth, value: flow.reminderChoice)
         } footer: {
-            PrimaryButton("Allow reminders") {
+            PrimaryButton(String(localized: "Allow reminders")) {
                 Task { await allow() }
             }
             .disabled(requesting)
-            LinkButton("Not now") { flow.next() }
+            LinkButton(String(localized: "Not now")) { flow.next() }
         }
     }
 
@@ -585,7 +585,7 @@ enum Reminders {
 
         let content = UNMutableNotificationContent()
         content.title = "Micabo"
-        content.body = "\(name), \(minutes) minutes to keep your streak going?"
+        content.body = String(localized: "\(name), \(minutes) minutes to keep your streak going?")
         content.sound = .default
 
         let components = Calendar.current.dateComponents([.hour, .minute], from: time)
@@ -608,8 +608,8 @@ struct AccountStep: View {
 
     var body: some View {
         OnboardingPage(
-            title: "Save your progress",
-            subtitle: "Keep your plan and your streak on every device."
+            title: String(localized: "Save your progress"),
+            subtitle: String(localized: "Keep your plan and your streak on every device.")
         ) {
             VStack(spacing: 12) {
                 if let user = auth.user {
@@ -627,7 +627,7 @@ struct AccountStep: View {
                     }
                     .padding(14)
                     .background(Color.miGreenSoft, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
-                    PrimaryButton("Continue") { flow.next() }
+                    PrimaryButton(String(localized: "Continue")) { flow.next() }
                 } else {
                     SignInPanel()
                 }
@@ -641,7 +641,7 @@ struct AccountStep: View {
             }
         } footer: {
             if auth.user == nil {
-                LinkButton("Maybe later") { flow.next() }
+                LinkButton(String(localized: "Maybe later")) { flow.next() }
             }
         }
         .onChange(of: auth.session?.user.id) { old, signedIn in

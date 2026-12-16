@@ -34,11 +34,11 @@ struct ReviewView: View {
     }
 
     private var emptyMessage: String {
-        if learned.isEmpty { return "Finish your first lesson and its words will appear here." }
+        if learned.isEmpty { return String(localized: "Finish your first lesson and its words will appear here.") }
         switch filter {
         case .all: return ""
-        case .weak: return "No weak words right now."
-        case .saved: return "Tap the bookmark on a word to save it."
+        case .weak: return String(localized: "No weak words right now.")
+        case .saved: return String(localized: "Tap the bookmark on a word to save it.")
         }
     }
 
@@ -50,9 +50,9 @@ struct ReviewView: View {
                         .appearUp(delay: 0.05)
 
                     HStack(spacing: 10) {
-                        strengthTile(count: count(1...1), label: "Weak", fill: .miRedSoft, ink: .miRedDeep)
-                        strengthTile(count: count(2...3), label: "Getting there", fill: .miYellowSoft, ink: .miYellowInk)
-                        strengthTile(count: count(4...4), label: "Strong", fill: .miGreenSoft, ink: .miGreenDeep)
+                        strengthTile(count: count(1...1), label: String(localized: "Weak"), fill: .miRedSoft, ink: .miRedDeep)
+                        strengthTile(count: count(2...3), label: String(localized: "Getting there"), fill: .miYellowSoft, ink: .miYellowInk)
+                        strengthTile(count: count(4...4), label: String(localized: "Strong"), fill: .miGreenSoft, ink: .miGreenDeep)
                     }
                     .padding(.top, 14)
                     .appearUp(delay: 0.12)
@@ -101,16 +101,16 @@ struct ReviewView: View {
     private var due: [Word] { model.dueItems }
 
     private var dueTitle: String {
-        if learned.isEmpty { return "Nothing yet" }
-        if due.isEmpty { return "All caught up" }
-        return due.count == 1 ? "1 item" : "\(due.count) items"
+        if learned.isEmpty { return String(localized: "Nothing yet") }
+        if due.isEmpty { return String(localized: "All caught up") }
+        return due.count == 1 ? String(localized: "1 item") : String(localized: "\(due.count) items")
     }
 
     private var dueDetail: String {
-        if learned.isEmpty { return "Finish a lesson first" }
-        if due.isEmpty { return "Come back tomorrow, or practise now" }
+        if learned.isEmpty { return String(localized: "Finish a lesson first") }
+        if due.isEmpty { return String(localized: "Come back tomorrow, or practise now") }
         let minutes = max(1, Int((Double(min(due.count, 12)) * 20 / 60).rounded()))
-        return "About \(minutes) min"
+        return String(localized: "About \(minutes) min")
     }
 
     private var dueCard: some View {
@@ -192,7 +192,7 @@ struct ReviewView: View {
             Haptics.selection()
             withAnimation(.miSnappy) { filter = value }
         } label: {
-            Text(value.rawValue)
+            Text(LocalizedStringKey(value.rawValue))
                 .font(.mi(13, .heavy))
                 .foregroundStyle(selected ? Color.white : Color.miInk)
                 .padding(.horizontal, 14)

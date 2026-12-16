@@ -71,8 +71,8 @@ struct NameStep: View {
 
     var body: some View {
         OnboardingPage(
-            title: "What should we call you?",
-            subtitle: "We’ll use it to personalise your plan."
+            title: String(localized: "What should we call you?"),
+            subtitle: String(localized: "We’ll use it to personalise your plan.")
         ) {
             VStack(alignment: .leading, spacing: 8) {
                 Text("First name")
@@ -97,7 +97,7 @@ struct NameStep: View {
                     .animation(.easeOut(duration: 0.2), value: focused)
             }
         } footer: {
-            PrimaryButton("Continue", action: advance)
+            PrimaryButton(String(localized: "Continue"), action: advance)
                 .disabled(!isValid)
         }
         .onAppear {
@@ -119,22 +119,22 @@ struct ReasonsStep: View {
     @EnvironmentObject private var flow: OnboardingState
 
     private let choices = [
-        Choice(icon: .symbol("paperplane"), title: "Travel"),
-        Choice(icon: .symbol("briefcase"), title: "Work"),
-        Choice(icon: .symbol("person.2"), title: "Family & friends"),
-        Choice(icon: .symbol("music.note"), title: "Culture", subtitle: "Food, films, music"),
-        Choice(icon: .symbol("doc.badge.plus"), title: "HSK exam"),
-        Choice(icon: .symbol("sparkle"), title: "Just curious")
+        Choice(icon: .symbol("paperplane"), title: String(localized: "Travel")),
+        Choice(icon: .symbol("briefcase"), title: String(localized: "Work")),
+        Choice(icon: .symbol("person.2"), title: String(localized: "Family & friends")),
+        Choice(icon: .symbol("music.note"), title: String(localized: "Culture"), subtitle: String(localized: "Food, films, music")),
+        Choice(icon: .symbol("doc.badge.plus"), title: String(localized: "HSK exam")),
+        Choice(icon: .symbol("sparkle"), title: String(localized: "Just curious"))
     ]
 
     var body: some View {
         OnboardingPage(
-            title: "Why are you learning Chinese, \(model.displayName)?",
-            subtitle: "Pick as many as you like."
+            title: String(localized: "Why are you learning Chinese, \(model.displayName)?"),
+            subtitle: String(localized: "Pick as many as you like.")
         ) {
             MultiChoiceList(choices: choices, selection: $flow.reasons)
         } footer: {
-            PrimaryButton("Continue") { flow.next() }
+            PrimaryButton(String(localized: "Continue")) { flow.next() }
                 .disabled(flow.reasons.isEmpty)
         }
     }
@@ -147,13 +147,13 @@ struct LanguagesStep: View {
     @EnvironmentObject private var flow: OnboardingState
 
     private let options: [(number: String, label: String)] = [
-        ("1", "Just one"), ("2", "Two"), ("3", "Three"), ("4+", "Four or more")
+        ("1", String(localized: "Just one")), ("2", String(localized: "Two")), ("3", String(localized: "Three")), ("4+", String(localized: "Four or more"))
     ]
 
     var body: some View {
         OnboardingPage(
-            title: "How many languages do you speak?",
-            subtitle: "Including your first language."
+            title: String(localized: "How many languages do you speak?"),
+            subtitle: String(localized: "Including your first language.")
         ) {
             VStack(spacing: 20) {
                 LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 12) {
@@ -163,14 +163,14 @@ struct LanguagesStep: View {
                 }
                 if let selected = flow.languages {
                     Callout(selected == 0
-                        ? "Great, \(model.displayName). Chinese will be your first new language, and we’ll go step by step."
-                        : "Nice, \(model.displayName). You already know what it takes to learn a new language.")
+                        ? String(localized: "Great, \(model.displayName). Chinese will be your first new language, and we’ll go step by step.")
+                        : String(localized: "Nice, \(model.displayName). You already know what it takes to learn a new language."))
                         .transition(.opacity.combined(with: .offset(y: 10)))
                 }
             }
             .animation(.miSmooth, value: flow.languages)
         } footer: {
-            PrimaryButton("Continue") { flow.next() }
+            PrimaryButton(String(localized: "Continue")) { flow.next() }
                 .disabled(flow.languages == nil)
         }
     }
@@ -209,16 +209,16 @@ struct TriedStep: View {
     @EnvironmentObject private var flow: OnboardingState
 
     private let choices = [
-        Choice(icon: .symbol("pause.fill"), title: "Yes, but I stopped"),
-        Choice(icon: .symbol("checkmark.circle"), title: "Yes, and I speak it now"),
-        Choice(icon: .symbol("leaf"), title: "No, Chinese is my first")
+        Choice(icon: .symbol("pause.fill"), title: String(localized: "Yes, but I stopped")),
+        Choice(icon: .symbol("checkmark.circle"), title: String(localized: "Yes, and I speak it now")),
+        Choice(icon: .symbol("leaf"), title: String(localized: "No, Chinese is my first"))
     ]
 
     var body: some View {
-        OnboardingPage(title: "Have you tried learning a language before?") {
+        OnboardingPage(title: String(localized: "Have you tried learning a language before?")) {
             SingleChoiceList(choices: choices, selection: $flow.tried)
         } footer: {
-            PrimaryButton("Continue") { flow.next() }
+            PrimaryButton(String(localized: "Continue")) { flow.next() }
                 .disabled(flow.tried == nil)
         }
     }
@@ -230,27 +230,27 @@ struct BlockersStep: View {
     @EnvironmentObject private var flow: OnboardingState
 
     private let choices = [
-        Choice(icon: .symbol("clock"), title: "No time"),
-        Choice(icon: .symbol("arrow.clockwise"), title: "I forgot everything"),
-        Choice(icon: .symbol("mountain.2"), title: "It felt too hard"),
-        Choice(icon: .symbol("moon"), title: "I got bored")
+        Choice(icon: .symbol("clock"), title: String(localized: "No time")),
+        Choice(icon: .symbol("arrow.clockwise"), title: String(localized: "I forgot everything")),
+        Choice(icon: .symbol("mountain.2"), title: String(localized: "It felt too hard")),
+        Choice(icon: .symbol("moon"), title: String(localized: "I got bored"))
     ]
 
     var body: some View {
         OnboardingPage(
-            title: "What got in the way?",
-            subtitle: "Be honest. We’ll plan around it."
+            title: String(localized: "What got in the way?"),
+            subtitle: String(localized: "Be honest. We’ll plan around it.")
         ) {
             VStack(spacing: 20) {
                 MultiChoiceList(choices: choices, selection: $flow.blockers)
                 if !flow.blockers.isEmpty {
-                    Callout("That’s normal. Micabo brings words back right before you forget them.")
+                    Callout(String(localized: "That’s normal. Micabo brings words back right before you forget them."))
                         .transition(.opacity.combined(with: .offset(y: 10)))
                 }
             }
             .animation(.miSmooth, value: flow.blockers.isEmpty)
         } footer: {
-            PrimaryButton("Continue") { flow.next() }
+            PrimaryButton(String(localized: "Continue")) { flow.next() }
                 .disabled(flow.blockers.isEmpty)
         }
     }
@@ -262,17 +262,17 @@ struct LevelStep: View {
     @EnvironmentObject private var flow: OnboardingState
 
     private let choices = [
-        Choice(icon: .level(1), title: "Brand new", subtitle: "Starting from zero"),
-        Choice(icon: .level(2), title: "I know a few words", subtitle: "nǐ hǎo, xièxie…"),
-        Choice(icon: .level(3), title: "I can have simple chats"),
-        Choice(icon: .level(4), title: "HSK 2 or above", subtitle: "We’ll suggest a quick placement test")
+        Choice(icon: .level(1), title: String(localized: "Brand new"), subtitle: String(localized: "Starting from zero")),
+        Choice(icon: .level(2), title: String(localized: "I know a few words"), subtitle: "nǐ hǎo, xièxie…"),
+        Choice(icon: .level(3), title: String(localized: "I can have simple chats")),
+        Choice(icon: .level(4), title: String(localized: "HSK 2 or above"), subtitle: String(localized: "We’ll suggest a quick placement test"))
     ]
 
     var body: some View {
-        OnboardingPage(title: "How much Chinese do you know?") {
+        OnboardingPage(title: String(localized: "How much Chinese do you know?")) {
             SingleChoiceList(choices: choices, selection: $flow.level)
         } footer: {
-            PrimaryButton("Continue") { flow.next() }
+            PrimaryButton(String(localized: "Continue")) { flow.next() }
                 .disabled(flow.level == nil)
         }
     }
@@ -284,21 +284,21 @@ struct PriorityStep: View {
     @EnvironmentObject private var flow: OnboardingState
 
     private let choices = [
-        Choice(icon: .symbol("mic"), title: "Speaking", subtitle: "Pronunciation and tones"),
-        Choice(icon: .symbol("pencil"), title: "Reading & writing", subtitle: "Recognise and trace characters"),
-        Choice(icon: .symbol("headphones"), title: "Understanding", subtitle: "Follow real conversations")
+        Choice(icon: .symbol("mic"), title: String(localized: "Speaking"), subtitle: String(localized: "Pronunciation and tones")),
+        Choice(icon: .symbol("pencil"), title: String(localized: "Reading & writing"), subtitle: String(localized: "Recognise and trace characters")),
+        Choice(icon: .symbol("headphones"), title: String(localized: "Understanding"), subtitle: String(localized: "Follow real conversations"))
     ]
 
     private let reactions = [
-        "Great choice. Every lesson will have you say the words out loud, tone by tone.",
-        "Great choice. Writing helps characters stick, so every lesson will include tracing.",
-        "Great choice. Every lesson will start with real, natural audio."
+        String(localized: "Great choice. Every lesson will have you say the words out loud, tone by tone."),
+        String(localized: "Great choice. Writing helps characters stick, so every lesson will include tracing."),
+        String(localized: "Great choice. Every lesson will start with real, natural audio.")
     ]
 
     var body: some View {
         OnboardingPage(
-            title: "What matters most to you?",
-            subtitle: "We’ll shape your lessons around it."
+            title: String(localized: "What matters most to you?"),
+            subtitle: String(localized: "We’ll shape your lessons around it.")
         ) {
             VStack(spacing: 20) {
                 SingleChoiceList(choices: choices, selection: $flow.priority)
@@ -310,7 +310,7 @@ struct PriorityStep: View {
             }
             .animation(.miSmooth, value: flow.priority)
         } footer: {
-            PrimaryButton("Continue") { flow.next() }
+            PrimaryButton(String(localized: "Continue")) { flow.next() }
                 .disabled(flow.priority == nil)
         }
     }
@@ -323,23 +323,23 @@ struct PaceStep: View {
     @EnvironmentObject private var flow: OnboardingState
 
     private let paces: [(minutes: Int, title: String, detail: String, badge: String?)] = [
-        (5, "Casual", "1 short lesson", nil),
-        (10, "Regular", "1 lesson + reviews", "Best start"),
-        (15, "Serious", "2 lessons + reviews", nil),
-        (20, "Intense", "3 lessons + reviews", nil)
+        (5, String(localized: "Casual"), String(localized: "1 short lesson"), nil),
+        (10, String(localized: "Regular"), String(localized: "1 lesson + reviews"), String(localized: "Best start")),
+        (15, String(localized: "Serious"), String(localized: "2 lessons + reviews"), nil),
+        (20, String(localized: "Intense"), String(localized: "3 lessons + reviews"), nil)
     ]
 
     var body: some View {
         OnboardingPage(
-            title: "How much time per day?",
-            subtitle: "You can change this anytime."
+            title: String(localized: "How much time per day?"),
+            subtitle: String(localized: "You can change this anytime.")
         ) {
             VStack(spacing: 10) {
                 ForEach(paces.indices, id: \.self) { index in
                     let pace = paces[index]
                     OptionRow(
                         icon: .text("\(pace.minutes)"),
-                        title: "\(pace.title) · \(pace.minutes) min",
+                        title: String(localized: "\(pace.title) · \(pace.minutes) min"),
                         subtitle: pace.detail,
                         badge: pace.badge,
                         selected: model.dailyMinutes == pace.minutes
@@ -349,7 +349,7 @@ struct PaceStep: View {
                 }
             }
         } footer: {
-            PrimaryButton("Continue") { flow.next() }
+            PrimaryButton(String(localized: "Continue")) { flow.next() }
         }
     }
 }
