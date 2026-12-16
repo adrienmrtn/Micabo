@@ -1,0 +1,262 @@
+{
+  "id": "c32",
+  "number": 32,
+  "title": "Tout ensemble",
+  "hanzi": "第三十二章",
+  "lessons": [
+    {
+      "id": "all-l01",
+      "kind": "phrases",
+      "title": "À propos de moi",
+      "trace": "京",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我叫 Mika，我住在北京。",
+          "pinyin": "Wǒ jiào Mika, wǒ zhù zài Běijīng.",
+          "meaning": "Je m’appelle Mika et j’habite à Pékin.",
+          "tokens": [
+            "我",
+            "叫",
+            "Mika",
+            "我",
+            "住",
+            "在",
+            "北京"
+          ],
+          "literal": "je · m’appelle · Mika · je · habite · à · Pékin"
+        },
+        {
+          "hanzi": "我会说一点儿汉语。",
+          "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+          "meaning": "Je sais parler un peu chinois.",
+          "tokens": [
+            "我",
+            "会",
+            "说",
+            "一点儿",
+            "汉语"
+          ],
+          "literal": "je · sais · parler · un peu · chinois"
+        },
+        {
+          "hanzi": "我有很多朋友。",
+          "pinyin": "Wǒ yǒu hěn duō péngyou.",
+          "meaning": "J’ai beaucoup d’amis.",
+          "tokens": [
+            "我",
+            "有",
+            "很",
+            "多",
+            "朋友"
+          ],
+          "literal": "je · ai · très · nombreux · ami"
+        }
+      ]
+    },
+    {
+      "id": "all-l02",
+      "kind": "phrases",
+      "title": "Ma journée",
+      "trace": "饭",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "上午我学习汉语。",
+          "pinyin": "Shàngwǔ wǒ xuéxí Hànyǔ.",
+          "meaning": "Le matin, j’étudie le chinois.",
+          "tokens": [
+            "上午",
+            "我",
+            "学习",
+            "汉语"
+          ],
+          "literal": "matin · je · étudie · chinois"
+        },
+        {
+          "hanzi": "中午我在饭店吃饭。",
+          "pinyin": "Zhōngwǔ wǒ zài fàndiàn chī fàn.",
+          "meaning": "À midi, je mange au restaurant.",
+          "tokens": [
+            "中午",
+            "我",
+            "在",
+            "饭店",
+            "吃饭"
+          ],
+          "literal": "midi · je · à · restaurant · mange"
+        },
+        {
+          "hanzi": "下午我回家看电视。",
+          "pinyin": "Xiàwǔ wǒ huí jiā kàn diànshì.",
+          "meaning": "L’après-midi, je rentre à la maison et je regarde la télévision.",
+          "tokens": [
+            "下午",
+            "我",
+            "回",
+            "家",
+            "看",
+            "电视"
+          ],
+          "literal": "après-midi · je · rentre · maison · regarde · télévision"
+        }
+      ]
+    },
+    {
+      "id": "all-l03",
+      "kind": "phrases",
+      "title": "Mes amis",
+      "trace": "识",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我认识很多中国朋友。",
+          "pinyin": "Wǒ rènshi hěn duō Zhōngguó péngyou.",
+          "meaning": "Je connais beaucoup d’amis chinois.",
+          "tokens": [
+            "我",
+            "认识",
+            "很",
+            "多",
+            "中国",
+            "朋友"
+          ],
+          "literal": "je · connais · très · nombreux · Chine · ami"
+        },
+        {
+          "hanzi": "我的同学都很好。",
+          "pinyin": "Wǒ de tóngxué dōu hěn hǎo.",
+          "meaning": "Mes camarades de classe sont tous sympas.",
+          "tokens": [
+            "我的",
+            "同学",
+            "都",
+            "很",
+            "好"
+          ],
+          "literal": "mes · camarade de classe · tous · très · bien"
+        },
+        {
+          "hanzi": "我们都爱吃水果。",
+          "pinyin": "Wǒmen dōu ài chī shuǐguǒ.",
+          "meaning": "Nous adorons tous manger des fruits.",
+          "tokens": [
+            "我们",
+            "都",
+            "爱",
+            "吃",
+            "水果"
+          ],
+          "literal": "nous · tous · adorons · manger · fruit"
+        }
+      ]
+    },
+    {
+      "id": "all-l04",
+      "kind": "phrases",
+      "title": "À bientôt !",
+      "trace": "再",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "认识你们我很高兴。",
+          "pinyin": "Rènshi nǐmen wǒ hěn gāoxìng.",
+          "meaning": "Ça me fait plaisir de vous connaître tous.",
+          "tokens": [
+            "认识",
+            "你们",
+            "我",
+            "很",
+            "高兴"
+          ],
+          "literal": "connaître · vous tous · je · très · content"
+        },
+        {
+          "hanzi": "明年我们在北京见！",
+          "pinyin": "Míngnián wǒmen zài Běijīng jiàn!",
+          "meaning": "On se voit à Pékin l’année prochaine !",
+          "tokens": [
+            "明年",
+            "我们",
+            "在",
+            "北京",
+            "见"
+          ],
+          "literal": "l’année prochaine · nous · à · Pékin · se voir"
+        },
+        {
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!",
+          "meaning": "Au revoir !",
+          "tokens": [
+            "再见"
+          ]
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Au revoir, et à bientôt",
+    "lines": [
+      {
+        "hanzi": "我叫 Mika，我住在北京。",
+        "pinyin": "Wǒ jiào Mika, wǒ zhù zài Běijīng.",
+        "meaning": "Je m’appelle Mika et j’habite à Pékin.",
+        "art": "mika:happy"
+      },
+      {
+        "hanzi": "你学了很多汉字。",
+        "pinyin": "Nǐ xué le hěn duō Hànzì.",
+        "meaning": "Tu as appris beaucoup de caractères.",
+        "art": "mika:bravo"
+      },
+      {
+        "hanzi": "你会说汉语了！",
+        "pinyin": "Nǐ huì shuō Hànyǔ le!",
+        "meaning": "Maintenant, tu sais parler chinois !",
+        "art": "mika:wink"
+      },
+      {
+        "hanzi": "认识你我很高兴。",
+        "pinyin": "Rènshi nǐ wǒ hěn gāoxìng.",
+        "meaning": "Ça me fait plaisir de te connaître.",
+        "art": "mika:happy"
+      },
+      {
+        "hanzi": "明年我们在北京见。再见！",
+        "pinyin": "Míngnián wǒmen zài Běijīng jiàn. Zàijiàn!",
+        "meaning": "On se voit à Pékin l’année prochaine. Au revoir !",
+        "art": "image:CityBeijing"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Où habite Mika ?",
+        "options": [
+          "À Pékin",
+          "En France",
+          "À l’école"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Quand est-ce que vous vous reverrez ?",
+        "options": [
+          "Demain",
+          "L’année prochaine",
+          "L’année dernière"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "Tu as terminé le HSK 1",
+    "glyph": "汉",
+    "pinyin": "Hàn · chinois",
+    "body": [
+      "HSK est l’abréviation de 汉语水平考试 (Hànyǔ Shuǐpíng Kǎoshì), l’examen officiel de chinois. Le niveau 1 compte 150 mots, et tu les as maintenant tous rencontrés.",
+      "Tu sais te présenter, commander à manger, demander ton chemin, parler de ta famille et de ta journée. Le HSK 2 ajoute 150 mots de plus et des phrases plus longues."
+    ]
+  }
+}

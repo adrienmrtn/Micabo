@@ -1,0 +1,278 @@
+{
+  "id": "c01",
+  "number": 1,
+  "title": "Premiers caractères",
+  "hanzi": "第一章",
+  "lessons": [
+    {
+      "id": "chars-l01",
+      "kind": "characters",
+      "title": "Les gens",
+      "trace": "人",
+      "words": [
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "meaning": "personne",
+          "tone": 2,
+          "art": "image:CharPerson",
+          "hint": "C’est une personne qui marche, vue de profil : deux jambes."
+        },
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "meaning": "bouche",
+          "tone": 3,
+          "art": "image:CharMouth",
+          "hint": "C’est une bouche ouverte."
+        },
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaning": "grand",
+          "tone": 4,
+          "art": "image:CharBig",
+          "hint": "Une personne qui écarte grand les bras : grand comme ça !"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "大人",
+          "pinyin": "dàren",
+          "meaning": "adulte",
+          "tokens": [
+            "大",
+            "人"
+          ],
+          "literal": "grand + personne"
+        },
+        {
+          "hanzi": "人口",
+          "pinyin": "rénkǒu",
+          "meaning": "population",
+          "tokens": [
+            "人",
+            "口"
+          ],
+          "literal": "personne + bouche"
+        }
+      ]
+    },
+    {
+      "id": "chars-l02",
+      "kind": "characters",
+      "title": "Ciel et terre",
+      "trace": "山",
+      "words": [
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "meaning": "soleil",
+          "tone": 4,
+          "art": "image:CharSun",
+          "hint": "C’était un cercle avec un point : le soleil. Avec le temps, il est devenu un rectangle."
+        },
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "meaning": "lune",
+          "tone": 4,
+          "art": "image:CharMoon",
+          "hint": "C’est un croissant de lune."
+        },
+        {
+          "hanzi": "山",
+          "pinyin": "shān",
+          "meaning": "montagne",
+          "tone": 1,
+          "art": "image:CharMountain",
+          "hint": "Trois sommets, le plus haut au milieu."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "大山",
+          "pinyin": "dà shān",
+          "meaning": "grande montagne",
+          "tokens": [
+            "大",
+            "山"
+          ],
+          "literal": "grand + montagne"
+        }
+      ]
+    },
+    {
+      "id": "chars-l03",
+      "kind": "characters",
+      "title": "La nature",
+      "trace": "木",
+      "words": [
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "meaning": "eau",
+          "tone": 3,
+          "art": "image:CharWater",
+          "hint": "Un ruisseau au milieu, avec des éclaboussures de chaque côté."
+        },
+        {
+          "hanzi": "火",
+          "pinyin": "huǒ",
+          "meaning": "feu",
+          "tone": 3,
+          "art": "image:CharFire",
+          "hint": "Une flamme avec une étincelle de chaque côté."
+        },
+        {
+          "hanzi": "木",
+          "pinyin": "mù",
+          "meaning": "arbre, bois",
+          "tone": 4,
+          "art": "image:CharTree",
+          "hint": "Un tronc, des branches en haut, des racines en bas."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "火山",
+          "pinyin": "huǒshān",
+          "meaning": "volcan",
+          "tokens": [
+            "火",
+            "山"
+          ],
+          "literal": "feu + montagne"
+        },
+        {
+          "hanzi": "山水",
+          "pinyin": "shānshuǐ",
+          "meaning": "paysage",
+          "tokens": [
+            "山",
+            "水"
+          ],
+          "literal": "montagne + eau"
+        }
+      ]
+    },
+    {
+      "id": "chars-l04",
+      "kind": "characters",
+      "title": "La famille",
+      "trace": "好",
+      "words": [
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "meaning": "féminin",
+          "tone": 3,
+          "art": "image:CharWoman",
+          "hint": "Une femme dessinée en quelques traits. Seul, il veut dire « féminin » ; ajoute 人 (personne) pour dire « femme »."
+        },
+        {
+          "hanzi": "子",
+          "pinyin": "zǐ",
+          "meaning": "enfant",
+          "tone": 3,
+          "art": "image:CharChild",
+          "hint": "Un bébé qui tend les bras."
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaning": "bon",
+          "tone": 3,
+          "art": "image:CharGood",
+          "hint": "女 + 子 : une femme avec son enfant. Ça, c’est bon."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "女人",
+          "pinyin": "nǚrén",
+          "meaning": "femme",
+          "tokens": [
+            "女",
+            "人"
+          ],
+          "literal": "féminin + personne"
+        },
+        {
+          "hanzi": "好人",
+          "pinyin": "hǎorén",
+          "meaning": "quelqu’un de bien",
+          "tokens": [
+            "好",
+            "人"
+          ],
+          "literal": "bon + personne"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "La grande montagne",
+    "lines": [
+      {
+        "hanzi": "大山。",
+        "pinyin": "Dà shān.",
+        "meaning": "Une grande montagne.",
+        "art": "image:CharMountain"
+      },
+      {
+        "hanzi": "山水，好！",
+        "pinyin": "Shānshuǐ, hǎo!",
+        "meaning": "Le paysage : c’est beau !",
+        "art": "image:StoryLandscape"
+      },
+      {
+        "hanzi": "火山！",
+        "pinyin": "Huǒshān!",
+        "meaning": "Un volcan !",
+        "art": "image:StoryVolcano"
+      },
+      {
+        "hanzi": "人，大人，女人…",
+        "pinyin": "Rén, dàren, nǚrén…",
+        "meaning": "Des gens, des adultes, des femmes…",
+        "art": "image:CharPerson"
+      },
+      {
+        "hanzi": "好人！",
+        "pinyin": "Hǎorén!",
+        "meaning": "Des gens bien !",
+        "art": "image:CharGood"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Que veut dire 火山 ?",
+        "options": [
+          "Un volcan",
+          "Un paysage",
+          "Une grande montagne"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Quel mot veut dire « femme » ?",
+        "options": [
+          "大人",
+          "女人",
+          "好人"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "Des caractères, pas des lettres",
+    "glyph": "字",
+    "pinyin": "zì · caractère",
+    "body": [
+      "Le chinois n’a pas d’alphabet. Chaque caractère correspond à une syllabe et porte son propre sens.",
+      "Environ 3 000 caractères suffisent pour lire presque tout un journal. Ça paraît beaucoup, mais la plupart sont faits de petits éléments que tu connais déjà : 女 et 子 côte à côte donnent 好."
+    ]
+  }
+}

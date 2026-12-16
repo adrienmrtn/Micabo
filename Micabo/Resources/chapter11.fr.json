@@ -1,0 +1,282 @@
+{
+  "id": "c11",
+  "number": 11,
+  "title": "Décrire",
+  "hanzi": "第十一章",
+  "lessons": [
+    {
+      "id": "desc-l01",
+      "kind": "mixed",
+      "title": "Petit, beaucoup, peu",
+      "trace": "小",
+      "words": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "meaning": "petit",
+          "tone": 3,
+          "art": "image:DescSmall"
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "meaning": "beaucoup",
+          "tone": 1,
+          "art": "image:DescMany"
+        },
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "meaning": "peu",
+          "tone": 3,
+          "art": "image:DescFew"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这个很小。",
+          "pinyin": "Zhège hěn xiǎo.",
+          "meaning": "Celui-ci est petit.",
+          "tokens": [
+            "这个",
+            "很",
+            "小"
+          ],
+          "literal": "celui-ci · très · petit"
+        },
+        {
+          "hanzi": "人很多。",
+          "pinyin": "Rén hěn duō.",
+          "meaning": "Il y a beaucoup de monde.",
+          "tokens": [
+            "人",
+            "很",
+            "多"
+          ],
+          "literal": "gens · très · beaucoup"
+        }
+      ]
+    },
+    {
+      "id": "desc-l02",
+      "kind": "mixed",
+      "title": "Chaud et froid",
+      "trace": "冷",
+      "words": [
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "meaning": "chaud",
+          "tone": 4,
+          "art": "image:DescHot",
+          "hint": "Les quatre points en bas, c’est le feu."
+        },
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "meaning": "froid",
+          "tone": 3,
+          "art": "image:DescCold",
+          "hint": "Les deux points à gauche, c’est la glace."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "今天很热。",
+          "pinyin": "Jīntiān hěn rè.",
+          "meaning": "Il fait chaud aujourd’hui.",
+          "tokens": [
+            "今天",
+            "很",
+            "热"
+          ],
+          "literal": "aujourd’hui · très · chaud"
+        },
+        {
+          "hanzi": "今天不冷。",
+          "pinyin": "Jīntiān bù lěng.",
+          "meaning": "Il ne fait pas froid aujourd’hui.",
+          "tokens": [
+            "今天",
+            "不",
+            "冷"
+          ],
+          "literal": "aujourd’hui · pas · froid"
+        },
+        {
+          "hanzi": "太冷了！",
+          "pinyin": "Tài lěng le!",
+          "meaning": "Il fait trop froid !",
+          "tokens": [
+            "太",
+            "冷",
+            "了"
+          ],
+          "literal": "trop · froid · !"
+        }
+      ]
+    },
+    {
+      "id": "desc-l03",
+      "kind": "mixed",
+      "title": "Décrire les gens",
+      "trace": "高",
+      "words": [
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "meaning": "grand (de taille)",
+          "tone": 1,
+          "art": "image:DescTall",
+          "hint": "C’est une haute tour."
+        },
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piàoliang",
+          "meaning": "joli",
+          "tone": 4,
+          "art": "image:DescPretty"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "他很高。",
+          "pinyin": "Tā hěn gāo.",
+          "meaning": "Il est grand.",
+          "tokens": [
+            "他",
+            "很",
+            "高"
+          ],
+          "literal": "il · très · grand"
+        },
+        {
+          "hanzi": "她很漂亮。",
+          "pinyin": "Tā hěn piàoliang.",
+          "meaning": "Elle est jolie.",
+          "tokens": [
+            "她",
+            "很",
+            "漂亮"
+          ],
+          "literal": "elle · très · joli"
+        },
+        {
+          "hanzi": "我不高。",
+          "pinyin": "Wǒ bù gāo.",
+          "meaning": "Je ne suis pas grand.",
+          "tokens": [
+            "我",
+            "不",
+            "高"
+          ],
+          "literal": "je · pas · grand"
+        }
+      ]
+    },
+    {
+      "id": "desc-l04",
+      "kind": "phrases",
+      "title": "C’est comment ?",
+      "trace": "么",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "中国怎么样？",
+          "pinyin": "Zhōngguó zěnmeyàng?",
+          "meaning": "C’est comment, la Chine ?",
+          "tokens": [
+            "中国",
+            "怎么样"
+          ],
+          "literal": "Chine · comment"
+        },
+        {
+          "hanzi": "中国很大，很漂亮。",
+          "pinyin": "Zhōngguó hěn dà, hěn piàoliang.",
+          "meaning": "La Chine est grande et belle.",
+          "tokens": [
+            "中国",
+            "很",
+            "大",
+            "很",
+            "漂亮"
+          ],
+          "literal": "Chine · très · grand · très · joli"
+        },
+        {
+          "hanzi": "不太好。",
+          "pinyin": "Bú tài hǎo.",
+          "meaning": "Pas terrible.",
+          "tokens": [
+            "不",
+            "太",
+            "好"
+          ],
+          "literal": "pas · trop · bon"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "中国怎么样？",
+          "reply": "中国很大，很漂亮。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Une sortie sous la chaleur",
+    "lines": [
+      {
+        "hanzi": "今天不冷，今天很热！",
+        "pinyin": "Jīntiān bù lěng, jīntiān hěn rè!",
+        "meaning": "Aujourd’hui il ne fait pas froid, il fait chaud !",
+        "art": "image:DescHot"
+      },
+      {
+        "hanzi": "人很多。",
+        "pinyin": "Rén hěn duō.",
+        "meaning": "Il y a beaucoup de monde.",
+        "art": "image:DescMany"
+      },
+      {
+        "hanzi": "他是我哥哥。他很高。",
+        "pinyin": "Tā shì wǒ gēge. Tā hěn gāo.",
+        "meaning": "C’est mon grand frère. Il est grand.",
+        "art": "image:DescTall"
+      },
+      {
+        "hanzi": "她是我姐姐。她很漂亮。",
+        "pinyin": "Tā shì wǒ jiějie. Tā hěn piàoliang.",
+        "meaning": "C’est ma grande sœur. Elle est jolie.",
+        "art": "image:DescPretty"
+      },
+      {
+        "hanzi": "我不高，我很小！",
+        "pinyin": "Wǒ bù gāo, wǒ hěn xiǎo!",
+        "meaning": "Je ne suis pas grand, je suis petit !",
+        "art": "mika:wink"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Quel temps fait-il ?",
+        "options": [
+          "Froid",
+          "Chaud",
+          "Pas terrible"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Qui est grand ?",
+        "options": [
+          "Mika",
+          "La grande sœur",
+          "Le grand frère"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

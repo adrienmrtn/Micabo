@@ -1,0 +1,273 @@
+{
+  "id": "c30",
+  "number": 30,
+  "title": "Petits mots, grande aide",
+  "hanzi": "第三十章",
+  "lessons": [
+    {
+      "id": "ask-l01",
+      "kind": "phrases",
+      "title": "Je peux ?",
+      "trace": "能",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我能坐这儿吗？",
+          "pinyin": "Wǒ néng zuò zhèr ma?",
+          "meaning": "Je peux m’asseoir ici ?",
+          "tokens": [
+            "我",
+            "能",
+            "坐",
+            "这儿",
+            "吗"
+          ],
+          "literal": "je · peux · m’asseoir · ici · ?"
+        },
+        {
+          "hanzi": "你明天能来吗？",
+          "pinyin": "Nǐ míngtiān néng lái ma?",
+          "meaning": "Tu peux venir demain ?",
+          "tokens": [
+            "你",
+            "明天",
+            "能",
+            "来",
+            "吗"
+          ],
+          "literal": "tu · demain · peux · venir · ?"
+        },
+        {
+          "hanzi": "对不起，我不能来。",
+          "pinyin": "Duìbuqǐ, wǒ bù néng lái.",
+          "meaning": "Pardon, je ne peux pas venir.",
+          "tokens": [
+            "对不起",
+            "我",
+            "不",
+            "能",
+            "来"
+          ],
+          "literal": "pardon · je · ne pas · peux · venir"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你明天能来吗？",
+          "reply": "对不起，我不能来。"
+        }
+      ]
+    },
+    {
+      "id": "ask-l02",
+      "kind": "phrases",
+      "title": "Et toi ?",
+      "trace": "呢",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我很好，你呢？",
+          "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+          "meaning": "Je vais bien, et toi ?",
+          "tokens": [
+            "我",
+            "很",
+            "好",
+            "你",
+            "呢"
+          ],
+          "literal": "je · très · bien · toi · et… ?"
+        },
+        {
+          "hanzi": "我喝茶，你呢？",
+          "pinyin": "Wǒ hē chá, nǐ ne?",
+          "meaning": "Je bois du thé, et toi ?",
+          "tokens": [
+            "我",
+            "喝",
+            "茶",
+            "你",
+            "呢"
+          ],
+          "literal": "je · bois · thé · toi · et… ?"
+        },
+        {
+          "hanzi": "我的书呢？",
+          "pinyin": "Wǒ de shū ne?",
+          "meaning": "Il est où, mon livre ?",
+          "tokens": [
+            "我的",
+            "书",
+            "呢"
+          ],
+          "literal": "mon · livre · où… ?"
+        }
+      ]
+    },
+    {
+      "id": "ask-l03",
+      "kind": "phrases",
+      "title": "Comment ?",
+      "trace": "怎",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你怎么去学校？",
+          "pinyin": "Nǐ zěnme qù xuéxiào?",
+          "meaning": "Comment tu vas à l’école ?",
+          "tokens": [
+            "你",
+            "怎么",
+            "去",
+            "学校"
+          ],
+          "literal": "tu · comment · vas · école"
+        },
+        {
+          "hanzi": "我坐地铁去。",
+          "pinyin": "Wǒ zuò dìtiě qù.",
+          "meaning": "J’y vais en métro.",
+          "tokens": [
+            "我",
+            "坐",
+            "地铁",
+            "去"
+          ],
+          "literal": "je · m’assois · métro · vais"
+        },
+        {
+          "hanzi": "这个字怎么读？",
+          "pinyin": "Zhège zì zěnme dú?",
+          "meaning": "Comment se lit ce caractère ?",
+          "tokens": [
+            "这个",
+            "字",
+            "怎么",
+            "读"
+          ],
+          "literal": "ce · caractère · comment · lire"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你怎么去学校？",
+          "reply": "我坐地铁去。"
+        }
+      ]
+    },
+    {
+      "id": "ask-l04",
+      "kind": "phrases",
+      "title": "Lequel ?",
+      "trace": "哪",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你要哪个？",
+          "pinyin": "Nǐ yào nǎge?",
+          "meaning": "Tu veux lequel ?",
+          "tokens": [
+            "你",
+            "要",
+            "哪个"
+          ],
+          "literal": "tu · veux · lequel"
+        },
+        {
+          "hanzi": "我要这个。",
+          "pinyin": "Wǒ yào zhège.",
+          "meaning": "Je veux celui-ci.",
+          "tokens": [
+            "我",
+            "要",
+            "这个"
+          ],
+          "literal": "je · veux · celui-ci"
+        },
+        {
+          "hanzi": "哪本书是你的？",
+          "pinyin": "Nǎ běn shū shì nǐ de?",
+          "meaning": "Quel livre est à toi ?",
+          "tokens": [
+            "哪",
+            "本",
+            "书",
+            "是",
+            "你的"
+          ],
+          "literal": "quel · (volume) · livre · est · le tien"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你要哪个？",
+          "reply": "我要这个。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Thé ou café ?",
+    "lines": [
+      {
+        "hanzi": "我能坐这儿吗？",
+        "pinyin": "Wǒ néng zuò zhèr ma?",
+        "meaning": "Je peux m’asseoir ici ?",
+        "art": "mika:happy"
+      },
+      {
+        "hanzi": "请坐！你喝什么？",
+        "pinyin": "Qǐng zuò! Nǐ hē shénme?",
+        "meaning": "Assieds-toi ! Qu’est-ce que tu bois ?",
+        "art": "mika:wink"
+      },
+      {
+        "hanzi": "我喝茶，你呢？",
+        "pinyin": "Wǒ hē chá, nǐ ne?",
+        "meaning": "Je bois du thé, et toi ?",
+        "art": "image:FoodTea"
+      },
+      {
+        "hanzi": "我喝咖啡。你怎么回家？",
+        "pinyin": "Wǒ hē kāfēi. Nǐ zěnme huí jiā?",
+        "meaning": "Je bois du café. Tu rentres comment ?",
+        "art": "image:FoodCoffee"
+      },
+      {
+        "hanzi": "我坐地铁回家。",
+        "pinyin": "Wǒ zuò dìtiě huí jiā.",
+        "meaning": "Je rentre en métro.",
+        "art": "image:DirSubway"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Quelles boissons y a-t-il sur la table ?",
+        "options": [
+          "Du thé et du café",
+          "De l’eau et du thé",
+          "Seulement du café"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Comment l’ami rentre-t-il chez lui ?",
+        "options": [
+          "En taxi",
+          "En métro",
+          "En voiture"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "note": {
+    "title": "De tout petits mots, un grand sens",
+    "glyph": "呢",
+    "pinyin": "ne · et… ?",
+    "body": [
+      "Les verbes chinois ne changent jamais : pas de temps, pas de terminaisons. À la place, de petits mots en fin de phrase donnent le ton.",
+      "吗 en fait une question à laquelle on répond par oui ou par non. 呢 renvoie la question : 你呢？ 吧 fait une proposition, comme « allez, on… ». Et 了 indique que quelque chose est fait ou a changé."
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "id": "c09",
+  "number": 9,
+  "title": "Se déplacer",
+  "hanzi": "第九章",
+  "lessons": [
+    {
+      "id": "go-l01",
+      "kind": "mixed",
+      "title": "Les lieux",
+      "trace": "去",
+      "words": [
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào",
+          "meaning": "école",
+          "tone": 2,
+          "art": "image:PlaceSchool"
+        },
+        {
+          "hanzi": "商店",
+          "pinyin": "shāngdiàn",
+          "meaning": "magasin",
+          "tone": 1,
+          "art": "image:PlaceShop"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "yīyuàn",
+          "meaning": "hôpital",
+          "tone": 1,
+          "art": "image:PlaceHospital"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我去学校。",
+          "pinyin": "Wǒ qù xuéxiào.",
+          "meaning": "Je vais à l’école.",
+          "tokens": [
+            "我",
+            "去",
+            "学校"
+          ],
+          "literal": "je · vais · école"
+        },
+        {
+          "hanzi": "我去商店。",
+          "pinyin": "Wǒ qù shāngdiàn.",
+          "meaning": "Je vais au magasin.",
+          "tokens": [
+            "我",
+            "去",
+            "商店"
+          ],
+          "literal": "je · vais · magasin"
+        }
+      ]
+    },
+    {
+      "id": "go-l02",
+      "kind": "phrases",
+      "title": "Tu es où ?",
+      "trace": "在",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你在哪儿？",
+          "pinyin": "Nǐ zài nǎr?",
+          "meaning": "Tu es où ?",
+          "tokens": [
+            "你",
+            "在",
+            "哪儿"
+          ],
+          "literal": "tu · à · où"
+        },
+        {
+          "hanzi": "我在家。",
+          "pinyin": "Wǒ zài jiā.",
+          "meaning": "Je suis à la maison.",
+          "tokens": [
+            "我",
+            "在",
+            "家"
+          ],
+          "literal": "je · à · maison"
+        },
+        {
+          "hanzi": "我在学校。",
+          "pinyin": "Wǒ zài xuéxiào.",
+          "meaning": "Je suis à l’école.",
+          "tokens": [
+            "我",
+            "在",
+            "学校"
+          ],
+          "literal": "je · à · école"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你在哪儿？",
+          "reply": "我在家。"
+        }
+      ]
+    },
+    {
+      "id": "go-l03",
+      "kind": "phrases",
+      "title": "Tu vas où ?",
+      "trace": "们",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你去哪儿？",
+          "pinyin": "Nǐ qù nǎr?",
+          "meaning": "Tu vas où ?",
+          "tokens": [
+            "你",
+            "去",
+            "哪儿"
+          ],
+          "literal": "tu · vas · où"
+        },
+        {
+          "hanzi": "我去医院。",
+          "pinyin": "Wǒ qù yīyuàn.",
+          "meaning": "Je vais à l’hôpital.",
+          "tokens": [
+            "我",
+            "去",
+            "医院"
+          ],
+          "literal": "je · vais · hôpital"
+        },
+        {
+          "hanzi": "我们去中国！",
+          "pinyin": "Wǒmen qù Zhōngguó!",
+          "meaning": "Nous allons en Chine !",
+          "tokens": [
+            "我们",
+            "去",
+            "中国"
+          ],
+          "literal": "nous · allons · Chine"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你去哪儿？",
+          "reply": "我去医院。"
+        }
+      ]
+    },
+    {
+      "id": "go-l04",
+      "kind": "mixed",
+      "title": "Comment y aller",
+      "trace": "车",
+      "words": [
+        {
+          "hanzi": "车",
+          "pinyin": "chē",
+          "meaning": "voiture",
+          "tone": 1,
+          "art": "image:MoveCar"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēijī",
+          "meaning": "avion",
+          "tone": 1,
+          "art": "image:MovePlane"
+        },
+        {
+          "hanzi": "火车",
+          "pinyin": "huǒchē",
+          "meaning": "train",
+          "tone": 3,
+          "art": "image:MoveTrain",
+          "hint": "火 + 车 : une voiture à feu."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我坐火车。",
+          "pinyin": "Wǒ zuò huǒchē.",
+          "meaning": "Je prends le train.",
+          "tokens": [
+            "我",
+            "坐",
+            "火车"
+          ],
+          "literal": "je · m’assois · train"
+        },
+        {
+          "hanzi": "我坐飞机去中国。",
+          "pinyin": "Wǒ zuò fēijī qù Zhōngguó.",
+          "meaning": "Je vais en Chine en avion.",
+          "tokens": [
+            "我",
+            "坐",
+            "飞机",
+            "去",
+            "中国"
+          ],
+          "literal": "je · m’assois · avion · vais · Chine"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Le voyage",
+    "lines": [
+      {
+        "hanzi": "你去哪儿？",
+        "pinyin": "Nǐ qù nǎr?",
+        "meaning": "Tu vas où ?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我去学校。",
+        "pinyin": "Wǒ qù xuéxiào.",
+        "meaning": "Je vais à l’école.",
+        "art": "image:PlaceSchool"
+      },
+      {
+        "hanzi": "我坐火车。",
+        "pinyin": "Wǒ zuò huǒchē.",
+        "meaning": "Je prends le train.",
+        "art": "image:MoveTrain"
+      },
+      {
+        "hanzi": "明天我们去中国！",
+        "pinyin": "Míngtiān wǒmen qù Zhōngguó!",
+        "meaning": "Demain, nous allons en Chine !",
+        "art": "emoji:🇨🇳"
+      },
+      {
+        "hanzi": "我们坐飞机去中国。",
+        "pinyin": "Wǒmen zuò fēijī qù Zhōngguó.",
+        "meaning": "Nous allons en Chine en avion.",
+        "art": "image:MovePlane"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Comment Mika va à l’école ?",
+        "options": [
+          "En voiture",
+          "En train",
+          "En avion"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Où vont-ils demain ?",
+        "options": [
+          "À l’hôpital",
+          "Au magasin",
+          "En Chine"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

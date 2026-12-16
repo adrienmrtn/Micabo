@@ -1,0 +1,250 @@
+{
+  "id": "c15",
+  "number": 15,
+  "title": "Les animaux",
+  "hanzi": "第十五章",
+  "lessons": [
+    {
+      "id": "ani-l01",
+      "kind": "mixed",
+      "title": "Chat et chien",
+      "trace": "狗",
+      "words": [
+        {
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "meaning": "chat",
+          "tone": 1,
+          "art": "image:AnimalCat"
+        },
+        {
+          "hanzi": "狗",
+          "pinyin": "gǒu",
+          "meaning": "chien",
+          "tone": 3,
+          "art": "image:AnimalDog"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我有一只猫。",
+          "pinyin": "Wǒ yǒu yì zhī māo.",
+          "meaning": "J’ai un chat.",
+          "tokens": [
+            "我",
+            "有",
+            "一只",
+            "猫"
+          ],
+          "literal": "je · ai · un · chat"
+        },
+        {
+          "hanzi": "我喜欢狗。",
+          "pinyin": "Wǒ xǐhuan gǒu.",
+          "meaning": "J’aime les chiens.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "狗"
+          ],
+          "literal": "je · aime · chien"
+        }
+      ]
+    },
+    {
+      "id": "ani-l02",
+      "kind": "mixed",
+      "title": "Oiseau, poisson, cheval",
+      "trace": "马",
+      "words": [
+        {
+          "hanzi": "鸟",
+          "pinyin": "niǎo",
+          "meaning": "oiseau",
+          "tone": 3,
+          "art": "image:AnimalBird",
+          "hint": "Un oiseau avec sa tête, son aile et sa queue."
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "meaning": "poisson",
+          "tone": 2,
+          "art": "image:AnimalFish",
+          "hint": "Un poisson : la tête en haut, la queue en bas."
+        },
+        {
+          "hanzi": "马",
+          "pinyin": "mǎ",
+          "meaning": "cheval",
+          "tone": 3,
+          "art": "image:AnimalHorse",
+          "hint": "Un cheval au galop avec sa crinière."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "鱼在水里。",
+          "pinyin": "Yú zài shuǐ lǐ.",
+          "meaning": "Le poisson est dans l’eau.",
+          "tokens": [
+            "鱼",
+            "在",
+            "水",
+            "里"
+          ],
+          "literal": "poisson · à · eau · dedans"
+        }
+      ]
+    },
+    {
+      "id": "ani-l03",
+      "kind": "phrases",
+      "title": "Tu as un animal de compagnie ?",
+      "trace": "只",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你有狗吗？",
+          "pinyin": "Nǐ yǒu gǒu ma?",
+          "meaning": "Tu as un chien ?",
+          "tokens": [
+            "你",
+            "有",
+            "狗",
+            "吗"
+          ],
+          "literal": "tu · as · chien · ?"
+        },
+        {
+          "hanzi": "我没有狗。",
+          "pinyin": "Wǒ méiyǒu gǒu.",
+          "meaning": "Je n’ai pas de chien.",
+          "tokens": [
+            "我",
+            "没有",
+            "狗"
+          ],
+          "literal": "je · n’ai pas · chien"
+        },
+        {
+          "hanzi": "我有两只猫。",
+          "pinyin": "Wǒ yǒu liǎng zhī māo.",
+          "meaning": "J’ai deux chats.",
+          "tokens": [
+            "我",
+            "有",
+            "两只",
+            "猫"
+          ],
+          "literal": "je · ai · deux · chat"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你有狗吗？",
+          "reply": "我没有狗。"
+        }
+      ]
+    },
+    {
+      "id": "ani-l04",
+      "kind": "phrases",
+      "title": "Grand chien, petit chat",
+      "trace": "猫",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我的狗很大。",
+          "pinyin": "Wǒ de gǒu hěn dà.",
+          "meaning": "Mon chien est grand.",
+          "tokens": [
+            "我的",
+            "狗",
+            "很",
+            "大"
+          ],
+          "literal": "mon · chien · très · grand"
+        },
+        {
+          "hanzi": "这只猫很小。",
+          "pinyin": "Zhè zhī māo hěn xiǎo.",
+          "meaning": "Ce chat est petit.",
+          "tokens": [
+            "这只",
+            "猫",
+            "很",
+            "小"
+          ],
+          "literal": "ce · chat · très · petit"
+        },
+        {
+          "hanzi": "它很漂亮。",
+          "pinyin": "Tā hěn piàoliang.",
+          "meaning": "Il est joli.",
+          "tokens": [
+            "它",
+            "很",
+            "漂亮"
+          ],
+          "literal": "il · très · joli"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Mes animaux",
+    "lines": [
+      {
+        "hanzi": "我有两只猫。",
+        "pinyin": "Wǒ yǒu liǎng zhī māo.",
+        "meaning": "J’ai deux chats.",
+        "art": "image:AnimalCat"
+      },
+      {
+        "hanzi": "这只猫很小。它很漂亮。",
+        "pinyin": "Zhè zhī māo hěn xiǎo. Tā hěn piàoliang.",
+        "meaning": "Ce chat est petit. Il est joli.",
+        "art": "image:DescSmall"
+      },
+      {
+        "hanzi": "我没有狗。我喜欢狗。",
+        "pinyin": "Wǒ méiyǒu gǒu. Wǒ xǐhuan gǒu.",
+        "meaning": "Je n’ai pas de chien. J’aime les chiens.",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "你有狗吗？你的狗很大！",
+        "pinyin": "Nǐ yǒu gǒu ma? Nǐ de gǒu hěn dà!",
+        "meaning": "Tu as un chien ? Ton chien est grand !",
+        "art": "image:AnimalDog"
+      },
+      {
+        "hanzi": "鱼在水里。猫喜欢鱼！",
+        "pinyin": "Yú zài shuǐ lǐ. Māo xǐhuan yú!",
+        "meaning": "Le poisson est dans l’eau. Les chats aiment le poisson !",
+        "art": "image:AnimalFish"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Mika a combien de chats ?",
+        "options": [
+          "Un",
+          "Deux",
+          "Aucun"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Où est le poisson ?",
+        "options": [
+          "Sur le lit",
+          "Dans l’eau",
+          "À la maison"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

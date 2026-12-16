@@ -1,0 +1,277 @@
+{
+  "id": "c12",
+  "number": 12,
+  "title": "Amis et projets",
+  "hanzi": "第十二章",
+  "lessons": [
+    {
+      "id": "plan-l01",
+      "kind": "mixed",
+      "title": "Les amis",
+      "trace": "生",
+      "words": [
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "meaning": "ami",
+          "tone": 2,
+          "art": "image:FriendFriends"
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "meaning": "professeur",
+          "tone": 3,
+          "art": "image:FriendTeacher"
+        },
+        {
+          "hanzi": "学生",
+          "pinyin": "xuésheng",
+          "meaning": "étudiant",
+          "tone": 2,
+          "art": "image:FriendStudent"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "他是我朋友。",
+          "pinyin": "Tā shì wǒ péngyou.",
+          "meaning": "C’est mon ami.",
+          "tokens": [
+            "他",
+            "是",
+            "我",
+            "朋友"
+          ],
+          "literal": "il · est · mon · ami"
+        },
+        {
+          "hanzi": "我是学生。",
+          "pinyin": "Wǒ shì xuésheng.",
+          "meaning": "Je suis étudiant(e).",
+          "tokens": [
+            "我",
+            "是",
+            "学生"
+          ],
+          "literal": "je · suis · étudiant"
+        }
+      ]
+    },
+    {
+      "id": "plan-l02",
+      "kind": "phrases",
+      "title": "Je sais",
+      "trace": "会",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你会写汉字吗？",
+          "pinyin": "Nǐ huì xiě Hànzì ma?",
+          "meaning": "Tu sais écrire les caractères chinois ?",
+          "tokens": [
+            "你",
+            "会",
+            "写",
+            "汉字",
+            "吗"
+          ],
+          "literal": "tu · sais · écrire · caractères · ?"
+        },
+        {
+          "hanzi": "我会一点。",
+          "pinyin": "Wǒ huì yìdiǎn.",
+          "meaning": "Je sais un peu.",
+          "tokens": [
+            "我",
+            "会",
+            "一点"
+          ],
+          "literal": "je · sais · un peu"
+        },
+        {
+          "hanzi": "我会说中文。",
+          "pinyin": "Wǒ huì shuō Zhōngwén.",
+          "meaning": "Je sais parler chinois.",
+          "tokens": [
+            "我",
+            "会",
+            "说",
+            "中文"
+          ],
+          "literal": "je · sais · parler · chinois"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你会写汉字吗？",
+          "reply": "我会一点。"
+        }
+      ]
+    },
+    {
+      "id": "plan-l03",
+      "kind": "phrases",
+      "title": "J’ai envie",
+      "trace": "想",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你想吃什么？",
+          "pinyin": "Nǐ xiǎng chī shénme?",
+          "meaning": "Qu’est-ce que tu veux manger ?",
+          "tokens": [
+            "你",
+            "想",
+            "吃",
+            "什么"
+          ],
+          "literal": "tu · voudrais · manger · quoi"
+        },
+        {
+          "hanzi": "我想吃面条。",
+          "pinyin": "Wǒ xiǎng chī miàntiáo.",
+          "meaning": "Je veux manger des nouilles.",
+          "tokens": [
+            "我",
+            "想",
+            "吃",
+            "面条"
+          ],
+          "literal": "je · voudrais · manger · nouilles"
+        },
+        {
+          "hanzi": "我想去中国。",
+          "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+          "meaning": "Je veux aller en Chine.",
+          "tokens": [
+            "我",
+            "想",
+            "去",
+            "中国"
+          ],
+          "literal": "je · voudrais · aller · Chine"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你想吃什么？",
+          "reply": "我想吃面条。"
+        }
+      ]
+    },
+    {
+      "id": "plan-l04",
+      "kind": "phrases",
+      "title": "On y va !",
+      "trace": "友",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我们一起去，好吗？",
+          "pinyin": "Wǒmen yìqǐ qù, hǎo ma?",
+          "meaning": "On y va ensemble, d’accord ?",
+          "tokens": [
+            "我们",
+            "一起",
+            "去",
+            "好吗"
+          ],
+          "literal": "nous · ensemble · aller · d’accord ?"
+        },
+        {
+          "hanzi": "太好了！",
+          "pinyin": "Tài hǎo le!",
+          "meaning": "Super !",
+          "tokens": [
+            "太",
+            "好",
+            "了"
+          ],
+          "literal": "trop · bien · !"
+        },
+        {
+          "hanzi": "我们是朋友。",
+          "pinyin": "Wǒmen shì péngyou.",
+          "meaning": "Nous sommes amis.",
+          "tokens": [
+            "我们",
+            "是",
+            "朋友"
+          ],
+          "literal": "nous · sommes · ami"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "我们一起去，好吗？",
+          "reply": "太好了！"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Un nouvel ami",
+    "lines": [
+      {
+        "hanzi": "他是我朋友。他是学生。",
+        "pinyin": "Tā shì wǒ péngyou. Tā shì xuésheng.",
+        "meaning": "C’est mon ami. Il est étudiant.",
+        "art": "image:FriendStudent"
+      },
+      {
+        "hanzi": "你会说中文吗？我会一点。",
+        "pinyin": "Nǐ huì shuō Zhōngwén ma? Wǒ huì yìdiǎn.",
+        "meaning": "Tu sais parler chinois ? Je sais un peu.",
+        "art": "mika:wink"
+      },
+      {
+        "hanzi": "你想吃什么？我想吃面条。",
+        "pinyin": "Nǐ xiǎng chī shénme? Wǒ xiǎng chī miàntiáo.",
+        "meaning": "Qu’est-ce que tu veux manger ? Je veux manger des nouilles.",
+        "art": "image:FoodNoodles"
+      },
+      {
+        "hanzi": "我们一起去，好吗？",
+        "pinyin": "Wǒmen yìqǐ qù, hǎo ma?",
+        "meaning": "On y va ensemble, d’accord ?",
+        "art": "image:FriendFriends"
+      },
+      {
+        "hanzi": "太好了！我们是朋友。",
+        "pinyin": "Tài hǎo le! Wǒmen shì péngyou.",
+        "meaning": "Super ! Nous sommes amis.",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Que fait l’ami de Mika ?",
+        "options": [
+          "Il est professeur",
+          "Il est étudiant",
+          "Il est médecin"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Que veulent-ils manger ?",
+        "options": [
+          "Du riz",
+          "Des pommes",
+          "Des nouilles"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "note": {
+    "title": "Vieux Wang, petit Li",
+    "glyph": "老",
+    "pinyin": "lǎo · vieux",
+    "body": [
+      "Dans un nom chinois, le nom de famille vient en premier. Dans 王小明, le nom de famille est 王 (Wáng).",
+      "Entre amis et collègues, on s’appelle souvent 老 (vieux) ou 小 (petit) suivi du nom de famille : 老王, 小李. « Vieux » est ici une marque de respect. C’est le même 老 que dans 老师, professeur."
+    ]
+  }
+}

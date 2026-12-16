@@ -1,0 +1,264 @@
+{
+  "id": "c20",
+  "number": 20,
+  "title": "Se donner rendez-vous",
+  "hanzi": "第二十章",
+  "lessons": [
+    {
+      "id": "meet-l01",
+      "kind": "phrases",
+      "title": "Au téléphone",
+      "trace": "话",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "喂，你好！",
+          "pinyin": "Wéi, nǐ hǎo!",
+          "meaning": "Allô, bonjour !",
+          "tokens": [
+            "喂",
+            "你好"
+          ],
+          "literal": "allô · bonjour"
+        },
+        {
+          "hanzi": "你是谁？",
+          "pinyin": "Nǐ shì shéi?",
+          "meaning": "Qui est à l’appareil ?",
+          "tokens": [
+            "你",
+            "是",
+            "谁"
+          ],
+          "literal": "tu · es · qui"
+        },
+        {
+          "hanzi": "我是 Mika。",
+          "pinyin": "Wǒ shì Mika.",
+          "meaning": "C’est Mika.",
+          "tokens": [
+            "我",
+            "是",
+            "Mika"
+          ],
+          "literal": "je · suis · Mika"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你是谁？",
+          "reply": "我是 Mika。"
+        }
+      ]
+    },
+    {
+      "id": "meet-l02",
+      "kind": "phrases",
+      "title": "Tu es libre ?",
+      "trace": "时",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你今天有时间吗？",
+          "pinyin": "Nǐ jīntiān yǒu shíjiān ma?",
+          "meaning": "Tu as du temps aujourd’hui ?",
+          "tokens": [
+            "你",
+            "今天",
+            "有",
+            "时间",
+            "吗"
+          ],
+          "literal": "tu · aujourd’hui · as · temps · ?"
+        },
+        {
+          "hanzi": "我今天很忙。",
+          "pinyin": "Wǒ jīntiān hěn máng.",
+          "meaning": "Je suis occupé(e) aujourd’hui.",
+          "tokens": [
+            "我",
+            "今天",
+            "很",
+            "忙"
+          ],
+          "literal": "je · aujourd’hui · très · occupé"
+        },
+        {
+          "hanzi": "我明天有时间。",
+          "pinyin": "Wǒ míngtiān yǒu shíjiān.",
+          "meaning": "J’ai du temps demain.",
+          "tokens": [
+            "我",
+            "明天",
+            "有",
+            "时间"
+          ],
+          "literal": "je · demain · ai · temps"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你今天有时间吗？",
+          "reply": "我今天很忙。"
+        }
+      ]
+    },
+    {
+      "id": "meet-l03",
+      "kind": "phrases",
+      "title": "Quand et où",
+      "trace": "见",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我们几点见？",
+          "pinyin": "Wǒmen jǐ diǎn jiàn?",
+          "meaning": "On se retrouve à quelle heure ?",
+          "tokens": [
+            "我们",
+            "几",
+            "点",
+            "见"
+          ],
+          "literal": "nous · combien · heure · se voir"
+        },
+        {
+          "hanzi": "我们七点见。",
+          "pinyin": "Wǒmen qī diǎn jiàn.",
+          "meaning": "On se retrouve à sept heures.",
+          "tokens": [
+            "我们",
+            "七",
+            "点",
+            "见"
+          ],
+          "literal": "nous · sept · heure · se voir"
+        },
+        {
+          "hanzi": "我们在哪儿见？",
+          "pinyin": "Wǒmen zài nǎr jiàn?",
+          "meaning": "On se retrouve où ?",
+          "tokens": [
+            "我们",
+            "在",
+            "哪儿",
+            "见"
+          ],
+          "literal": "nous · à · où · se voir"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "我们几点见？",
+          "reply": "我们七点见。"
+        }
+      ]
+    },
+    {
+      "id": "meet-l04",
+      "kind": "phrases",
+      "title": "Rendez-vous là-bas",
+      "trace": "来",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我们在学校见。",
+          "pinyin": "Wǒmen zài xuéxiào jiàn.",
+          "meaning": "On se retrouve à l’école.",
+          "tokens": [
+            "我们",
+            "在",
+            "学校",
+            "见"
+          ],
+          "literal": "nous · à · école · se voir"
+        },
+        {
+          "hanzi": "我来了！",
+          "pinyin": "Wǒ lái le!",
+          "meaning": "J’arrive !",
+          "tokens": [
+            "我",
+            "来",
+            "了"
+          ],
+          "literal": "je · venir · maintenant"
+        },
+        {
+          "hanzi": "等一下！",
+          "pinyin": "Děng yíxià!",
+          "meaning": "Attends un instant !",
+          "tokens": [
+            "等",
+            "一下"
+          ],
+          "literal": "attendre · un instant"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Un coup de téléphone",
+    "lines": [
+      {
+        "hanzi": "喂，你好！我是 Mika。",
+        "pinyin": "Wéi, nǐ hǎo! Wǒ shì Mika.",
+        "meaning": "Allô, bonjour ! C’est Mika.",
+        "art": "image:ShopPhone"
+      },
+      {
+        "hanzi": "你今天有时间吗？",
+        "pinyin": "Nǐ jīntiān yǒu shíjiān ma?",
+        "meaning": "Tu as du temps aujourd’hui ?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我今天很忙。我明天有时间。",
+        "pinyin": "Wǒ jīntiān hěn máng. Wǒ míngtiān yǒu shíjiān.",
+        "meaning": "Je suis occupé(e) aujourd’hui. J’ai du temps demain.",
+        "art": "image:VerbWork"
+      },
+      {
+        "hanzi": "我们七点见。我们在学校见。",
+        "pinyin": "Wǒmen qī diǎn jiàn. Wǒmen zài xuéxiào jiàn.",
+        "meaning": "On se retrouve à sept heures. On se retrouve à l’école.",
+        "art": "image:PlaceSchool"
+      },
+      {
+        "hanzi": "好，明天见！",
+        "pinyin": "Hǎo, míngtiān jiàn!",
+        "meaning": "D’accord, à demain !",
+        "art": "mika:wink"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Quand l’ami de Mika est-il libre ?",
+        "options": [
+          "Aujourd’hui",
+          "Demain",
+          "Jamais"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Où se retrouvent-ils ?",
+        "options": [
+          "À l’école",
+          "Au magasin",
+          "À la maison"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "note": {
+    "title": "Les nombres qui parlent",
+    "glyph": "88",
+    "pinyin": "bā bā · bye-bye",
+    "body": [
+      "En ligne, les nombres remplacent des mots qui se prononcent presque pareil. 88 (bā bā) veut dire « bye-bye », comme en anglais.",
+      "520 (wǔ èr líng) ressemble un peu à 我爱你 (wǒ ài nǐ), « je t’aime » : le 20 mai est donc devenu une fête des amoureux. Et 666 veut dire « trop fort »."
+    ]
+  }
+}

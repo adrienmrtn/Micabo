@@ -1,0 +1,268 @@
+{
+  "id": "c13",
+  "number": 13,
+  "title": "La météo",
+  "hanzi": "第十三章",
+  "lessons": [
+    {
+      "id": "wx-l01",
+      "kind": "mixed",
+      "title": "Pluie, neige, vent",
+      "trace": "雨",
+      "words": [
+        {
+          "hanzi": "雨",
+          "pinyin": "yǔ",
+          "meaning": "pluie",
+          "tone": 3,
+          "art": "image:WxRain",
+          "hint": "Des gouttes qui tombent d’un nuage."
+        },
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "meaning": "neige",
+          "tone": 3,
+          "art": "image:WxSnow",
+          "hint": "雨 en haut : elle aussi tombe du ciel."
+        },
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "meaning": "vent",
+          "tone": 1,
+          "art": "image:WxWind"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "今天下雨。",
+          "pinyin": "Jīntiān xià yǔ.",
+          "meaning": "Il pleut aujourd’hui.",
+          "tokens": [
+            "今天",
+            "下",
+            "雨"
+          ],
+          "literal": "aujourd’hui · tomber · pluie"
+        },
+        {
+          "hanzi": "明天下雪。",
+          "pinyin": "Míngtiān xià xuě.",
+          "meaning": "Demain, il va neiger.",
+          "tokens": [
+            "明天",
+            "下",
+            "雪"
+          ],
+          "literal": "demain · tomber · neige"
+        }
+      ]
+    },
+    {
+      "id": "wx-l02",
+      "kind": "phrases",
+      "title": "Quel temps fait-il ?",
+      "trace": "气",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+          "meaning": "Quel temps fait-il aujourd’hui ?",
+          "tokens": [
+            "今天",
+            "天气",
+            "怎么样"
+          ],
+          "literal": "aujourd’hui · météo · comment"
+        },
+        {
+          "hanzi": "今天天气很好。",
+          "pinyin": "Jīntiān tiānqì hěn hǎo.",
+          "meaning": "Il fait beau aujourd’hui.",
+          "tokens": [
+            "今天",
+            "天气",
+            "很",
+            "好"
+          ],
+          "literal": "aujourd’hui · météo · très · bon"
+        },
+        {
+          "hanzi": "今天不下雨。",
+          "pinyin": "Jīntiān bú xià yǔ.",
+          "meaning": "Il ne pleut pas aujourd’hui.",
+          "tokens": [
+            "今天",
+            "不",
+            "下",
+            "雨"
+          ],
+          "literal": "aujourd’hui · ne pas · tomber · pluie"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "今天天气怎么样？",
+          "reply": "今天天气很好。"
+        }
+      ]
+    },
+    {
+      "id": "wx-l03",
+      "kind": "mixed",
+      "title": "Les quatre saisons",
+      "trace": "冬",
+      "words": [
+        {
+          "hanzi": "春天",
+          "pinyin": "chūntiān",
+          "meaning": "printemps",
+          "tone": 1,
+          "art": "image:SeasonSpring"
+        },
+        {
+          "hanzi": "夏天",
+          "pinyin": "xiàtiān",
+          "meaning": "été",
+          "tone": 4,
+          "art": "image:SeasonSummer"
+        },
+        {
+          "hanzi": "秋天",
+          "pinyin": "qiūtiān",
+          "meaning": "automne",
+          "tone": 1,
+          "art": "image:SeasonAutumn"
+        },
+        {
+          "hanzi": "冬天",
+          "pinyin": "dōngtiān",
+          "meaning": "hiver",
+          "tone": 1,
+          "art": "image:SeasonWinter"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "冬天很冷。",
+          "pinyin": "Dōngtiān hěn lěng.",
+          "meaning": "L’hiver, il fait froid.",
+          "tokens": [
+            "冬天",
+            "很",
+            "冷"
+          ],
+          "literal": "hiver · très · froid"
+        }
+      ]
+    },
+    {
+      "id": "wx-l04",
+      "kind": "phrases",
+      "title": "Ma saison préférée",
+      "trace": "春",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你喜欢夏天吗？",
+          "pinyin": "Nǐ xǐhuan xiàtiān ma?",
+          "meaning": "Tu aimes l’été ?",
+          "tokens": [
+            "你",
+            "喜欢",
+            "夏天",
+            "吗"
+          ],
+          "literal": "tu · aimes · été · ?"
+        },
+        {
+          "hanzi": "我很喜欢夏天。",
+          "pinyin": "Wǒ hěn xǐhuan xiàtiān.",
+          "meaning": "J’aime beaucoup l’été.",
+          "tokens": [
+            "我",
+            "很",
+            "喜欢",
+            "夏天"
+          ],
+          "literal": "je · très · aime · été"
+        },
+        {
+          "hanzi": "夏天太热了。",
+          "pinyin": "Xiàtiān tài rè le.",
+          "meaning": "L’été, il fait trop chaud.",
+          "tokens": [
+            "夏天",
+            "太",
+            "热",
+            "了"
+          ],
+          "literal": "été · trop · chaud · !"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你喜欢夏天吗？",
+          "reply": "我很喜欢夏天。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Pluie, neige, soleil",
+    "lines": [
+      {
+        "hanzi": "今天天气怎么样？",
+        "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+        "meaning": "Quel temps fait-il aujourd’hui ?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "今天下雨，很冷。",
+        "pinyin": "Jīntiān xià yǔ, hěn lěng.",
+        "meaning": "Aujourd’hui il pleut, il fait froid.",
+        "art": "image:WxRain"
+      },
+      {
+        "hanzi": "明天下雪。",
+        "pinyin": "Míngtiān xià xuě.",
+        "meaning": "Demain, il va neiger.",
+        "art": "image:WxSnow"
+      },
+      {
+        "hanzi": "我不喜欢冬天。冬天太冷了！",
+        "pinyin": "Wǒ bù xǐhuan dōngtiān. Dōngtiān tài lěng le!",
+        "meaning": "Je n’aime pas l’hiver. L’hiver, il fait trop froid !",
+        "art": "image:SeasonWinter"
+      },
+      {
+        "hanzi": "我很喜欢夏天！",
+        "pinyin": "Wǒ hěn xǐhuan xiàtiān!",
+        "meaning": "J’aime beaucoup l’été !",
+        "art": "image:SeasonSummer"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Quel temps fera-t-il demain ?",
+        "options": [
+          "Pluie",
+          "Neige",
+          "Vent"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Quelle saison plaît à Mika ?",
+        "options": [
+          "L’hiver",
+          "Le printemps",
+          "L’été"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

@@ -56,6 +56,15 @@ Everything the learner does is kept on the device (`App/AppModel.swift`).
 - A checkpoint is a graded test on its chapter (listening, words, tones, writing); 70% passes.
 - Profile shows the real streak, the words learned over four weeks and five weeks of activity.
 
+## Languages
+
+The app runs in English and in French, following the language of the phone.
+
+- Interface: `Micabo/Localizable.xcstrings`. SwiftUI literals are looked up automatically; plain `String`s shown to the
+  user are written `String(localized: "…")`.
+- Course: each `chapterNN.json` has a `chapterNN.fr.json` next to it with the same Chinese and French glosses, stories
+  and notes (`extras.fr.json` and `strokes.fr.json` likewise). `CourseLanguage` in `Content/Content.swift` picks the file.
+
 ## Accounts
 
 Sign-in is real: Apple (native sheet), Google (system web session with PKCE) and an emailed link, all through

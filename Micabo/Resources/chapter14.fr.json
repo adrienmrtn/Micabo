@@ -1,0 +1,253 @@
+{
+  "id": "c14",
+  "number": 14,
+  "title": "Les couleurs",
+  "hanzi": "第十四章",
+  "lessons": [
+    {
+      "id": "col-l01",
+      "kind": "mixed",
+      "title": "Rouge, bleu, jaune",
+      "trace": "红",
+      "words": [
+        {
+          "hanzi": "红色",
+          "pinyin": "hóngsè",
+          "meaning": "rouge",
+          "tone": 2,
+          "art": "color:E0483A"
+        },
+        {
+          "hanzi": "蓝色",
+          "pinyin": "lánsè",
+          "meaning": "bleu",
+          "tone": 2,
+          "art": "color:1376E8"
+        },
+        {
+          "hanzi": "黄色",
+          "pinyin": "huángsè",
+          "meaning": "jaune",
+          "tone": 2,
+          "art": "color:F5C043"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我喜欢红色。",
+          "pinyin": "Wǒ xǐhuan hóngsè.",
+          "meaning": "J’aime le rouge.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "红色"
+          ],
+          "literal": "je · aime · rouge"
+        }
+      ]
+    },
+    {
+      "id": "col-l02",
+      "kind": "mixed",
+      "title": "Noir, blanc, vert",
+      "trace": "白",
+      "words": [
+        {
+          "hanzi": "黑色",
+          "pinyin": "hēisè",
+          "meaning": "noir",
+          "tone": 1,
+          "art": "color:252B2F"
+        },
+        {
+          "hanzi": "白色",
+          "pinyin": "báisè",
+          "meaning": "blanc",
+          "tone": 2,
+          "art": "color:FFFFFF"
+        },
+        {
+          "hanzi": "绿色",
+          "pinyin": "lǜsè",
+          "meaning": "vert",
+          "tone": 4,
+          "art": "color:3F9B5C"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "茶是绿色的。",
+          "pinyin": "Chá shì lǜsè de.",
+          "meaning": "Le thé est vert.",
+          "tokens": [
+            "茶",
+            "是",
+            "绿色",
+            "的"
+          ],
+          "literal": "thé · est · vert · celui"
+        }
+      ]
+    },
+    {
+      "id": "col-l03",
+      "kind": "phrases",
+      "title": "Quelle couleur ?",
+      "trace": "色",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "这是什么颜色？",
+          "pinyin": "Zhè shì shénme yánsè?",
+          "meaning": "C’est de quelle couleur ?",
+          "tokens": [
+            "这",
+            "是",
+            "什么",
+            "颜色"
+          ],
+          "literal": "ceci · est · quelle · couleur"
+        },
+        {
+          "hanzi": "这是蓝色。",
+          "pinyin": "Zhè shì lánsè.",
+          "meaning": "C’est bleu.",
+          "tokens": [
+            "这",
+            "是",
+            "蓝色"
+          ],
+          "literal": "ceci · est · bleu"
+        },
+        {
+          "hanzi": "你喜欢什么颜色？",
+          "pinyin": "Nǐ xǐhuan shénme yánsè?",
+          "meaning": "Tu aimes quelle couleur ?",
+          "tokens": [
+            "你",
+            "喜欢",
+            "什么",
+            "颜色"
+          ],
+          "literal": "tu · aimes · quelle · couleur"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "这是什么颜色？",
+          "reply": "这是蓝色。"
+        }
+      ]
+    },
+    {
+      "id": "col-l04",
+      "kind": "phrases",
+      "title": "Le rouge",
+      "trace": "的",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我要红色的。",
+          "pinyin": "Wǒ yào hóngsè de.",
+          "meaning": "Je veux le rouge.",
+          "tokens": [
+            "我",
+            "要",
+            "红色",
+            "的"
+          ],
+          "literal": "je · veux · rouge · celui"
+        },
+        {
+          "hanzi": "我的衣服是黑色的。",
+          "pinyin": "Wǒ de yīfu shì hēisè de.",
+          "meaning": "Mes vêtements sont noirs.",
+          "tokens": [
+            "我的",
+            "衣服",
+            "是",
+            "黑色",
+            "的"
+          ],
+          "literal": "mes · vêtements · sont · noir · celui"
+        },
+        {
+          "hanzi": "白色的很漂亮。",
+          "pinyin": "Báisè de hěn piàoliang.",
+          "meaning": "Le blanc est joli.",
+          "tokens": [
+            "白色",
+            "的",
+            "很",
+            "漂亮"
+          ],
+          "literal": "blanc · celui · très · joli"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "De quelle couleur ?",
+    "lines": [
+      {
+        "hanzi": "我想买衣服。",
+        "pinyin": "Wǒ xiǎng mǎi yīfu.",
+        "meaning": "Je veux acheter des vêtements.",
+        "art": "image:ShopClothes"
+      },
+      {
+        "hanzi": "你喜欢什么颜色？",
+        "pinyin": "Nǐ xǐhuan shénme yánsè?",
+        "meaning": "Tu aimes quelle couleur ?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我的衣服是黑色的。",
+        "pinyin": "Wǒ de yīfu shì hēisè de.",
+        "meaning": "Mes vêtements sont noirs.",
+        "art": "color:252B2F"
+      },
+      {
+        "hanzi": "白色的很漂亮。",
+        "pinyin": "Báisè de hěn piàoliang.",
+        "meaning": "Le blanc est joli.",
+        "art": "color:FFFFFF"
+      },
+      {
+        "hanzi": "我喜欢红色。我要红色的！",
+        "pinyin": "Wǒ xǐhuan hóngsè. Wǒ yào hóngsè de!",
+        "meaning": "J’aime le rouge. Je veux le rouge !",
+        "art": "color:E0483A"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "De quelle couleur sont les vêtements de Mika en ce moment ?",
+        "options": [
+          "Noirs",
+          "Blancs",
+          "Bleus"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Mika achète lequel ?",
+        "options": [
+          "Le blanc",
+          "Le noir",
+          "Le rouge"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "note": {
+    "title": "Le rouge porte bonheur",
+    "glyph": "红",
+    "pinyin": "hóng · rouge",
+    "body": [
+      "Le rouge est la couleur de la joie et de la chance : mariages, décorations du Nouvel An et enveloppes rouges remplies d’argent, appelées 红包 (hóngbāo).",
+      "Le blanc se porte traditionnellement aux funérailles. Et une chose à éviter : écrire le nom de quelqu’un à l’encre rouge porte malheur."
+    ]
+  }
+}

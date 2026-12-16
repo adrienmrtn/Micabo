@@ -1,0 +1,211 @@
+{
+  "id": "c02",
+  "number": 2,
+  "title": "Dire bonjour",
+  "hanzi": "第二章",
+  "lessons": [
+    {
+      "id": "hello-l01",
+      "kind": "phrases",
+      "title": "Bonjour et au revoir",
+      "trace": "你",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaning": "Bonjour !",
+          "tokens": [
+            "你",
+            "好"
+          ],
+          "literal": "tu · bon"
+        },
+        {
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!",
+          "meaning": "Merci !",
+          "tokens": [
+            "谢谢"
+          ]
+        },
+        {
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!",
+          "meaning": "Au revoir !",
+          "tokens": [
+            "再",
+            "见"
+          ],
+          "literal": "encore · voir"
+        }
+      ]
+    },
+    {
+      "id": "hello-l02",
+      "kind": "phrases",
+      "title": "Je m’appelle…",
+      "trace": "叫",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我叫 Mika。",
+          "pinyin": "Wǒ jiào Mika.",
+          "meaning": "Je m’appelle Mika.",
+          "tokens": [
+            "我",
+            "叫",
+            "Mika"
+          ],
+          "literal": "je · m’appelle · Mika"
+        },
+        {
+          "hanzi": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "meaning": "Comment tu t’appelles ?",
+          "tokens": [
+            "你",
+            "叫",
+            "什么",
+            "名字"
+          ],
+          "literal": "tu · t’appelles · quoi · nom"
+        }
+      ]
+    },
+    {
+      "id": "hello-l03",
+      "kind": "phrases",
+      "title": "Comment je me sens",
+      "trace": "我",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我很好。",
+          "pinyin": "Wǒ hěn hǎo.",
+          "meaning": "Je vais bien.",
+          "tokens": [
+            "我",
+            "很",
+            "好"
+          ],
+          "literal": "je · très · bon"
+        },
+        {
+          "hanzi": "我很高兴。",
+          "pinyin": "Wǒ hěn gāoxìng.",
+          "meaning": "Je suis content.",
+          "tokens": [
+            "我",
+            "很",
+            "高兴"
+          ],
+          "literal": "je · très · content"
+        },
+        {
+          "hanzi": "你好吗？",
+          "pinyin": "Nǐ hǎo ma?",
+          "meaning": "Comment vas-tu ?",
+          "tokens": [
+            "你",
+            "好",
+            "吗"
+          ],
+          "literal": "tu · bon · ?"
+        }
+      ]
+    },
+    {
+      "id": "hello-l04",
+      "kind": "phrases",
+      "title": "Être poli",
+      "trace": "不",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "对不起！",
+          "pinyin": "Duìbuqǐ!",
+          "meaning": "Pardon !",
+          "tokens": [
+            "对不起"
+          ]
+        },
+        {
+          "hanzi": "没关系。",
+          "pinyin": "Méi guānxi.",
+          "meaning": "Ce n’est pas grave.",
+          "tokens": [
+            "没",
+            "关系"
+          ],
+          "literal": "pas de · problème"
+        },
+        {
+          "hanzi": "不客气。",
+          "pinyin": "Bú kèqi.",
+          "meaning": "De rien.",
+          "tokens": [
+            "不",
+            "客气"
+          ],
+          "literal": "pas · poli"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Mika rencontre Lin",
+    "lines": [
+      {
+        "hanzi": "你好！",
+        "pinyin": "Nǐ hǎo!",
+        "meaning": "Bonjour !",
+        "art": "image:StoryHello"
+      },
+      {
+        "hanzi": "你叫什么名字？",
+        "pinyin": "Nǐ jiào shénme míngzi?",
+        "meaning": "Comment tu t’appelles ?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我叫 Mika。你好吗？",
+        "pinyin": "Wǒ jiào Mika. Nǐ hǎo ma?",
+        "meaning": "Je m’appelle Mika. Comment vas-tu ?",
+        "art": "mika:happy"
+      },
+      {
+        "hanzi": "我很好，谢谢！",
+        "pinyin": "Wǒ hěn hǎo, xièxie!",
+        "meaning": "Je vais bien, merci !",
+        "art": "mika:wink"
+      },
+      {
+        "hanzi": "我很高兴。再见！",
+        "pinyin": "Wǒ hěn gāoxìng. Zàijiàn!",
+        "meaning": "Je suis content. Au revoir !",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Que demande Lin en premier ?",
+        "options": [
+          "Le nom de Mika",
+          "L’âge de Mika",
+          "D’où vient Mika"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Comment finit l’histoire ?",
+        "options": [
+          "Par « pardon »",
+          "Par « au revoir »",
+          "Par « bonjour »"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

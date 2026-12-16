@@ -1,0 +1,268 @@
+{
+  "id": "c04",
+  "number": 4,
+  "title": "Ma famille",
+  "hanzi": "第四章",
+  "lessons": [
+    {
+      "id": "fam-l01",
+      "kind": "mixed",
+      "title": "Maman et papa",
+      "trace": "家",
+      "words": [
+        {
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "meaning": "maman",
+          "tone": 1,
+          "art": "image:FamMum"
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bàba",
+          "meaning": "papa",
+          "tone": 4,
+          "art": "image:FamDad"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaning": "maison, famille",
+          "tone": 1,
+          "art": "image:FamHome"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这是我妈妈。",
+          "pinyin": "Zhè shì wǒ māma.",
+          "meaning": "C’est ma maman.",
+          "tokens": [
+            "这",
+            "是",
+            "我",
+            "妈妈"
+          ],
+          "literal": "ceci · est · mon · maman"
+        },
+        {
+          "hanzi": "这是我爸爸。",
+          "pinyin": "Zhè shì wǒ bàba.",
+          "meaning": "C’est mon papa.",
+          "tokens": [
+            "这",
+            "是",
+            "我",
+            "爸爸"
+          ],
+          "literal": "ceci · est · mon · papa"
+        }
+      ]
+    },
+    {
+      "id": "fam-l02",
+      "kind": "mixed",
+      "title": "Frères et sœurs",
+      "trace": "哥",
+      "words": [
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gēge",
+          "meaning": "grand frère",
+          "tone": 1,
+          "art": "image:FamBigBro"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiějie",
+          "meaning": "grande sœur",
+          "tone": 3,
+          "art": "image:FamBigSis"
+        },
+        {
+          "hanzi": "弟弟",
+          "pinyin": "dìdi",
+          "meaning": "petit frère",
+          "tone": 4,
+          "art": "image:FamLittleBro"
+        },
+        {
+          "hanzi": "妹妹",
+          "pinyin": "mèimei",
+          "meaning": "petite sœur",
+          "tone": 4,
+          "art": "image:FamLittleSis"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "这是我哥哥。",
+          "pinyin": "Zhè shì wǒ gēge.",
+          "meaning": "C’est mon grand frère.",
+          "tokens": [
+            "这",
+            "是",
+            "我",
+            "哥哥"
+          ],
+          "literal": "ceci · est · mon · grand frère"
+        }
+      ]
+    },
+    {
+      "id": "fam-l03",
+      "kind": "phrases",
+      "title": "J’ai…",
+      "trace": "有",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "我有一个哥哥。",
+          "pinyin": "Wǒ yǒu yí ge gēge.",
+          "meaning": "J’ai un grand frère.",
+          "tokens": [
+            "我",
+            "有",
+            "一个",
+            "哥哥"
+          ],
+          "literal": "je · ai · un · grand frère"
+        },
+        {
+          "hanzi": "你有弟弟吗？",
+          "pinyin": "Nǐ yǒu dìdi ma?",
+          "meaning": "Tu as un petit frère ?",
+          "tokens": [
+            "你",
+            "有",
+            "弟弟",
+            "吗"
+          ],
+          "literal": "tu · as · petit frère · ?"
+        },
+        {
+          "hanzi": "我没有弟弟。",
+          "pinyin": "Wǒ méiyǒu dìdi.",
+          "meaning": "Je n’ai pas de petit frère.",
+          "tokens": [
+            "我",
+            "没有",
+            "弟弟"
+          ],
+          "literal": "je · n’ai pas · petit frère"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你有弟弟吗？",
+          "reply": "我没有弟弟。"
+        }
+      ]
+    },
+    {
+      "id": "fam-l04",
+      "kind": "phrases",
+      "title": "Qui est-ce ?",
+      "trace": "他",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "他是谁？",
+          "pinyin": "Tā shì shéi?",
+          "meaning": "Qui est-il ?",
+          "tokens": [
+            "他",
+            "是",
+            "谁"
+          ],
+          "literal": "il · est · qui"
+        },
+        {
+          "hanzi": "他是我爸爸。",
+          "pinyin": "Tā shì wǒ bàba.",
+          "meaning": "C’est mon papa.",
+          "tokens": [
+            "他",
+            "是",
+            "我",
+            "爸爸"
+          ],
+          "literal": "il · est · mon · papa"
+        },
+        {
+          "hanzi": "她是我姐姐。",
+          "pinyin": "Tā shì wǒ jiějie.",
+          "meaning": "C’est ma grande sœur.",
+          "tokens": [
+            "她",
+            "是",
+            "我",
+            "姐姐"
+          ],
+          "literal": "elle · est · mon · grande sœur"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "他是谁？",
+          "reply": "他是我爸爸。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Une photo de famille",
+    "lines": [
+      {
+        "hanzi": "这是我家。",
+        "pinyin": "Zhè shì wǒ jiā.",
+        "meaning": "C’est ma famille.",
+        "art": "image:FamHome"
+      },
+      {
+        "hanzi": "这是我妈妈，这是我爸爸。",
+        "pinyin": "Zhè shì wǒ māma, zhè shì wǒ bàba.",
+        "meaning": "C’est ma maman, c’est mon papa.",
+        "art": "image:FamMum"
+      },
+      {
+        "hanzi": "我有一个哥哥。",
+        "pinyin": "Wǒ yǒu yí ge gēge.",
+        "meaning": "J’ai un grand frère.",
+        "art": "image:FamBigBro"
+      },
+      {
+        "hanzi": "我没有弟弟。",
+        "pinyin": "Wǒ méiyǒu dìdi.",
+        "meaning": "Je n’ai pas de petit frère.",
+        "art": "image:FamLittleBro"
+      },
+      {
+        "hanzi": "她是谁？她是我姐姐。",
+        "pinyin": "Tā shì shéi? Tā shì wǒ jiějie.",
+        "meaning": "Qui est-elle ? C’est ma grande sœur.",
+        "art": "image:FamBigSis"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Qui manque dans cette famille ?",
+        "options": [
+          "Un grand frère",
+          "Un petit frère",
+          "Une grande sœur"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Qui est 她 sur la dernière image ?",
+        "options": [
+          "La maman",
+          "La grande sœur",
+          "La petite sœur"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

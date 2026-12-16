@@ -1,0 +1,255 @@
+{
+  "id": "c19",
+  "number": 19,
+  "title": "Les loisirs",
+  "hanzi": "第十九章",
+  "lessons": [
+    {
+      "id": "hob-l01",
+      "kind": "mixed",
+      "title": "Chanter et danser",
+      "trace": "唱",
+      "words": [
+        {
+          "hanzi": "唱歌",
+          "pinyin": "chànggē",
+          "meaning": "chanter",
+          "tone": 4,
+          "art": "image:HobbySing"
+        },
+        {
+          "hanzi": "跳舞",
+          "pinyin": "tiàowǔ",
+          "meaning": "danser",
+          "tone": 4,
+          "art": "image:HobbyDance"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我喜欢唱歌。",
+          "pinyin": "Wǒ xǐhuan chànggē.",
+          "meaning": "J’aime chanter.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "唱歌"
+          ],
+          "literal": "je · aime · chanter"
+        },
+        {
+          "hanzi": "我不会跳舞。",
+          "pinyin": "Wǒ bú huì tiàowǔ.",
+          "meaning": "Je ne sais pas danser.",
+          "tokens": [
+            "我",
+            "不会",
+            "跳舞"
+          ],
+          "literal": "je · ne sais pas · danser"
+        }
+      ]
+    },
+    {
+      "id": "hob-l02",
+      "kind": "mixed",
+      "title": "Le sport",
+      "trace": "跑",
+      "words": [
+        {
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "meaning": "nager",
+          "tone": 2,
+          "art": "image:HobbySwim"
+        },
+        {
+          "hanzi": "跑步",
+          "pinyin": "pǎobù",
+          "meaning": "courir",
+          "tone": 3,
+          "art": "image:HobbyRun"
+        },
+        {
+          "hanzi": "打篮球",
+          "pinyin": "dǎ lánqiú",
+          "meaning": "jouer au basket",
+          "tone": 3,
+          "art": "image:HobbyBasketball"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我每天跑步。",
+          "pinyin": "Wǒ měitiān pǎobù.",
+          "meaning": "Je cours tous les jours.",
+          "tokens": [
+            "我",
+            "每天",
+            "跑步"
+          ],
+          "literal": "je · tous les jours · courir"
+        }
+      ]
+    },
+    {
+      "id": "hob-l03",
+      "kind": "phrases",
+      "title": "Qu’est-ce que tu aimes faire ?",
+      "trace": "打",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你喜欢做什么？",
+          "pinyin": "Nǐ xǐhuan zuò shénme?",
+          "meaning": "Qu’est-ce que tu aimes faire ?",
+          "tokens": [
+            "你",
+            "喜欢",
+            "做",
+            "什么"
+          ],
+          "literal": "tu · aimes · faire · quoi"
+        },
+        {
+          "hanzi": "我喜欢游泳。",
+          "pinyin": "Wǒ xǐhuan yóuyǒng.",
+          "meaning": "J’aime nager.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "游泳"
+          ],
+          "literal": "je · aime · nager"
+        },
+        {
+          "hanzi": "我喜欢看电影。",
+          "pinyin": "Wǒ xǐhuan kàn diànyǐng.",
+          "meaning": "J’aime regarder des films.",
+          "tokens": [
+            "我",
+            "喜欢",
+            "看",
+            "电影"
+          ],
+          "literal": "je · aime · regarder · film"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你喜欢做什么？",
+          "reply": "我喜欢游泳。"
+        }
+      ]
+    },
+    {
+      "id": "hob-l04",
+      "kind": "phrases",
+      "title": "Ensemble",
+      "trace": "电",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你会打篮球吗？",
+          "pinyin": "Nǐ huì dǎ lánqiú ma?",
+          "meaning": "Tu sais jouer au basket ?",
+          "tokens": [
+            "你",
+            "会",
+            "打篮球",
+            "吗"
+          ],
+          "literal": "tu · sais · jouer au basket · ?"
+        },
+        {
+          "hanzi": "我会，我们一起打吧！",
+          "pinyin": "Wǒ huì, wǒmen yìqǐ dǎ ba!",
+          "meaning": "Je sais, jouons ensemble !",
+          "tokens": [
+            "我",
+            "会",
+            "我们",
+            "一起",
+            "打",
+            "吧"
+          ],
+          "literal": "je · sais · nous · ensemble · jouer · allez"
+        },
+        {
+          "hanzi": "我们去看电影吧！",
+          "pinyin": "Wǒmen qù kàn diànyǐng ba!",
+          "meaning": "Allons voir un film !",
+          "tokens": [
+            "我们",
+            "去",
+            "看",
+            "电影",
+            "吧"
+          ],
+          "literal": "nous · aller · regarder · film · allez"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你会打篮球吗？",
+          "reply": "我会，我们一起打吧！"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Le week-end",
+    "lines": [
+      {
+        "hanzi": "你喜欢做什么？",
+        "pinyin": "Nǐ xǐhuan zuò shénme?",
+        "meaning": "Qu’est-ce que tu aimes faire ?",
+        "art": "mika:thinking"
+      },
+      {
+        "hanzi": "我喜欢游泳。",
+        "pinyin": "Wǒ xǐhuan yóuyǒng.",
+        "meaning": "J’aime nager.",
+        "art": "image:HobbySwim"
+      },
+      {
+        "hanzi": "我每天跑步。",
+        "pinyin": "Wǒ měitiān pǎobù.",
+        "meaning": "Je cours tous les jours.",
+        "art": "image:HobbyRun"
+      },
+      {
+        "hanzi": "我不会跳舞。",
+        "pinyin": "Wǒ bú huì tiàowǔ.",
+        "meaning": "Je ne sais pas danser.",
+        "art": "image:HobbyDance"
+      },
+      {
+        "hanzi": "你会打篮球吗？我们一起打吧！",
+        "pinyin": "Nǐ huì dǎ lánqiú ma? Wǒmen yìqǐ dǎ ba!",
+        "meaning": "Tu sais jouer au basket ? Jouons ensemble !",
+        "art": "image:HobbyBasketball"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Que fait Mika tous les jours ?",
+        "options": [
+          "Nager",
+          "Courir",
+          "Danser"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Qu’est-ce que Mika ne sait pas faire ?",
+        "options": [
+          "Danser",
+          "Nager",
+          "Jouer au basket"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

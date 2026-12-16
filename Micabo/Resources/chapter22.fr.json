@@ -1,0 +1,285 @@
+{
+  "id": "c22",
+  "number": 22,
+  "title": "Hier et demain",
+  "hanzi": "第二十二章",
+  "lessons": [
+    {
+      "id": "past-l01",
+      "kind": "phrases",
+      "title": "C’est fait !",
+      "trace": "没",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你吃了吗？",
+          "pinyin": "Nǐ chī le ma?",
+          "meaning": "Tu as mangé ?",
+          "tokens": [
+            "你",
+            "吃",
+            "了",
+            "吗"
+          ],
+          "literal": "tu · manger · fait · ?"
+        },
+        {
+          "hanzi": "我吃了。",
+          "pinyin": "Wǒ chī le.",
+          "meaning": "J’ai mangé.",
+          "tokens": [
+            "我",
+            "吃",
+            "了"
+          ],
+          "literal": "je · manger · fait"
+        },
+        {
+          "hanzi": "我没吃。",
+          "pinyin": "Wǒ méi chī.",
+          "meaning": "Je n’ai pas mangé.",
+          "tokens": [
+            "我",
+            "没",
+            "吃"
+          ],
+          "literal": "je · ne pas · manger"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你吃了吗？",
+          "reply": "我吃了。"
+        }
+      ]
+    },
+    {
+      "id": "past-l02",
+      "kind": "phrases",
+      "title": "Hier",
+      "trace": "昨",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "昨天你去哪儿了？",
+          "pinyin": "Zuótiān nǐ qù nǎr le?",
+          "meaning": "Tu es allé(e) où hier ?",
+          "tokens": [
+            "昨天",
+            "你",
+            "去",
+            "哪儿",
+            "了"
+          ],
+          "literal": "hier · tu · aller · où · fait"
+        },
+        {
+          "hanzi": "昨天我去了商店。",
+          "pinyin": "Zuótiān wǒ qù le shāngdiàn.",
+          "meaning": "Hier, je suis allé(e) au magasin.",
+          "tokens": [
+            "昨天",
+            "我",
+            "去",
+            "了",
+            "商店"
+          ],
+          "literal": "hier · je · aller · fait · magasin"
+        },
+        {
+          "hanzi": "我买了一本书。",
+          "pinyin": "Wǒ mǎi le yì běn shū.",
+          "meaning": "J’ai acheté un livre.",
+          "tokens": [
+            "我",
+            "买",
+            "了",
+            "一本",
+            "书"
+          ],
+          "literal": "je · acheter · fait · un · livre"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "昨天你去哪儿了？",
+          "reply": "昨天我去了商店。"
+        }
+      ]
+    },
+    {
+      "id": "past-l03",
+      "kind": "phrases",
+      "title": "Les projets",
+      "trace": "明",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "明天你要做什么？",
+          "pinyin": "Míngtiān nǐ yào zuò shénme?",
+          "meaning": "Qu’est-ce que tu vas faire demain ?",
+          "tokens": [
+            "明天",
+            "你",
+            "要",
+            "做",
+            "什么"
+          ],
+          "literal": "demain · tu · vas · faire · quoi"
+        },
+        {
+          "hanzi": "明天我要去学校。",
+          "pinyin": "Míngtiān wǒ yào qù xuéxiào.",
+          "meaning": "Demain, je vais à l’école.",
+          "tokens": [
+            "明天",
+            "我",
+            "要",
+            "去",
+            "学校"
+          ],
+          "literal": "demain · je · vais · aller · école"
+        },
+        {
+          "hanzi": "我要学习中文。",
+          "pinyin": "Wǒ yào xuéxí Zhōngwén.",
+          "meaning": "Je vais étudier le chinois.",
+          "tokens": [
+            "我",
+            "要",
+            "学习",
+            "中文"
+          ],
+          "literal": "je · vais · étudier · chinois"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "明天你要做什么？",
+          "reply": "明天我要去学校。"
+        }
+      ]
+    },
+    {
+      "id": "past-l04",
+      "kind": "mixed",
+      "title": "Cette année, l’année prochaine",
+      "trace": "年",
+      "words": [
+        {
+          "hanzi": "今年",
+          "pinyin": "jīnnián",
+          "meaning": "cette année",
+          "tone": 1,
+          "art": "symbol:calendar"
+        },
+        {
+          "hanzi": "明年",
+          "pinyin": "míngnián",
+          "meaning": "l’année prochaine",
+          "tone": 2,
+          "art": "symbol:calendar.badge.plus"
+        },
+        {
+          "hanzi": "去年",
+          "pinyin": "qùnián",
+          "meaning": "l’année dernière",
+          "tone": 4,
+          "art": "symbol:clock.arrow.circlepath"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "明年我想去中国。",
+          "pinyin": "Míngnián wǒ xiǎng qù Zhōngguó.",
+          "meaning": "L’année prochaine, je veux aller en Chine.",
+          "tokens": [
+            "明年",
+            "我",
+            "想",
+            "去",
+            "中国"
+          ],
+          "literal": "l’année prochaine · je · voudrais · aller · Chine"
+        },
+        {
+          "hanzi": "去年我去了法国。",
+          "pinyin": "Qùnián wǒ qù le Fǎguó.",
+          "meaning": "L’année dernière, je suis allé(e) en France.",
+          "tokens": [
+            "去年",
+            "我",
+            "去",
+            "了",
+            "法国"
+          ],
+          "literal": "l’année dernière · je · aller · fait · France"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Une année de voyages",
+    "lines": [
+      {
+        "hanzi": "去年我去了法国。",
+        "pinyin": "Qùnián wǒ qù le Fǎguó.",
+        "meaning": "L’année dernière, je suis allé(e) en France.",
+        "art": "emoji:🇫🇷"
+      },
+      {
+        "hanzi": "昨天我去了商店。我买了一本书。",
+        "pinyin": "Zuótiān wǒ qù le shāngdiàn. Wǒ mǎi le yì běn shū.",
+        "meaning": "Hier, je suis allé(e) au magasin. J’ai acheté un livre.",
+        "art": "image:ShopBook"
+      },
+      {
+        "hanzi": "今年我学习中文。",
+        "pinyin": "Jīnnián wǒ xuéxí Zhōngwén.",
+        "meaning": "Cette année, j’étudie le chinois.",
+        "art": "image:VerbStudy"
+      },
+      {
+        "hanzi": "明年我想去中国。",
+        "pinyin": "Míngnián wǒ xiǎng qù Zhōngguó.",
+        "meaning": "L’année prochaine, je veux aller en Chine.",
+        "art": "image:MovePlane"
+      },
+      {
+        "hanzi": "我会说中文！太好了！",
+        "pinyin": "Wǒ huì shuō Zhōngwén! Tài hǎo le!",
+        "meaning": "Je sais parler chinois ! Super !",
+        "art": "mika:bravo"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Où Mika a voyagé l’année dernière ?",
+        "options": [
+          "En Chine",
+          "En France",
+          "Aux États-Unis"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Qu’est-ce que Mika a acheté hier ?",
+        "options": [
+          "Un téléphone",
+          "Des vêtements",
+          "Un livre"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "note": {
+    "title": "Les douze animaux",
+    "glyph": "马",
+    "pinyin": "mǎ · cheval",
+    "body": [
+      "Chaque année appartient à l’un des douze animaux : rat, bœuf, tigre, lapin, dragon, serpent, cheval, chèvre, singe, coq, chien et cochon. Puis le cycle recommence.",
+      "On demande 你属什么？ (« Quel est ton animal ? »). C’est aussi une façon discrète de deviner l’âge de quelqu’un. Tu connais déjà l’un des douze : 马."
+    ]
+  }
+}

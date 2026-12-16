@@ -1,0 +1,282 @@
+{
+  "id": "c27",
+  "number": 27,
+  "title": "En ville",
+  "hanzi": "第二十七章",
+  "lessons": [
+    {
+      "id": "city-l01",
+      "kind": "mixed",
+      "title": "Pékin",
+      "trace": "北",
+      "words": [
+        {
+          "hanzi": "北京",
+          "pinyin": "Běijīng",
+          "meaning": "Pékin",
+          "tone": 3,
+          "art": "image:CityBeijing",
+          "hint": "« Capitale du Nord »."
+        },
+        {
+          "hanzi": "饭店",
+          "pinyin": "fàndiàn",
+          "meaning": "restaurant, hôtel",
+          "tone": 4,
+          "art": "image:CityRestaurant"
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我想去北京。",
+          "pinyin": "Wǒ xiǎng qù Běijīng.",
+          "meaning": "Je voudrais aller à Pékin.",
+          "tokens": [
+            "我",
+            "想",
+            "去",
+            "北京"
+          ],
+          "literal": "je · voudrais · aller · Pékin"
+        },
+        {
+          "hanzi": "北京很大。",
+          "pinyin": "Běijīng hěn dà.",
+          "meaning": "Pékin est grand.",
+          "tokens": [
+            "北京",
+            "很",
+            "大"
+          ],
+          "literal": "Pékin · très · grand"
+        },
+        {
+          "hanzi": "这个饭店很好。",
+          "pinyin": "Zhège fàndiàn hěn hǎo.",
+          "meaning": "Ce restaurant est bon.",
+          "tokens": [
+            "这个",
+            "饭店",
+            "很",
+            "好"
+          ],
+          "literal": "ce · restaurant · très · bon"
+        }
+      ]
+    },
+    {
+      "id": "city-l02",
+      "kind": "mixed",
+      "title": "En taxi",
+      "trace": "出",
+      "words": [
+        {
+          "hanzi": "出租车",
+          "pinyin": "chūzūchē",
+          "meaning": "taxi",
+          "tone": 1,
+          "art": "image:CityTaxi",
+          "hint": "« Voiture à louer »."
+        }
+      ],
+      "sentences": [
+        {
+          "hanzi": "我坐出租车去饭店。",
+          "pinyin": "Wǒ zuò chūzūchē qù fàndiàn.",
+          "meaning": "Je prends un taxi pour aller au restaurant.",
+          "tokens": [
+            "我",
+            "坐",
+            "出租车",
+            "去",
+            "饭店"
+          ],
+          "literal": "je · m’assois · taxi · vais · restaurant"
+        },
+        {
+          "hanzi": "出租车很贵。",
+          "pinyin": "Chūzūchē hěn guì.",
+          "meaning": "Les taxis sont chers.",
+          "tokens": [
+            "出租车",
+            "很",
+            "贵"
+          ],
+          "literal": "taxi · très · cher"
+        },
+        {
+          "hanzi": "我们坐出租车吧！",
+          "pinyin": "Wǒmen zuò chūzūchē ba!",
+          "meaning": "On prend un taxi !",
+          "tokens": [
+            "我们",
+            "坐",
+            "出租车",
+            "吧"
+          ],
+          "literal": "nous · nous asseyons · taxi · allez"
+        }
+      ]
+    },
+    {
+      "id": "city-l03",
+      "kind": "phrases",
+      "title": "Tu habites où ?",
+      "trace": "住",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你住在哪儿？",
+          "pinyin": "Nǐ zhù zài nǎr?",
+          "meaning": "Tu habites où ?",
+          "tokens": [
+            "你",
+            "住",
+            "在",
+            "哪儿"
+          ],
+          "literal": "tu · habites · à · où"
+        },
+        {
+          "hanzi": "我住在北京。",
+          "pinyin": "Wǒ zhù zài Běijīng.",
+          "meaning": "J’habite à Pékin.",
+          "tokens": [
+            "我",
+            "住",
+            "在",
+            "北京"
+          ],
+          "literal": "je · habite · à · Pékin"
+        },
+        {
+          "hanzi": "我朋友住在学校。",
+          "pinyin": "Wǒ péngyou zhù zài xuéxiào.",
+          "meaning": "Mon ami habite à l’école.",
+          "tokens": [
+            "我",
+            "朋友",
+            "住",
+            "在",
+            "学校"
+          ],
+          "literal": "je · ami · habite · à · école"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你住在哪儿？",
+          "reply": "我住在北京。"
+        }
+      ]
+    },
+    {
+      "id": "city-l04",
+      "kind": "phrases",
+      "title": "Rentrer à la maison",
+      "trace": "回",
+      "words": [],
+      "sentences": [
+        {
+          "hanzi": "你几点回家？",
+          "pinyin": "Nǐ jǐ diǎn huí jiā?",
+          "meaning": "Tu rentres à quelle heure ?",
+          "tokens": [
+            "你",
+            "几",
+            "点",
+            "回",
+            "家"
+          ],
+          "literal": "tu · combien · heure · rentres · maison"
+        },
+        {
+          "hanzi": "我六点回家。",
+          "pinyin": "Wǒ liù diǎn huí jiā.",
+          "meaning": "Je rentre à six heures.",
+          "tokens": [
+            "我",
+            "六",
+            "点",
+            "回",
+            "家"
+          ],
+          "literal": "je · six · heure · rentre · maison"
+        },
+        {
+          "hanzi": "我回家了！",
+          "pinyin": "Wǒ huí jiā le!",
+          "meaning": "Je suis à la maison !",
+          "tokens": [
+            "我",
+            "回",
+            "家",
+            "了"
+          ],
+          "literal": "je · rentre · maison · maintenant"
+        }
+      ],
+      "dialogues": [
+        {
+          "ask": "你几点回家？",
+          "reply": "我六点回家。"
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Une soirée à Pékin",
+    "lines": [
+      {
+        "hanzi": "我住在北京。",
+        "pinyin": "Wǒ zhù zài Běijīng.",
+        "meaning": "J’habite à Pékin.",
+        "art": "image:CityBeijing"
+      },
+      {
+        "hanzi": "今天我坐出租车去饭店。",
+        "pinyin": "Jīntiān wǒ zuò chūzūchē qù fàndiàn.",
+        "meaning": "Aujourd’hui, je prends un taxi pour aller au restaurant.",
+        "art": "image:CityTaxi"
+      },
+      {
+        "hanzi": "饭店的菜很好吃。",
+        "pinyin": "Fàndiàn de cài hěn hǎochī.",
+        "meaning": "Les plats du restaurant sont délicieux.",
+        "art": "image:CityRestaurant"
+      },
+      {
+        "hanzi": "出租车很贵！",
+        "pinyin": "Chūzūchē hěn guì!",
+        "meaning": "Le taxi est cher !",
+        "art": "mika:surprised"
+      },
+      {
+        "hanzi": "我九点回家。",
+        "pinyin": "Wǒ jiǔ diǎn huí jiā.",
+        "meaning": "Je rentre à neuf heures.",
+        "art": "image:FamHome"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Comment est-ce que Mika va au restaurant ?",
+        "options": [
+          "En métro",
+          "En taxi",
+          "En train"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "À quelle heure est-ce que Mika rentre ?",
+        "options": [
+          "Six",
+          "Sept",
+          "Neuf"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}
