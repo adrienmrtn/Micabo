@@ -120,7 +120,7 @@ struct LessonFlowView: View {
     private var endScreen: some View {
         switch mode {
         case .lesson(let lesson):
-            LessonCompleteView(lesson: lesson, earned: earned) { dismiss() }
+            LessonCompleteView(lesson: lesson, earned: earned, correct: correctCount, total: results.count) { dismiss() }
         case .review:
             ReviewCompleteView(correct: correctCount, total: results.count) { dismiss() }
         case .checkpoint(let chapter):
