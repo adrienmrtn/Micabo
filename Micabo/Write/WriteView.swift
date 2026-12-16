@@ -11,27 +11,27 @@ struct WriteCharacter: Identifiable, Hashable {
 
     var id: String { hanzi }
 
-    /// Placeholder set until the character catalogue exists.
-    static let featured = WriteCharacter(hanzi: "碗", pinyin: "wǎn", meaning: "bowl", strokes: 13, stage: .new)
-
-    static let samples: [WriteCharacter] = [
-        WriteCharacter(hanzi: "你", pinyin: "nǐ", meaning: "you", strokes: 7, stage: .mastered),
-        WriteCharacter(hanzi: "好", pinyin: "hǎo", meaning: "good", strokes: 6, stage: .mastered),
-        WriteCharacter(hanzi: "我", pinyin: "wǒ", meaning: "I, me", strokes: 7, stage: .mastered),
-        WriteCharacter(hanzi: "一", pinyin: "yī", meaning: "one", strokes: 1, stage: .mastered),
-        WriteCharacter(hanzi: "要", pinyin: "yào", meaning: "to want", strokes: 9, stage: .practising),
-        WriteCharacter(hanzi: "茶", pinyin: "chá", meaning: "tea", strokes: 9, stage: .practising),
-        WriteCharacter(hanzi: "米", pinyin: "mǐ", meaning: "rice", strokes: 6, stage: .practising),
-        WriteCharacter(hanzi: "饭", pinyin: "fàn", meaning: "meal", strokes: 7, stage: .practising),
-        featured,
-        WriteCharacter(hanzi: "面", pinyin: "miàn", meaning: "noodles", strokes: 9, stage: .new),
-        WriteCharacter(hanzi: "吃", pinyin: "chī", meaning: "to eat", strokes: 6, stage: .new),
-        WriteCharacter(hanzi: "喝", pinyin: "hē", meaning: "to drink", strokes: 12, stage: .new),
-        WriteCharacter(hanzi: "买", pinyin: "mǎi", stage: .locked),
-        WriteCharacter(hanzi: "卖", pinyin: "mài", stage: .locked),
-        WriteCharacter(hanzi: "钱", pinyin: "qián", stage: .locked),
-        WriteCharacter(hanzi: "多", pinyin: "duō", stage: .locked)
-    ]
+    /// Builds the entry for one character from the stroke data and the learner's practice count.
+    static func make(_ hanzi: String, written: Int, unlocked: Bool) -> WriteCharacter {
+        let data = StrokeStore.shared.strokes(for: hanzi)
+        let stage: Stage
+        if !unlocked {
+            stage = .locked
+        } else if written >= 3 {
+            stage = .mastered
+        } else if written >= 1 {
+            stage = .practising
+        } else {
+            stage = .new
+        }
+        return WriteCharacter(
+            hanzi: hanzi,
+            pinyin: data?.pinyin ?? "",
+            meaning: data?.meaning ?? "",
+            strokes: data?.count ?? 1,
+            stage: stage
+        )
+    }
 }
 
 /// Write tab: the character collection and the entry point to tracing.
@@ -42,17 +42,42 @@ struct WriteView: View {
 
     private let columns = Array(repeating: GridItem(.flexible(), spacing: 10), count: 4)
 
+    /// Unlocked characters, then the next few the course will teach.
+    private var characters: [WriteCharacter] {
+        let unlocked = model.learnedCharacters
+        let upcoming = ContentStore.shared.writableCharacters.filter { !unlocked.contains($0) }.prefix(8)
+        return unlocked.map { WriteCharacter.make($0, written: model.written[$0] ?? 0, unlocked: true) }
+            + upcoming.map { WriteCharacter.make($0, written: 0, unlocked: false) }
+    }
+
+    /// The character to practise next: the least practised one, newest first on a tie.
+    private var featured: WriteCharacter? {
+        let unlocked = characters.filter { $0.stage != .locked }
+        let fewest = unlocked.map { model.written[$0.hanzi] ?? 0 }.min() ?? 0
+        return unlocked.last { (model.written[$0.hanzi] ?? 0) == fewest }
+    }
+
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 0) {
-                    Text("12 of 150 HSK 1 characters")
+                    Text("\(model.learnedCharacters.count) of \(ContentStore.shared.writableCharacters.count) characters unlocked")
                         .font(.mi(13, .bold))
                         .foregroundStyle(Color.miMuted)
 
-                    featuredCard
-                        .padding(.top, 14)
-                        .appearUp(delay: 0.05)
+                    if let featured {
+                        featuredCard(featured)
+                            .padding(.top, 14)
+                            .appearUp(delay: 0.05)
+                    } else {
+                        Text("Finish your first lesson to unlock your first character.")
+                            .font(.mi(15, .bold))
+                            .foregroundStyle(Color.miInk2)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .padding(16)
+                            .background(Color.miBlueSoft, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+                            .padding(.top, 14)
+                    }
 
                     HStack(alignment: .firstTextBaseline) {
                         Text("Your characters")
@@ -68,7 +93,7 @@ struct WriteView: View {
                     .padding(.top, 22)
 
                     LazyVGrid(columns: columns, spacing: 10) {
-                        ForEach(Array(WriteCharacter.samples.enumerated()), id: \.element.id) { index, character in
+                        ForEach(Array(characters.enumerated()), id: \.element.id) { index, character in
                             cell(character)
                                 .appearUp(delay: 0.1 + Double(index) * 0.02)
                         }
@@ -91,9 +116,8 @@ struct WriteView: View {
         }
     }
 
-    private var featuredCard: some View {
-        let character = WriteCharacter.featured
-        return HStack(spacing: 16) {
+    private func featuredCard(_ character: WriteCharacter) -> some View {
+        HStack(spacing: 16) {
             ZStack {
                 RoundedRectangle(cornerRadius: 14, style: .continuous).fill(.white)
                 TianGrid().padding(6)
@@ -104,7 +128,7 @@ struct WriteView: View {
             .frame(width: 96, height: 96)
 
             VStack(alignment: .leading, spacing: 2) {
-                Eyebrow("From today's lesson")
+                Eyebrow(character.stage == .new ? "New character" : "Keep practising")
                 Text("\(character.pinyin) · \(character.meaning)")
                     .font(.mi(20, .black))
                     .foregroundStyle(Color.miInk)
@@ -203,15 +227,18 @@ struct WritePracticeView: View {
 
     @Environment(\.dismiss) private var dismiss
     @State private var strokes: [[CGPoint]] = []
+    @EnvironmentObject private var model: AppModel
     @State private var showGuide = true
     @State private var demo = 0
+    @State private var misses = 0
 
     private var finished: Bool { strokes.count >= character.strokes }
 
     private var tip: String {
-        character.hanzi == "碗"
-            ? "石 means stone, 宛 gives the sound wǎn. Start with the stone part."
-            : "Go slowly. Following the stroke order makes characters easier to remember."
+        if misses >= 3 {
+            return "Tap “Show me” to watch the order, then try again. The orange stroke is the one to draw next."
+        }
+        return "Draw the strokes in order. Each one snaps into place when it is right."
     }
 
     var body: some View {
@@ -245,8 +272,10 @@ struct WritePracticeView: View {
             .padding(.horizontal, 24)
             .padding(.top, 14)
 
-            TraceBoard(character: character.hanzi, showGuide: showGuide, strokes: $strokes, demoTrigger: demo)
-                .frame(maxWidth: 320)
+            TraceBoard(character: character.hanzi, showGuide: showGuide, strokes: $strokes, demoTrigger: demo) {
+                misses += 1
+            }
+            .frame(maxWidth: 320)
                 .padding(.horizontal, 24)
                 .padding(.top, 16)
 
@@ -287,7 +316,10 @@ struct WritePracticeView: View {
         }
         .background(Color.white)
         .onChange(of: finished) { _, done in
-            if done { Haptics.success() }
+            if done {
+                Haptics.success()
+                model.markWritten(character.hanzi)
+            }
         }
     }
 

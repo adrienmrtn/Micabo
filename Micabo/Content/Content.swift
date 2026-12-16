@@ -90,6 +90,25 @@ final class ContentStore {
         chapters.flatMap { $0.lessons }
     }
 
+    /// The sentence written with these characters, if the course has one.
+    func sentence(_ hanzi: String) -> Sentence? {
+        for lesson in lessons {
+            if let found = lesson.sentences.first(where: { $0.hanzi == hanzi }) { return found }
+        }
+        return nil
+    }
+
+    /// Every character the course teaches to write, in course order, without repeats.
+    var writableCharacters: [String] {
+        var seen: Set<String> = []
+        var result: [String] = []
+        for lesson in lessons where !lesson.trace.isEmpty && !seen.contains(lesson.trace) {
+            seen.insert(lesson.trace)
+            result.append(lesson.trace)
+        }
+        return result
+    }
+
     /// The lessons that come before this one, oldest first.
     func lessonsBefore(_ lesson: Lesson) -> [Lesson] {
         var result: [Lesson] = []
@@ -108,8 +127,17 @@ final class ContentStore {
 struct CharacterStrokes: Codable {
     let strokes: [String]
     let medians: [[[Double]]]
+    /// Reading and short meaning of the character on its own.
+    var pinyin: String? = nil
+    var meaning: String? = nil
 
     var count: Int { strokes.count }
+
+    /// Centre line of one stroke as points in the unit square, in writing direction.
+    func medianPoints(_ index: Int) -> [CGPoint] {
+        guard medians.indices.contains(index) else { return [] }
+        return medians[index].filter { $0.count >= 2 }.map { CGPoint(x: $0[0], y: $0[1]) }
+    }
 
     /// The filled shape of one stroke.
     func outline(_ index: Int, side: CGFloat) -> Path {

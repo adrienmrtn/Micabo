@@ -47,13 +47,21 @@ The Xcode project uses a synchronized folder, so any file added under `Micabo/` 
 - Chinese audio uses the system voice (`AVSpeechSynthesizer`) until real recordings exist.
 - Daily reminders are real local notifications (`UNUserNotificationCenter`).
 
+## Progress
+
+Everything the learner does is kept on the device (`App/AppModel.swift`).
+
+- Review uses spaced repetition: each word or phrase sits in a box from 1 to 5 and comes back after 1, 2, 4, 8 or 16 days; a miss sends it back to box 1.
+- Write lists the characters of the finished lessons. Tracing checks each stroke against the stroke order data (start, end, direction and length).
+- A checkpoint is a graded test on its chapter (listening, words, tones, writing); 70% passes.
+- Profile shows the real streak, the words learned over four weeks and five weeks of activity.
+
 ## Still placeholder
 
-- Lesson, review and character content is hard-coded sample data.
 - Sign in (Apple, Google, email) only moves to the next screen.
 - Purchases are not wired to StoreKit; prices show "—".
 - Speaking exercises are listen-and-repeat: the microphone is not used and nothing is graded.
-- Tracing collects strokes but does not check them against the character.
+- Progress is not synced between devices.
 - Light appearance only.
 - Text face is SF Rounded; change `Font.mi` in `DesignSystem/Theme.swift` to use another font.
 

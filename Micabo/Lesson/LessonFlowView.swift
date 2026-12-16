@@ -13,9 +13,22 @@ struct LessonFeedback: Equatable {
     var secondary: String? = nil
 }
 
-/// Plays one lesson: its exercises one after the other, then the completion screen.
+/// The outcome of one graded exercise.
+struct StepResult {
+    let skill: LessonStep.Skill
+    let correct: Bool
+}
+
+/// Plays a run of exercises one after the other, then the matching end screen:
+/// a lesson, a review session or a chapter checkpoint.
 struct LessonFlowView: View {
-    let lesson: Lesson
+    enum Mode {
+        case lesson(Lesson)
+        case review
+        case checkpoint(Chapter)
+    }
+
+    let mode: Mode
 
     @Environment(\.dismiss) private var dismiss
     @EnvironmentObject private var model: AppModel
@@ -25,10 +38,34 @@ struct LessonFlowView: View {
     @State private var mistakes = 0
     @State private var finished = false
     @State private var confirmQuit = false
+    @State private var results: [StepResult] = []
 
     init(lesson: Lesson) {
-        self.lesson = lesson
+        mode = .lesson(lesson)
         _steps = State(initialValue: LessonEngine.steps(for: lesson, before: ContentStore.shared.lessonsBefore(lesson)))
+    }
+
+    /// A review session on these items; `learned` supplies the wrong answers.
+    init(review items: [Word], learned: [Word]) {
+        mode = .review
+        _steps = State(initialValue: LessonEngine.reviewSteps(for: items, pool: learned))
+    }
+
+    init(checkpoint chapter: Chapter) {
+        mode = .checkpoint(chapter)
+        _steps = State(initialValue: LessonEngine.checkpointSteps(for: chapter))
+    }
+
+    private var correctCount: Int {
+        results.filter { $0.correct }.count
+    }
+
+    private var sessionName: String {
+        switch mode {
+        case .lesson: return "lesson"
+        case .review: return "review"
+        case .checkpoint: return "checkpoint"
+        }
     }
 
     private var progress: Double {
@@ -44,10 +81,8 @@ struct LessonFlowView: View {
             Color.white.ignoresSafeArea()
 
             if finished || steps.isEmpty {
-                LessonCompleteView(lesson: lesson, earned: earned) {
-                    dismiss()
-                }
-                .transition(.opacity.combined(with: .scale(scale: 0.96)))
+                endScreen
+                    .transition(.opacity.combined(with: .scale(scale: 0.96)))
             } else {
                 VStack(spacing: 0) {
                     header
@@ -72,13 +107,25 @@ struct LessonFlowView: View {
                     .zIndex(1)
             }
         }
-        .confirmationDialog("Quit this lesson?", isPresented: $confirmQuit, titleVisibility: .visible) {
-            Button("Quit lesson", role: .destructive) { dismiss() }
+        .confirmationDialog("Quit this \(sessionName)?", isPresented: $confirmQuit, titleVisibility: .visible) {
+            Button("Quit \(sessionName)", role: .destructive) { dismiss() }
             Button("Keep learning", role: .cancel) {}
         } message: {
-            Text("You’ll lose your progress in this lesson.")
+            Text("You’ll lose your progress in this \(sessionName).")
         }
         .interactiveDismissDisabled()
+    }
+
+    @ViewBuilder
+    private var endScreen: some View {
+        switch mode {
+        case .lesson(let lesson):
+            LessonCompleteView(lesson: lesson, earned: earned) { dismiss() }
+        case .review:
+            ReviewCompleteView(correct: correctCount, total: results.count) { dismiss() }
+        case .checkpoint(let chapter):
+            CheckpointView(chapter: chapter, results: results) { dismiss() }
+        }
     }
 
     private var header: some View {
@@ -136,6 +183,15 @@ struct LessonFlowView: View {
             Haptics.error()
             mistakes += 1
         }
+        if steps.indices.contains(index) {
+            let kind = steps[index].kind
+            let correct = result.kind == .correct
+            results.append(StepResult(skill: kind.skill, correct: correct))
+            if let subject = kind.subject {
+                model.record(subject, correct: correct)
+            }
+            model.recordActivity()
+        }
         withAnimation(.miSmooth) { feedback = result }
     }
 
@@ -149,7 +205,16 @@ struct LessonFlowView: View {
             withAnimation(.miSmooth) { index += 1 }
         } else {
             Haptics.success()
-            model.complete(lesson, points: earned)
+            switch mode {
+            case .lesson(let lesson):
+                model.complete(lesson, points: earned)
+            case .review:
+                model.gems += correctCount
+            case .checkpoint(let chapter):
+                let score = results.isEmpty ? 0 : correctCount * 100 / results.count
+                model.checkpoints[chapter.id] = max(model.checkpoints[chapter.id] ?? 0, score)
+                if score >= CheckpointView.passMark { model.gems += 10 }
+            }
             withAnimation(.miSmooth) { finished = true }
         }
     }
@@ -1178,6 +1243,7 @@ private struct TraceExercise: View {
 
     @State private var strokes: [[CGPoint]] = []
     @State private var demo = 0
+    @State private var misses = 0
 
     private var expected: Int {
         StrokeStore.shared.strokes(for: character)?.count ?? 1
@@ -1198,8 +1264,10 @@ private struct TraceExercise: View {
                     .monospacedDigit()
                     .contentTransition(.numericText())
                     .animation(.miSnappy, value: strokes.count)
-                TraceBoard(character: character, strokes: $strokes, demoTrigger: demo)
-                    .frame(maxWidth: 300)
+                TraceBoard(character: character, strokes: $strokes, demoTrigger: demo) {
+                    misses += 1
+                }
+                .frame(maxWidth: 300)
                 HStack(spacing: 10) {
                     Button {
                         Haptics.tap()
@@ -1236,10 +1304,14 @@ private struct TraceExercise: View {
     }
 
     private func finish() {
+        // A few slips are fine; many means the stroke order is not there yet.
+        let clean = misses <= max(2, expected / 2)
         onResult(LessonFeedback(
-            kind: .correct,
-            title: "Nicely traced!",
-            message: "\(character) has \(expected) strokes. Stroke order makes characters easier to remember.",
+            kind: clean ? .correct : .almost,
+            title: clean ? "Nicely traced!" : "You got there",
+            message: clean
+                ? "\(character) has \(expected) strokes. Stroke order makes characters easier to remember."
+                : "\(misses) strokes were off. Tap “Show me” next time to watch the order first.",
             primary: "Continue"
         ))
     }

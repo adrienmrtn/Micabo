@@ -1,24 +1,5 @@
 import SwiftUI
 
-struct ReviewWord: Identifiable {
-    let id: Int
-    let hanzi: String
-    let pinyin: String
-    let meaning: String
-    /// 1 (weak) to 4 (strong).
-    let strength: Int
-    var saved = false
-
-    /// Placeholder list until spaced repetition data exists.
-    static let samples = [
-        ReviewWord(id: 0, hanzi: "碗", pinyin: "wǎn", meaning: "bowl", strength: 1, saved: true),
-        ReviewWord(id: 1, hanzi: "米饭", pinyin: "mǐfàn", meaning: "rice", strength: 2),
-        ReviewWord(id: 2, hanzi: "要", pinyin: "yào", meaning: "to want", strength: 3),
-        ReviewWord(id: 3, hanzi: "茶", pinyin: "chá", meaning: "tea", strength: 4, saved: true),
-        ReviewWord(id: 4, hanzi: "你好", pinyin: "nǐ hǎo", meaning: "hello", strength: 4)
-    ]
-}
-
 /// Review tab: what is due today and the strength of every word.
 struct ReviewView: View {
     enum Filter: String, CaseIterable {
@@ -29,13 +10,35 @@ struct ReviewView: View {
 
     @EnvironmentObject private var model: AppModel
     @State private var filter: Filter = .all
-    @State private var showReview = false
+    @State private var session: ReviewSession?
 
-    private var words: [ReviewWord] {
+    /// The items of one review run, frozen when it starts.
+    private struct ReviewSession: Identifiable {
+        let id = UUID()
+        let items: [Word]
+        let learned: [Word]
+    }
+
+    private var learned: [Word] { model.learnedItems }
+
+    private var words: [Word] {
         switch filter {
-        case .all: return ReviewWord.samples
-        case .weak: return ReviewWord.samples.filter { $0.strength <= 2 }
-        case .saved: return ReviewWord.samples.filter(\.saved)
+        case .all: return learned
+        case .weak: return learned.filter { model.strength(of: $0.hanzi) <= 2 }
+        case .saved: return learned.filter { model.saved.contains($0.hanzi) }
+        }
+    }
+
+    private func count(_ range: ClosedRange<Int>) -> Int {
+        learned.filter { range.contains(model.strength(of: $0.hanzi)) }.count
+    }
+
+    private var emptyMessage: String {
+        if learned.isEmpty { return "Finish your first lesson and its words will appear here." }
+        switch filter {
+        case .all: return ""
+        case .weak: return "No weak words right now."
+        case .saved: return "Tap the bookmark on a word to save it."
         }
     }
 
@@ -47,9 +50,9 @@ struct ReviewView: View {
                         .appearUp(delay: 0.05)
 
                     HStack(spacing: 10) {
-                        strengthTile(count: 12, label: "Weak", fill: .miRedSoft, ink: .miRedDeep)
-                        strengthTile(count: 31, label: "Getting there", fill: .miYellowSoft, ink: .miYellowInk)
-                        strengthTile(count: 43, label: "Strong", fill: .miGreenSoft, ink: .miGreenDeep)
+                        strengthTile(count: count(1...1), label: "Weak", fill: .miRedSoft, ink: .miRedDeep)
+                        strengthTile(count: count(2...3), label: "Getting there", fill: .miYellowSoft, ink: .miYellowInk)
+                        strengthTile(count: count(4...4), label: "Strong", fill: .miGreenSoft, ink: .miGreenDeep)
                     }
                     .padding(.top, 14)
                     .appearUp(delay: 0.12)
@@ -67,6 +70,14 @@ struct ReviewView: View {
                             wordRow(word)
                             Divider().overlay(Color.miLine)
                         }
+                        if words.isEmpty {
+                            Text(emptyMessage)
+                                .font(.mi(14, .bold))
+                                .foregroundStyle(Color.miMuted)
+                                .multilineTextAlignment(.center)
+                                .frame(maxWidth: .infinity)
+                                .padding(.vertical, 32)
+                        }
                     }
                     .padding(.top, 8)
                     .animation(.miSmooth, value: filter)
@@ -82,13 +93,24 @@ struct ReviewView: View {
                 }
             }
         }
-        .fullScreenCover(isPresented: $showReview) {
-            // Until spaced repetition is wired, a review replays the latest finished lesson.
-            let lessons = ContentStore.shared.lessons
-            if let lesson = lessons.last(where: { model.completedLessons.contains($0.id) }) ?? lessons.first {
-                LessonFlowView(lesson: lesson)
-            }
+        .fullScreenCover(item: $session) { session in
+            LessonFlowView(review: session.items, learned: session.learned)
         }
+    }
+
+    private var due: [Word] { model.dueItems }
+
+    private var dueTitle: String {
+        if learned.isEmpty { return "Nothing yet" }
+        if due.isEmpty { return "All caught up" }
+        return due.count == 1 ? "1 item" : "\(due.count) items"
+    }
+
+    private var dueDetail: String {
+        if learned.isEmpty { return "Finish a lesson first" }
+        if due.isEmpty { return "Come back tomorrow, or practise now" }
+        let minutes = max(1, Int((Double(min(due.count, 12)) * 20 / 60).rounded()))
+        return "About \(minutes) min"
     }
 
     private var dueCard: some View {
@@ -99,22 +121,24 @@ struct ReviewView: View {
                     .tracking(0.7)
                     .textCase(.uppercase)
                     .opacity(0.85)
-                Text("18 words")
+                Text(dueTitle)
                     .font(.mi(24, .black))
                     .padding(.top, 4)
-                Text("About 3 minutes")
+                Text(dueDetail)
                     .font(.mi(14, .bold))
                     .opacity(0.85)
                 Button {
-                    showReview = true
+                    session = ReviewSession(items: model.reviewQueue, learned: learned)
                 } label: {
-                    Text("Start review")
+                    Text(due.isEmpty ? "Practise anyway" : "Start review")
                         .font(.mi(15, .black))
                         .foregroundStyle(Color.miBlue)
                         .frame(width: 150, height: 44)
                         .background(.white, in: Capsule())
                 }
                 .buttonStyle(PressableStyle())
+                .disabled(learned.isEmpty)
+                .opacity(learned.isEmpty ? 0.5 : 1)
                 .padding(.top, 14)
             }
             .foregroundStyle(.white)
@@ -136,8 +160,12 @@ struct ReviewView: View {
                 .frame(width: 66, height: 82)
                 .rotationEffect(.degrees(6))
             VStack(spacing: 0) {
-                Text("碗").font(.hanzi(36)).foregroundStyle(Color.miInk)
-                Text("wǎn").font(.mi(12, .heavy)).foregroundStyle(Color.miBlue)
+                Text(String((due.first ?? learned.last)?.hanzi.prefix(1) ?? "好"))
+                    .font(.hanzi(36))
+                    .foregroundStyle(Color.miInk)
+                Text(due.isEmpty ? "✓" : "\(due.count)")
+                    .font(.mi(12, .heavy))
+                    .foregroundStyle(Color.miBlue)
             }
             .frame(width: 66, height: 82)
             .background(.white, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
@@ -178,32 +206,56 @@ struct ReviewView: View {
         .accessibilityAddTraits(selected ? .isSelected : [])
     }
 
-    private func wordRow(_ word: ReviewWord) -> some View {
-        Button {
-            Speaker.shared.say(word.hanzi)
-        } label: {
-            HStack(spacing: 12) {
-                Text(word.hanzi)
-                    .font(.hanzi(24))
-                    .foregroundStyle(Color.miInk)
-                    .frame(width: 56, alignment: .leading)
-                VStack(alignment: .leading, spacing: 0) {
-                    Text(word.pinyin)
-                        .font(.mi(15, .heavy))
+    private func wordRow(_ word: Word) -> some View {
+        let strength = model.strength(of: word.hanzi)
+        let isSaved = model.saved.contains(word.hanzi)
+        return HStack(spacing: 4) {
+            Button {
+                Speaker.shared.say(word.hanzi)
+            } label: {
+                HStack(spacing: 12) {
+                    Text(word.hanzi)
+                        .font(.hanzi(word.hanzi.count > 3 ? 17 : 24))
                         .foregroundStyle(Color.miInk)
-                    Text(word.meaning)
-                        .font(.mi(13, .semibold))
-                        .foregroundStyle(Color.miMuted)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.7)
+                        .frame(width: 96, alignment: .leading)
+                    VStack(alignment: .leading, spacing: 0) {
+                        Text(word.pinyin)
+                            .font(.mi(15, .heavy))
+                            .foregroundStyle(Color.miInk)
+                        Text(word.meaning)
+                            .font(.mi(13, .semibold))
+                            .foregroundStyle(Color.miMuted)
+                    }
+                    .multilineTextAlignment(.leading)
+                    Spacer(minLength: 4)
+                    StrengthBars(strength: strength)
                 }
-                Spacer()
-                StrengthBars(strength: word.strength)
+                .frame(minHeight: 56)
+                .contentShape(Rectangle())
             }
-            .frame(minHeight: 56)
-            .contentShape(Rectangle())
+            .buttonStyle(PressableStyle(scale: 0.98))
+            .accessibilityLabel("\(word.pinyin), \(word.meaning), strength \(strength) of 4")
+
+            Button {
+                Haptics.selection()
+                if isSaved {
+                    model.saved.remove(word.hanzi)
+                } else {
+                    model.saved.insert(word.hanzi)
+                }
+            } label: {
+                Image(systemName: isSaved ? "bookmark.fill" : "bookmark")
+                    .font(.system(size: 15, weight: .semibold))
+                    .foregroundStyle(isSaved ? Color.miBlue : Color.miFaint)
+                    .frame(width: 40, height: 44)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(PressableStyle(scale: 0.9, haptic: false))
+            .accessibilityLabel(isSaved ? "Remove from saved" : "Save word")
         }
-        .buttonStyle(PressableStyle(scale: 0.98))
         .transition(.opacity)
-        .accessibilityLabel("\(word.pinyin), \(word.meaning), strength \(word.strength) of 4")
     }
 }
 
