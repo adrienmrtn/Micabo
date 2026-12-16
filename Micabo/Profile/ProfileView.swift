@@ -1,7 +1,7 @@
 import SwiftUI
 import Charts
 
-/// Profile tab: streak, words learned and recent activity. All figures are placeholders.
+/// Profile tab: streak, words learned and recent activity, all from the learner's real history.
 struct ProfileView: View {
     @EnvironmentObject private var model: AppModel
     @State private var showSettings = false
@@ -11,11 +11,11 @@ struct ProfileView: View {
             ScrollView {
                 VStack(spacing: 14) {
                     header
-                    StreakCard(streak: model.streak)
+                    StreakCard(streak: model.streak, active: activeThisWeek, today: Self.weekdayIndex(Date()))
                         .appearUp(delay: 0.05)
-                    WordsLearnedCard()
+                    WordsLearnedCard(series: learnedSeries)
                         .appearUp(delay: 0.12)
-                    ActivityCard()
+                    ActivityCard(levels: activityLevels)
                         .appearUp(delay: 0.19)
                 }
                 .padding(.horizontal, 20)
@@ -41,6 +41,61 @@ struct ProfileView: View {
         }
     }
 
+    // MARK: Real figures
+
+    /// Monday = 0 … Sunday = 6.
+    static func weekdayIndex(_ date: Date) -> Int {
+        (Calendar.current.component(.weekday, from: date) + 5) % 7
+    }
+
+    /// Start of the day `offset` days from today (negative = past).
+    private func day(_ offset: Int) -> Date {
+        let calendar = Calendar.current
+        return calendar.date(byAdding: .day, value: offset, to: calendar.startOfDay(for: Date())) ?? Date()
+    }
+
+    /// Which days of the current week (Monday first) have activity.
+    private var activeThisWeek: [Bool] {
+        let today = Self.weekdayIndex(Date())
+        return (0..<7).map { index in
+            index <= today && model.activity(on: day(index - today)) > 0
+        }
+    }
+
+    /// Words and phrases known at the end of each of the last 28 days.
+    private var learnedSeries: [Int] {
+        let lessons = ContentStore.shared.lessons.filter { model.completedLessons.contains($0.id) }
+        return (0..<28).map { index in
+            let end = day(index - 26)
+            var seen: Set<String> = []
+            for lesson in lessons where (model.lessonDates[lesson.id] ?? .distantPast) < end {
+                for item in lesson.items { seen.insert(item.hanzi) }
+            }
+            return seen.count
+        }
+    }
+
+    /// Five weeks of activity ending with the current week: 0 to 3, or -1 for days to come.
+    private var activityLevels: [Int] {
+        let today = Self.weekdayIndex(Date())
+        return (0..<35).map { index in
+            let offset = index - 28 - today
+            if offset > 0 { return -1 }
+            let count = model.activity(on: day(offset))
+            if count == 0 { return 0 }
+            if count < 10 { return 1 }
+            return count < 25 ? 2 : 3
+        }
+    }
+
+    private var chapterLine: String {
+        let chapters = ContentStore.shared.chapters
+        let current = chapters.first { chapter in
+            chapter.lessons.contains { !model.completedLessons.contains($0.id) }
+        } ?? chapters.last
+        return "Chapter \(current?.number ?? 1) of \(chapters.count) · \(model.learnedItems.count) words and phrases"
+    }
+
     private var header: some View {
         HStack(spacing: 14) {
             Text(model.initial)
@@ -52,7 +107,7 @@ struct ProfileView: View {
                 Text(model.displayName)
                     .font(.mi(22, .black))
                     .foregroundStyle(Color.miInk)
-                Text("HSK 1 · Chapter 3 of 8")
+                Text(chapterLine)
                     .font(.mi(13, .bold))
                     .foregroundStyle(Color.miMuted)
             }
@@ -67,10 +122,12 @@ struct ProfileView: View {
 
 private struct StreakCard: View {
     let streak: Int
+    /// Monday first: whether each day of this week has activity.
+    let active: [Bool]
+    /// Index of today in the week, Monday = 0.
+    let today: Int
 
     private let days = ["M", "T", "W", "T", "F", "S", "S"]
-    /// Index of today in the week (placeholder: Friday).
-    private let today = 4
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
@@ -79,7 +136,7 @@ private struct StreakCard: View {
                     .font(.system(size: 24))
                     .foregroundStyle(Color.miOrange)
                     .symbolEffect(.bounce, value: streak)
-                Text("\(streak)-day streak")
+                Text(streak == 0 ? "Start your streak today" : "\(streak)-day streak")
                     .font(.mi(22, .black))
                     .foregroundStyle(Color.miInk)
             }
@@ -98,7 +155,7 @@ private struct StreakCard: View {
     }
 
     private func dayDot(_ index: Int) -> some View {
-        let done = index < today
+        let done = active.indices.contains(index) && active[index]
         let isToday = index == today
         return Text(days[index])
             .font(.mi(12, .black))
@@ -117,21 +174,28 @@ private struct StreakCard: View {
 // MARK: - Words learned
 
 private struct WordsLearnedCard: View {
+    /// Cumulative count for each of the last 28 days, oldest first.
+    let series: [Int]
+
     private struct Point: Identifiable {
         let id: Int
         let words: Double
     }
 
-    /// Placeholder series: cumulative words over the last 4 weeks.
-    private let points: [Point] = {
-        let heights: [Double] = [
-            88.0, 84.4, 82.7, 82.7, 78.2, 75.6, 75.6, 75.6, 70.2, 66.7, 63.1, 63.1, 60.4, 56.0,
-            51.6, 48.9, 43.6, 40.9, 37.3, 33.8, 29.3, 25.8, 24.0, 19.6, 16.0, 14.2, 11.6, 11.6
-        ]
-        return heights.enumerated().map { index, y in
-            Point(id: index, words: ((88 - y) / 76.4 * 86).rounded())
-        }
-    }()
+    private var points: [Point] {
+        series.enumerated().map { Point(id: $0.offset, words: Double($0.element)) }
+    }
+
+    private var total: Int { series.last ?? 0 }
+
+    private var recent: Int {
+        guard series.count > 14 else { return total }
+        return total - series[series.count - 15]
+    }
+
+    private var top: Double {
+        max(10, (Double(total) * 1.15).rounded(.up))
+    }
 
     @State private var drawn = false
 
@@ -142,11 +206,11 @@ private struct WordsLearnedCard: View {
                     .font(.mi(16, .black))
                     .foregroundStyle(Color.miInk)
                 Spacer()
-                Text("86")
+                Text("\(total)")
                     .font(.mi(22, .black))
                     .foregroundStyle(Color.miBlue)
             }
-            Text("+52 in the last 2 weeks")
+            Text(total == 0 ? "Finish a lesson to start the curve" : "+\(recent) in the last 2 weeks")
                 .font(.mi(13, .bold))
                 .foregroundStyle(Color.miMuted)
                 .padding(.top, 1)
@@ -183,12 +247,12 @@ private struct WordsLearnedCard: View {
             }
             .chartXAxis(.hidden)
             .chartYAxis {
-                AxisMarks(values: [0.0, 45.0, 90.0]) { _ in
+                AxisMarks(values: [0.0, top / 2, top]) { _ in
                     AxisGridLine().foregroundStyle(Color.miFill)
                 }
             }
-            .chartYScale(domain: 0.0...96.0)
-            .chartXScale(domain: 0...(points.count - 1))
+            .chartYScale(domain: 0.0...(top * 1.05))
+            .chartXScale(domain: 0...max(points.count - 1, 1))
             .frame(height: 104)
             .padding(.top, 12)
             .mask(alignment: .leading) {
@@ -212,21 +276,15 @@ private struct WordsLearnedCard: View {
             withAnimation(.easeOut(duration: 1.1).delay(0.3)) { drawn = true }
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Words learned over the last 4 weeks, rising to 86")
+        .accessibilityLabel("Words learned over the last 4 weeks: \(total)")
     }
 }
 
 // MARK: - Activity
 
 private struct ActivityCard: View {
-    /// Placeholder intensity per day, oldest first. -1 marks days still to come.
-    private let levels = [
-        1, 0, 2, 1, 0, 0, 2,
-        1, 3, 0, 2, 1, 0, 1,
-        2, 1, 0, 0, 2, 3, 2,
-        2, 3, 2, 1, 2, 3, 2,
-        3, 2, 2, 3, 2, -1, -1
-    ]
+    /// Intensity per day, oldest first, Monday in the first column. -1 marks days still to come.
+    let levels: [Int]
 
     private let days = ["M", "T", "W", "T", "F", "S", "S"]
     private let columns = Array(repeating: GridItem(.flexible(), spacing: 6), count: 7)

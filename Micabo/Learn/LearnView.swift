@@ -75,7 +75,9 @@ struct LearnView: View {
             .presentationDragIndicator(.visible)
         }
         .fullScreenCover(isPresented: $showCheckpoint) {
-            CheckpointView()
+            if let chapter {
+                LessonFlowView(checkpoint: chapter)
+            }
         }
         .fullScreenCover(isPresented: $showPaywall) {
             PaywallView { showPaywall = false }
@@ -232,7 +234,7 @@ struct LearnView: View {
                 } text: {
                     nodeText(
                         "Checkpoint",
-                        detail: currentLesson == nil ? "Test what you learned in this chapter" : "Finish the \(lessons.count) lessons to unlock",
+                        detail: checkpointDetail,
                         locked: currentLesson != nil
                     )
                 }
@@ -246,6 +248,12 @@ struct LearnView: View {
                 .padding(.vertical, 20)
                 .padding(.leading, 23)
         }
+    }
+
+    private var checkpointDetail: String {
+        if currentLesson != nil { return "Finish the \(lessons.count) lessons to unlock" }
+        if let id = chapter?.id, let best = model.checkpoints[id] { return "Best score \(best)% · tap to retake" }
+        return "Test what you learned in this chapter"
     }
 
     private func wordList(_ lesson: Lesson) -> String {

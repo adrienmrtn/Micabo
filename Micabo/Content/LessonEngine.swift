@@ -27,8 +27,38 @@ struct LessonStep: Identifiable {
         case trace(String)
     }
 
+    /// What a checkpoint groups its questions by.
+    enum Skill: String, CaseIterable {
+        case listening = "Listening"
+        case words = "Words & sentences"
+        case tones = "Tones"
+        case writing = "Writing"
+    }
+
     let id: Int
     let kind: Kind
+}
+
+extension LessonStep.Kind {
+    /// The learned word or phrase this step tests, if it tests exactly one.
+    var subject: String? {
+        switch self {
+        case .picture(let answer, _), .listen(let answer, _): return answer.hanzi
+        case .tone(let word): return word.hanzi
+        case .build(let sentence, _, _), .fill(let sentence, _, _): return sentence.hanzi
+        case .reply(_, let answer, _): return answer.hanzi
+        default: return nil
+        }
+    }
+
+    var skill: LessonStep.Skill {
+        switch self {
+        case .listen: return .listening
+        case .tone: return .tones
+        case .trace: return .writing
+        default: return .words
+        }
+    }
 }
 
 /// Turns a lesson's content into its sequence of exercises.
@@ -163,6 +193,100 @@ enum LessonEngine {
         }
         if !lesson.trace.isEmpty {
             kinds.append(.trace(lesson.trace))
+        }
+
+        return kinds.enumerated().map { LessonStep(id: $0.offset, kind: $0.element) }
+    }
+
+    // MARK: Review
+
+    /// One question per item, alternating the kind of question so a session never feels flat.
+    static func reviewSteps(for items: [Word], pool learned: [Word]) -> [LessonStep] {
+        let store = ContentStore.shared
+        let pool = learned.count >= 4 ? learned : store.lessons.flatMap { $0.items }
+        let wordPool = pool.filter { $0.art != nil }
+        let phrasePool = pool.filter { $0.art == nil }
+        let tokenPool = pool.compactMap { store.sentence($0.hanzi) }.flatMap { $0.tokens } + wordPool.map { $0.hanzi }
+
+        var kinds: [LessonStep.Kind] = []
+        for (index, item) in items.shuffled().enumerated() {
+            if let sentence = store.sentence(item.hanzi) {
+                if sentence.tokens.count >= 2, index % 2 == 0 {
+                    kinds.append(.build(sentence, bank: bank(for: sentence, extras: tokenPool), combine: false))
+                } else {
+                    kinds.append(.listen(answer: item, options: options(for: item, in: phrasePool)))
+                }
+            } else if item.hanzi.count == 1, (1...4).contains(item.tone), index % 3 == 0 {
+                kinds.append(.tone(item))
+            } else if item.art != nil, index % 2 == 0 {
+                kinds.append(.picture(answer: item, options: options(for: item, in: wordPool)))
+            } else {
+                kinds.append(.listen(answer: item, options: options(for: item, in: item.art != nil ? wordPool : phrasePool)))
+            }
+        }
+        return kinds.enumerated().map { LessonStep(id: $0.offset, kind: $0.element) }
+    }
+
+    // MARK: Checkpoint
+
+    /// Tone number read from the accent of a pinyin syllable, 0 when it has none.
+    static func tone(ofPinyin pinyin: String) -> Int {
+        let marks: [(String, Int)] = [("āēīōūǖ", 1), ("áéíóúǘ", 2), ("ǎěǐǒǔǚ", 3), ("àèìòùǜ", 4)]
+        for character in pinyin.lowercased() {
+            for (letters, tone) in marks where letters.contains(character) {
+                return tone
+            }
+        }
+        return 0
+    }
+
+    /// A short test on one chapter: listening, words and sentences, tones, then writing.
+    static func checkpointSteps(for chapter: Chapter) -> [LessonStep] {
+        let items = chapter.lessons.flatMap { $0.items }
+        let words = chapter.lessons.flatMap { $0.words }.filter { $0.art != nil }
+        let sentences = chapter.lessons.filter { !$0.isCharacters }.flatMap { $0.sentences }
+        let phrases = sentences.map { $0.asWord }
+        let tokenPool = sentences.flatMap { $0.tokens } + words.map { $0.hanzi }
+        var kinds: [LessonStep.Kind] = []
+
+        // Listening.
+        for item in items.shuffled().prefix(3) {
+            let pool = item.art != nil ? words : (phrases.isEmpty ? items : phrases)
+            kinds.append(.listen(answer: item, options: options(for: item, in: pool)))
+        }
+
+        // Words and sentences.
+        var mixed: [LessonStep.Kind] = []
+        for word in words.shuffled().prefix(2) {
+            mixed.append(.picture(answer: word, options: options(for: word, in: words)))
+        }
+        for sentence in sentences.filter({ $0.tokens.count >= 2 }).shuffled().prefix(4 - mixed.count) {
+            mixed.append(.build(sentence, bank: bank(for: sentence, extras: tokenPool), combine: false))
+        }
+        if mixed.count < 4 {
+            for word in words.shuffled().dropFirst(2).prefix(4 - mixed.count) {
+                mixed.append(.picture(answer: word, options: options(for: word, in: words)))
+            }
+        }
+        kinds.append(contentsOf: mixed.shuffled())
+
+        // Tones, on the characters the chapter taught to write.
+        var seen: Set<String> = []
+        var toned: [Word] = []
+        for lesson in chapter.lessons where seen.insert(lesson.trace).inserted {
+            guard let data = StrokeStore.shared.strokes(for: lesson.trace), let pinyin = data.pinyin else { continue }
+            let value = tone(ofPinyin: pinyin)
+            if (1...4).contains(value) {
+                toned.append(Word(hanzi: lesson.trace, pinyin: pinyin, meaning: data.meaning ?? "", tone: value))
+            }
+        }
+        for word in toned.shuffled().prefix(2) {
+            kinds.append(.tone(word))
+        }
+
+        // Writing.
+        if let trace = chapter.lessons.map({ $0.trace }).filter({ !$0.isEmpty }).shuffled().first {
+            kinds.append(.trace(trace))
         }
 
         return kinds.enumerated().map { LessonStep(id: $0.offset, kind: $0.element) }
