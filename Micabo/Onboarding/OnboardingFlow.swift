@@ -183,7 +183,7 @@ struct OnboardingFlow: View {
 
 // MARK: - Header
 
-/// Back button plus either the progress bar or a Skip action. Stays in place across steps.
+/// Back button plus the progress bar. Stays in place across steps.
 struct OnboardingHeader: View {
     @EnvironmentObject private var flow: OnboardingState
 
@@ -201,17 +201,6 @@ struct OnboardingHeader: View {
             }
             if flow.step.isIntro {
                 Spacer()
-                Button {
-                    flow.go(to: .name)
-                } label: {
-                    Text("Skip")
-                        .font(.mi(14, .heavy))
-                        .foregroundStyle(dark ? Color.white.opacity(0.85) : Color.miMuted)
-                        .frame(minWidth: 44, minHeight: 44)
-                        .contentShape(Rectangle())
-                }
-                .buttonStyle(PressableStyle())
-                .padding(.trailing, 8)
             } else {
                 ProgressBar(
                     value: flow.step.progress ?? 0,

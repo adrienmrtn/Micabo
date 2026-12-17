@@ -151,6 +151,16 @@
         }
       }
     },
+    "%@ hearts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ cœurs"
+          }
+        }
+      }
+    },
     "%@ items": {
       "localizations": {
         "fr": {
@@ -807,6 +817,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld compte %2$lld traits. L’ordre des traits aide à retenir les caractères."
+          }
+        }
+      }
+    },
+    "%lld hearts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld cœurs"
           }
         }
       }
@@ -1811,6 +1831,16 @@
         }
       }
     },
+    "Almost everyone starts with that worry. Your plan is built around it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presque tout le monde commence avec cette crainte. Ton programme en tient compte."
+          }
+        }
+      }
+    },
     "Almost there…": {
       "localizations": {
         "fr": {
@@ -2531,6 +2561,16 @@
         }
       }
     },
+    "Continue the lesson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer la leçon"
+          }
+        }
+      }
+    },
     "Continue with Apple": {
       "localizations": {
         "fr": {
@@ -2811,6 +2851,26 @@
         }
       }
     },
+    "Each mistake costs a heart. They come back one by one, or all at once with Premium.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque erreur coûte un cœur. Ils reviennent un par un, ou tous d’un coup avec Premium."
+          }
+        }
+      }
+    },
+    "Each mistake in a lesson costs a heart. With none left, lessons pause until one comes back.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque erreur dans une leçon coûte un cœur. Sans cœur, les leçons attendent qu’il en revienne un."
+          }
+        }
+      }
+    },
     "Email address": {
       "localizations": {
         "fr": {
@@ -2827,6 +2887,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Recevoir un lien de connexion"
+          }
+        }
+      }
+    },
+    "Even when it worked. We’ll plan around it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Même quand ça a marché. On en tiendra compte."
           }
         }
       }
@@ -2911,6 +2981,16 @@
         }
       }
     },
+    "Finding the time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trouver le temps"
+          }
+        }
+      }
+    },
     "Finish a lesson first": {
       "localizations": {
         "fr": {
@@ -2927,6 +3007,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Termine une leçon pour lancer la courbe"
+          }
+        }
+      }
+    },
+    "Finish a review to win a heart back": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termine une révision pour regagner un cœur"
           }
         }
       }
@@ -3081,6 +3171,16 @@
         }
       }
     },
+    "Forgetting what I learn": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oublier ce que j’apprends"
+          }
+        }
+      }
+    },
     "Four kinds of exercises in every lesson": {
       "localizations": {
         "fr": {
@@ -3107,6 +3207,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Commencer"
+          }
+        }
+      }
+    },
+    "Get unlimited hearts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passer aux cœurs illimités"
+          }
+        }
+      }
+    },
+    "Getting bored": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "M’ennuyer"
           }
         }
       }
@@ -3177,6 +3297,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bon à savoir !"
+          }
+        }
+      }
+    },
+    "Good to know. Your plan will lean on what already works for you.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bon à savoir. Ton programme s’appuiera sur ce qui marche déjà pour toi."
           }
         }
       }
@@ -3571,6 +3701,16 @@
         }
       }
     },
+    "It looks too hard": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ça a l’air trop dur"
+          }
+        }
+      }
+    },
     "It means “%@”. %@": {
       "localizations": {
         "fr": {
@@ -3807,6 +3947,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Quitter"
+          }
+        }
+      }
+    },
+    "Leave the lesson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter la leçon"
           }
         }
       }
@@ -4287,6 +4437,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Suivant"
+          }
+        }
+      }
+    },
+    "Next heart in %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prochain cœur dans %@"
+          }
+        }
+      }
+    },
+    "Next heart in %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prochain cœur dans %lld"
           }
         }
       }
@@ -5121,6 +5291,16 @@
         }
       }
     },
+    "Remembering the words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retenir les mots"
+          }
+        }
+      }
+    },
     "Reminder time": {
       "localizations": {
         "fr": {
@@ -5681,6 +5861,16 @@
         }
       }
     },
+    "Staying motivated": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rester motivé(e)"
+          }
+        }
+      }
+    },
     "Story read!": {
       "localizations": {
         "fr": {
@@ -5877,6 +6067,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossible de supprimer le compte. Réessaie."
+          }
+        }
+      }
+    },
+    "The difficult parts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les passages difficiles"
           }
         }
       }
@@ -6361,6 +6561,26 @@
         }
       }
     },
+    "Unlimited hearts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cœurs illimités"
+          }
+        }
+      }
+    },
+    "Unlimited hearts: mistakes never stop you": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cœurs illimités : les erreurs ne t’arrêtent jamais"
+          }
+        }
+      }
+    },
     "Unlimited reviews and checkpoints": {
       "localizations": {
         "fr": {
@@ -6601,12 +6821,32 @@
         }
       }
     },
+    "What was the hardest part?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qu’est-ce qui a été le plus difficile ?"
+          }
+        }
+      }
+    },
     "What was the question?": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Quelle était la question ?"
+          }
+        }
+      }
+    },
+    "What worries you most about Chinese?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qu’est-ce qui t’inquiète le plus avec le chinois ?"
           }
         }
       }
@@ -7041,6 +7281,16 @@
         }
       }
     },
+    "Your hearts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tes cœurs"
+          }
+        }
+      }
+    },
     "Your journey to day 30": {
       "localizations": {
         "fr": {
@@ -7127,6 +7377,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tu le reverras."
+          }
+        }
+      }
+    },
+    "You’re Premium: mistakes never stop a lesson.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu es Premium : les erreurs n’arrêtent jamais une leçon."
+          }
+        }
+      }
+    },
+    "You’re out of hearts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu n’as plus de cœurs"
           }
         }
       }

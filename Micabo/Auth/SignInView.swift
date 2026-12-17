@@ -1,16 +1,9 @@
 import SwiftUI
 
-/// The sign-in controls: Apple, Google and an emailed link. Used by the login page, the
+/// The sign-in controls: Apple and Google. Used by the login page, the
 /// onboarding account step and Settings.
 struct SignInPanel: View {
     @EnvironmentObject private var auth: AuthController
-    @State private var email = ""
-    @State private var password = ""
-    @FocusState private var emailFocused: Bool
-
-    private var isReviewer: Bool {
-        email.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() == AuthConfig.reviewAddress
-    }
 
     var body: some View {
         VStack(spacing: 12) {
@@ -38,68 +31,6 @@ struct SignInPanel: View {
             }
             .buttonStyle(PressableStyle())
 
-            HStack(spacing: 12) {
-                Rectangle().fill(Color.miLine).frame(height: 1)
-                Text("or")
-                    .font(.mi(13, .bold))
-                    .foregroundStyle(Color.miMuted)
-                Rectangle().fill(Color.miLine).frame(height: 1)
-            }
-            .padding(.vertical, 4)
-
-            TextField("Email address", text: $email)
-                .font(.mi(17, .bold))
-                .keyboardType(.emailAddress)
-                .textContentType(.emailAddress)
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-                .submitLabel(.send)
-                .focused($emailFocused)
-                .padding(.horizontal, 18)
-                .frame(height: 56)
-                .background(Color.miFill, in: Capsule())
-                .onSubmit { sendLink() }
-
-            if isReviewer {
-                SecureField("Password", text: $password)
-                    .font(.mi(17, .bold))
-                    .textContentType(.password)
-                    .padding(.horizontal, 18)
-                    .frame(height: 56)
-                    .background(Color.miFill, in: Capsule())
-                PrimaryButton(String(localized: "Sign in"), kind: .soft, icon: "arrow.right") {
-                    emailFocused = false
-                    Task { await auth.signIn(email: email, password: password) }
-                }
-                .disabled(password.isEmpty)
-            } else {
-                PrimaryButton(String(localized: "Email me a sign-in link"), kind: .soft, icon: "envelope.fill", action: sendLink)
-                    .disabled(!AuthController.isValid(email: email))
-            }
-
-            if let address = auth.linkSentTo {
-                HStack(alignment: .top, spacing: 12) {
-                    Image(systemName: "paperplane.fill")
-                        .font(.system(size: 16, weight: .bold))
-                        .foregroundStyle(.white)
-                        .frame(width: 36, height: 36)
-                        .background(Color.miGreen, in: Circle())
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text("Check your inbox")
-                            .font(.mi(15, .black))
-                            .foregroundStyle(Color.miInk)
-                        Text("We sent a link to \(address). Open it on this iPhone to sign in.")
-                            .font(.mi(13, .semibold))
-                            .foregroundStyle(Color.miInk2)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                    Spacer(minLength: 0)
-                }
-                .padding(12)
-                .background(Color.miGreenSoft, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
-                .transition(.opacity.combined(with: .move(edge: .top)))
-            }
-
             if let message = auth.errorMessage {
                 Text(message)
                     .font(.mi(14, .bold))
@@ -122,14 +53,7 @@ struct SignInPanel: View {
             }
         }
         .animation(.miSnappy, value: auth.isWorking)
-        .animation(.miSnappy, value: auth.linkSentTo)
         .animation(.miSnappy, value: auth.errorMessage)
-    }
-
-    private func sendLink() {
-        guard AuthController.isValid(email: email) else { return }
-        emailFocused = false
-        Task { await auth.sendMagicLink(to: email) }
     }
 }
 

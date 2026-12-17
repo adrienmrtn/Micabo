@@ -56,6 +56,12 @@ Everything the learner does is kept on the device (`App/AppModel.swift`).
 - A checkpoint is a graded test on its chapter (listening, words, tones, writing); 70% passes.
 - Profile shows the real streak, the words learned over four weeks and five weeks of activity.
 
+## Hearts
+
+Free learners have three hearts (`AppModel`, `Micabo/Hearts/HeartsView.swift`). A mistake in a lesson or a checkpoint
+costs one; with none left the lesson waits. One heart comes back every three hours and finishing a review wins one
+back. Premium has no limit. Hearts are kept on the device, not synced.
+
 ## Languages
 
 The app runs in English and in French, following the language of the phone.
@@ -67,7 +73,7 @@ The app runs in English and in French, following the language of the phone.
 
 ## Accounts
 
-Sign-in is real: Apple (native sheet), Google (system web session with PKCE) and an emailed link, all through
+Sign-in is real: Apple (native sheet) and Google (system web session with PKCE), both through
 Supabase Auth over plain HTTP (`Micabo/Auth/`, no SDK). The session lives in the keychain. Once signed in, progress
 is saved to the `micabo_progress` table (`supabase/micabo_progress.sql`) and merged on every device: nothing is
 overwritten, sets are joined and counts keep the larger value. Settings has sign out and account deletion.
@@ -77,7 +83,6 @@ The project is the one the previous Micabo app used, so existing accounts work. 
 
 ## Still placeholder
 
-- Premium is sold and restored, but it does not lock any content yet.
 - Speaking exercises are listen-and-repeat: the microphone is not used and nothing is graded.
 - Light appearance only.
 - Text face is SF Rounded; change `Font.mi` in `DesignSystem/Theme.swift` to use another font.

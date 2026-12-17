@@ -100,31 +100,32 @@ struct BlockerReplyStep: View {
 
     private var reply: Reply {
         let name = model.displayName
+        let said = BlockerWording.choices(tried: flow.tried)
         switch flow.blockers.min() ?? 1 {
         case 0:
             return Reply(
-                said: String(localized: "No time"),
+                said: said[0],
                 title: String(localized: "Five minutes is enough, \(name)"),
                 message: String(localized: "Lessons are short on purpose. I’ll fit them around your day, not the other way round."),
                 highlight: String(localized: "One short lesson a day keeps you moving")
             )
         case 2:
             return Reply(
-                said: String(localized: "It felt too hard"),
+                said: said[2],
                 title: String(localized: "One small step at a time"),
                 message: String(localized: "No walls of characters. You’ll learn a few words, use them, then add the next ones."),
                 highlight: String(localized: "A few new words per lesson, never more")
             )
         case 3:
             return Reply(
-                said: String(localized: "I got bored"),
+                said: said[3],
                 title: String(localized: "Then let’s keep it lively, \(name)"),
                 message: String(localized: "Listening, speaking, building sentences, tracing characters: no two minutes look the same."),
                 highlight: String(localized: "Four kinds of exercises in every lesson")
             )
         default:
             return Reply(
-                said: String(localized: "I forgot everything"),
+                said: said[1],
                 title: String(localized: "Forgetting is normal, \(name)"),
                 message: String(localized: "Your brain drops what it doesn’t reuse. So I’ll bring each word back just before it slips away."),
                 highlight: String(localized: "One word, four well-timed reviews")
