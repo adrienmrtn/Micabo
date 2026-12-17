@@ -94,7 +94,7 @@ struct PaywallView: View {
 
     private let features = [
         String(localized: "Every chapter, from HSK 1 to HSK 3"),
-        String(localized: "Unlimited reviews and checkpoints"),
+        String(localized: "Unlimited hearts: mistakes never stop you"),
         String(localized: "Trace every character you learn"),
         String(localized: "Lessons offline")
     ]

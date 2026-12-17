@@ -217,6 +217,7 @@ struct TriedStep: View {
     var body: some View {
         OnboardingPage(title: String(localized: "Have you tried learning a language before?")) {
             SingleChoiceList(choices: choices, selection: $flow.tried)
+                .onChange(of: flow.tried) { _, _ in flow.blockers = [] }
         } footer: {
             PrimaryButton(String(localized: "Continue")) { flow.next() }
                 .disabled(flow.tried == nil)
@@ -226,25 +227,80 @@ struct TriedStep: View {
 
 // MARK: - 9 · What got in the way
 
+/// The page after "Have you tried learning a language before?" asks a different question for
+/// each answer. The four choices keep the same themes in the same order (time, memory,
+/// difficulty, boredom), so Mika's reply on the next page fits whichever was picked.
+enum BlockerWording {
+    static func title(tried: Int?) -> String {
+        switch tried {
+        case 1: return String(localized: "What was the hardest part?")
+        case 2: return String(localized: "What worries you most about Chinese?")
+        default: return String(localized: "What got in the way?")
+        }
+    }
+
+    static func subtitle(tried: Int?) -> String {
+        switch tried {
+        case 1: return String(localized: "Even when it worked. We’ll plan around it.")
+        default: return String(localized: "Be honest. We’ll plan around it.")
+        }
+    }
+
+    static func choices(tried: Int?) -> [String] {
+        switch tried {
+        case 1:
+            return [
+                String(localized: "Finding the time"),
+                String(localized: "Remembering the words"),
+                String(localized: "The difficult parts"),
+                String(localized: "Staying motivated")
+            ]
+        case 2:
+            return [
+                String(localized: "Finding the time"),
+                String(localized: "Forgetting what I learn"),
+                String(localized: "It looks too hard"),
+                String(localized: "Getting bored")
+            ]
+        default:
+            return [
+                String(localized: "No time"),
+                String(localized: "I forgot everything"),
+                String(localized: "It felt too hard"),
+                String(localized: "I got bored")
+            ]
+        }
+    }
+
+    static func callout(tried: Int?) -> String {
+        switch tried {
+        case 1: return String(localized: "Good to know. Your plan will lean on what already works for you.")
+        case 2: return String(localized: "Almost everyone starts with that worry. Your plan is built around it.")
+        default: return String(localized: "That’s normal. Micabo brings words back right before you forget them.")
+        }
+    }
+}
+
 struct BlockersStep: View {
     @EnvironmentObject private var flow: OnboardingState
 
-    private let choices = [
-        Choice(icon: .symbol("clock"), title: String(localized: "No time")),
-        Choice(icon: .symbol("arrow.clockwise"), title: String(localized: "I forgot everything")),
-        Choice(icon: .symbol("mountain.2"), title: String(localized: "It felt too hard")),
-        Choice(icon: .symbol("moon"), title: String(localized: "I got bored"))
-    ]
+    private static let icons = ["clock", "arrow.clockwise", "mountain.2", "moon"]
+
+    private var choices: [Choice] {
+        zip(Self.icons, BlockerWording.choices(tried: flow.tried)).map { icon, title in
+            Choice(icon: .symbol(icon), title: title)
+        }
+    }
 
     var body: some View {
         OnboardingPage(
-            title: String(localized: "What got in the way?"),
-            subtitle: String(localized: "Be honest. We’ll plan around it.")
+            title: BlockerWording.title(tried: flow.tried),
+            subtitle: BlockerWording.subtitle(tried: flow.tried)
         ) {
             VStack(spacing: 20) {
                 MultiChoiceList(choices: choices, selection: $flow.blockers)
                 if !flow.blockers.isEmpty {
-                    Callout(String(localized: "That’s normal. Micabo brings words back right before you forget them."))
+                    Callout(BlockerWording.callout(tried: flow.tried))
                         .transition(.opacity.combined(with: .offset(y: 10)))
                 }
             }

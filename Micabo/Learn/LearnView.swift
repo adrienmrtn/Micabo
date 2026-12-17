@@ -6,6 +6,7 @@ struct LearnView: View {
     @State private var activeLesson: Lesson?
     @State private var showCheckpoint = false
     @State private var showPaywall = false
+    @State private var showHearts = false
     @State private var lockedShakes = 0
     /// A finished chapter picked for replay. `nil` follows the learner's progress.
     @State private var browsedChapterID: String?
@@ -33,7 +34,12 @@ struct LearnView: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    languageMenu
+                    Button {
+                        showHearts = true
+                    } label: {
+                        HeartsBadge(count: model.hearts, unlimited: model.isPremium)
+                    }
+                    .buttonStyle(PressableStyle(scale: 0.94))
                 }
                 ToolbarItemGroup(placement: .topBarTrailing) {
                     StreakBadge(count: model.streak)
@@ -62,6 +68,11 @@ struct LearnView: View {
                 }
             }
         }
+        .sheet(isPresented: $showHearts) {
+            HeartsView(blocking: false) { showHearts = false }
+                .presentationDetents([.medium, .large])
+        }
+        .onAppear { model.refreshHearts() }
         .fullScreenCover(item: $activeLesson) { lesson in
             LessonFlowView(lesson: lesson)
         }
@@ -98,39 +109,6 @@ struct LearnView: View {
         .fullScreenCover(isPresented: $showPaywall) {
             PaywallView { showPaywall = false }
         }
-    }
-
-    // MARK: Header
-
-    private var languageMenu: some View {
-        Menu {
-            Section("Course") {
-                Label("Chinese", systemImage: "checkmark")
-            }
-            Section {
-                Text("More languages soon")
-            }
-        } label: {
-            HStack(spacing: 8) {
-                Text("中")
-                    .font(.hanzi(14))
-                    .foregroundStyle(.white)
-                    .frame(width: 28, height: 28)
-                    .background(Color.miRed, in: Circle())
-                Text("Chinese")
-                    .font(.mi(14, .heavy))
-                    .foregroundStyle(Color.miInk)
-                Image(systemName: "chevron.down")
-                    .font(.system(size: 10, weight: .black))
-                    .foregroundStyle(Color.miMuted)
-            }
-            .padding(.leading, 6)
-            .padding(.trailing, 12)
-            .frame(height: 40)
-            .background(.white, in: Capsule())
-            .overlay { Capsule().strokeBorder(Color.miLine, lineWidth: 1) }
-        }
-        .accessibilityLabel("Course: Chinese")
     }
 
     // MARK: Progress

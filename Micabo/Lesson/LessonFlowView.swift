@@ -38,7 +38,16 @@ struct LessonFlowView: View {
     @State private var mistakes = 0
     @State private var finished = false
     @State private var confirmQuit = false
+    @State private var outOfHearts = false
+    /// A step was answered but not yet left, because the hearts ran out on it.
+    @State private var pendingAdvance = false
     @State private var results: [StepResult] = []
+
+    /// Lessons and checkpoints cost a heart per mistake. Reviews never do: they win one back.
+    private var usesHearts: Bool {
+        if case .review = mode { return false }
+        return true
+    }
 
     init(lesson: Lesson) {
         mode = .lesson(lesson)
@@ -114,6 +123,19 @@ struct LessonFlowView: View {
             Text("You’ll lose your progress in \(sessionName).")
         }
         .interactiveDismissDisabled()
+        .fullScreenCover(isPresented: $outOfHearts) {
+            HeartsView(blocking: true, onClose: { dismiss() }, onUnlocked: {
+                outOfHearts = false
+                if feedback == nil, !finished, !steps.isEmpty, pendingAdvance {
+                    pendingAdvance = false
+                    advance()
+                }
+            })
+        }
+        .onAppear {
+            model.refreshHearts()
+            if usesHearts, !model.hasHearts, !steps.isEmpty { outOfHearts = true }
+        }
     }
 
     @ViewBuilder
@@ -140,6 +162,10 @@ struct LessonFlowView: View {
                 .monospacedDigit()
                 .frame(minWidth: 44)
                 .contentTransition(.numericText())
+            if usesHearts {
+                HeartsBadge(count: model.hearts, unlimited: model.isPremium)
+                    .padding(.trailing, 4)
+            }
         }
         .padding(.horizontal, 12)
         .frame(height: 48)
@@ -192,6 +218,7 @@ struct LessonFlowView: View {
         case .wrong:
             Haptics.error()
             mistakes += 1
+            if usesHearts { model.loseHeart() }
         }
         if steps.indices.contains(index) {
             let kind = steps[index].kind
@@ -207,6 +234,12 @@ struct LessonFlowView: View {
 
     private func continueTapped() {
         withAnimation(.miSmooth) { feedback = nil }
+        // Out of hearts with more steps to go: the lesson waits. The last step always counts.
+        if usesHearts, !model.hasHearts, index + 1 < steps.count {
+            pendingAdvance = true
+            outOfHearts = true
+            return
+        }
         advance()
     }
 
@@ -220,6 +253,7 @@ struct LessonFlowView: View {
                 model.complete(lesson, points: earned)
             case .review:
                 model.gems += correctCount
+                model.earnHeart()
             case .checkpoint(let chapter):
                 let score = results.isEmpty ? 0 : correctCount * 100 / results.count
                 model.checkpoints[chapter.id] = max(model.checkpoints[chapter.id] ?? 0, score)

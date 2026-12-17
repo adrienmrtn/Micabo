@@ -105,11 +105,6 @@ struct ProfileView: View {
 
     private var header: some View {
         HStack(spacing: 14) {
-            Text(model.initial)
-                .font(.mi(22, .black))
-                .foregroundStyle(Color.miInk)
-                .frame(width: 52, height: 52)
-                .background(Color.miYellow, in: Circle())
             VStack(alignment: .leading, spacing: 1) {
                 Text(model.displayName)
                     .font(.mi(22, .black))

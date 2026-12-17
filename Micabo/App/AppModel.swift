@@ -132,6 +132,60 @@ final class AppModel: ObservableObject {
 
     @Published var isPremium = false
 
+    // MARK: Hearts
+
+    /// Free learners have three hearts. A mistake in a lesson costs one; one comes back every
+    /// three hours, and finishing a review wins one back. Premium has no limit.
+    static let maxHearts = 3
+    static let heartInterval: TimeInterval = 3 * 60 * 60
+
+    @Published private(set) var hearts = AppModel.maxHearts
+    /// When the wait for the next heart started. Nil while the hearts are full.
+    private var heartAnchor: Date?
+
+    var hasHearts: Bool { isPremium || hearts > 0 }
+
+    var nextHeartDate: Date? {
+        guard !isPremium, hearts < Self.maxHearts, let heartAnchor else { return nil }
+        return heartAnchor.addingTimeInterval(Self.heartInterval)
+    }
+
+    /// Hearts and anchor after the hearts that came back since `anchor`.
+    private static func refilled(hearts: Int, anchor: Date?, now: Date) -> (hearts: Int, anchor: Date?) {
+        guard hearts < maxHearts, let anchor else { return (min(hearts, maxHearts), nil) }
+        let back = Int(max(0, now.timeIntervalSince(anchor)) / heartInterval)
+        guard back > 0 else { return (hearts, anchor) }
+        let total = min(maxHearts, hearts + back)
+        return (total, total == maxHearts ? nil : anchor.addingTimeInterval(Double(back) * heartInterval))
+    }
+
+    private func setHearts(_ value: Int, anchor: Date?) {
+        if hearts != value { hearts = value }
+        heartAnchor = anchor
+        defaults.set(value, forKey: Keys.hearts)
+        defaults.set(anchor?.timeIntervalSince1970 ?? 0, forKey: Keys.heartAnchor)
+    }
+
+    /// Gives back the hearts earned by waiting. Call when a screen that shows them appears.
+    func refreshHearts(now: Date = Date()) {
+        let state = Self.refilled(hearts: hearts, anchor: heartAnchor, now: now)
+        setHearts(state.hearts, anchor: state.anchor)
+    }
+
+    func loseHeart(now: Date = Date()) {
+        guard !isPremium else { return }
+        refreshHearts(now: now)
+        guard hearts > 0 else { return }
+        setHearts(hearts - 1, anchor: heartAnchor ?? now)
+    }
+
+    func earnHeart() {
+        refreshHearts()
+        guard hearts < Self.maxHearts else { return }
+        let total = hearts + 1
+        setHearts(total, anchor: total == Self.maxHearts ? nil : heartAnchor)
+    }
+
     init() {
         let defaults = UserDefaults.standard
         hasOnboarded = defaults.bool(forKey: Keys.hasOnboarded)
@@ -157,6 +211,15 @@ final class AppModel: ObservableObject {
         checkpoints = Self.load(Keys.checkpoints) ?? [:]
         storiesRead = Set(defaults.stringArray(forKey: Keys.storiesRead) ?? [])
         notesRead = Set(defaults.stringArray(forKey: Keys.notesRead) ?? [])
+        let storedHearts = defaults.object(forKey: Keys.hearts) as? Int ?? Self.maxHearts
+        let storedAnchor = defaults.double(forKey: Keys.heartAnchor)
+        let heartState = Self.refilled(
+            hearts: max(0, storedHearts),
+            anchor: storedAnchor > 0 ? Date(timeIntervalSince1970: storedAnchor) : nil,
+            now: Date()
+        )
+        hearts = heartState.hearts
+        heartAnchor = heartState.anchor
         Haptics.isEnabled = haptics
         Speaker.shared.isEnabled = sound
     }
@@ -393,5 +456,7 @@ final class AppModel: ObservableObject {
         static let checkpoints = "checkpointScores"
         static let storiesRead = "storiesRead"
         static let notesRead = "notesRead"
+        static let hearts = "hearts"
+        static let heartAnchor = "heartAnchor"
     }
 }
