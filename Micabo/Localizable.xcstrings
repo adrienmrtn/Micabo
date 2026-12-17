@@ -2591,6 +2591,16 @@
         }
       }
     },
+    "Continue without an account": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer sans compte"
+          }
+        }
+      }
+    },
     "Conversation": {
       "localizations": {
         "fr": {
@@ -2627,6 +2637,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cours : chinois"
+          }
+        }
+      }
+    },
+    "Create your account in one tap to find your streak and your words on every device.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crée ton compte en un geste pour retrouver ta série et tes mots sur tous tes appareils."
           }
         }
       }
@@ -5537,6 +5557,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Réglages"
+          }
+        }
+      }
+    },
+    "Shall we save all this?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On sauvegarde tout ça ?"
           }
         }
       }

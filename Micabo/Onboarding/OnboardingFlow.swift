@@ -37,6 +37,9 @@ enum OnboardingStep: Int, CaseIterable {
         }
     }
 
+    /// Pages drawn on the brand blue.
+    var isOnBlue: Bool { self == .plan || self == .account }
+
     var isIntro: Bool {
         self == .introMap || self == .introWorld || self == .introTurn
     }
@@ -110,7 +113,7 @@ struct OnboardingFlow: View {
 
     var body: some View {
         ZStack {
-            (flow.step == .introMap ? Color.miNavy : (flow.step == .plan ? Color.miBlue : Color.white))
+            (flow.step == .introMap ? Color.miNavy : (flow.step.isOnBlue ? Color.miBlue : Color.white))
                 .ignoresSafeArea()
                 .animation(.easeInOut(duration: 0.35), value: flow.step)
 
@@ -188,8 +191,8 @@ struct OnboardingHeader: View {
     @EnvironmentObject private var flow: OnboardingState
 
     var body: some View {
-        let dark = flow.step == .introMap || flow.step == .plan
-        let onBlue = flow.step == .plan
+        let onBlue = flow.step.isOnBlue
+        let dark = flow.step == .introMap || onBlue
         HStack(spacing: 8) {
             IconButton(
                 systemName: "chevron.left",

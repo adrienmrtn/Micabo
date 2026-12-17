@@ -607,41 +607,29 @@ struct AccountStep: View {
     @EnvironmentObject private var auth: AuthController
 
     var body: some View {
-        OnboardingPage(
-            title: String(localized: "Save your progress"),
-            subtitle: String(localized: "Keep your plan and your streak on every device.")
+        SignInHero(
+            title: String(localized: "Shall we save all this?"),
+            subtitle: String(localized: "Create your account in one tap to find your streak and your words on every device.")
         ) {
-            VStack(spacing: 12) {
-                if let user = auth.user {
-                    HStack(spacing: 12) {
-                        CheckMark(size: 28, color: .miGreen)
-                        VStack(alignment: .leading, spacing: 1) {
-                            Text("Signed in as \(user.label)")
-                                .font(.mi(16, .black))
-                                .foregroundStyle(Color.miInk)
-                            Text("Your progress is saved to your account.")
-                                .font(.mi(13, .semibold))
-                                .foregroundStyle(Color.miInk2)
-                        }
-                        Spacer(minLength: 0)
+            if let user = auth.user {
+                HStack(spacing: 12) {
+                    CheckMark(size: 28, color: .miGreen)
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text("Signed in as \(user.label)")
+                            .font(.mi(16, .black))
+                            .foregroundStyle(Color.miInk)
+                        Text("Your progress is saved to your account.")
+                            .font(.mi(13, .semibold))
+                            .foregroundStyle(Color.miInk2)
                     }
-                    .padding(14)
-                    .background(Color.miGreenSoft, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
-                    PrimaryButton(String(localized: "Continue")) { flow.next() }
-                } else {
-                    SignInPanel()
+                    Spacer(minLength: 0)
                 }
-
-                Text("By continuing you agree to our [Terms](https://micabo.app/terms) and [Privacy Policy](https://micabo.app/privacy).")
-                    .font(.mi(12, .semibold))
-                    .foregroundStyle(Color.miMuted2)
-                    .tint(.miBlue)
-                    .multilineTextAlignment(.center)
-                    .padding(.top, 8)
-            }
-        } footer: {
-            if auth.user == nil {
-                LinkButton(String(localized: "Maybe later")) { flow.next() }
+                .padding(14)
+                .background(Color.miGreenSoft, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+                PrimaryButton(String(localized: "Continue")) { flow.next() }
+            } else {
+                SignInPanel()
+                LinkButton(String(localized: "Continue without an account"), color: .miInk2) { flow.next() }
             }
         }
         .onChange(of: auth.session?.user.id) { old, signedIn in

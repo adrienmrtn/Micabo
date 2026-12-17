@@ -88,6 +88,80 @@ struct GoogleMark: View {
     }
 }
 
+/// The blue sign-in layout: Mika in a white disc over the brand blue, the
+/// headline, then a white panel that holds the actions.
+struct SignInHero<Actions: View>: View {
+    let title: String
+    let subtitle: String
+    @ViewBuilder var actions: () -> Actions
+
+    var body: some View {
+        VStack(spacing: 0) {
+            ZStack {
+                HStack(alignment: .top) {
+                    Text(verbatim: "你")
+                    Spacer()
+                    Text(verbatim: "好")
+                }
+                .font(.system(size: 140, weight: .black))
+                .foregroundStyle(Color.white.opacity(0.1))
+                .padding(.horizontal, -16)
+                .frame(maxHeight: .infinity, alignment: .top)
+                .accessibilityHidden(true)
+
+                VStack(spacing: 20) {
+                    ZStack {
+                        Circle().fill(Color.white)
+                        Mika(mood: .wink, width: 132)
+                    }
+                    .frame(width: 180, height: 180)
+                    .appearPop(delay: 0.05)
+
+                    Text(title)
+                        .font(.mi(30, .black))
+                        .foregroundStyle(Color.white)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityAddTraits(.isHeader)
+                        .appearUp(delay: 0.12)
+                }
+                .padding(.horizontal, 28)
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .clipped()
+
+            VStack(spacing: 12) {
+                Text(subtitle)
+                    .font(.mi(16, .bold))
+                    .foregroundStyle(Color.miInk2)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.bottom, 8)
+
+                actions()
+
+                Text("By continuing you agree to our [Terms](https://micabo.app/terms) and [Privacy Policy](https://micabo.app/privacy).")
+                    .font(.mi(12, .semibold))
+                    .foregroundStyle(Color.miMuted2)
+                    .tint(.miBlue)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .padding(.horizontal, 24)
+            .padding(.top, 28)
+            .padding(.bottom, 12)
+            .frame(maxWidth: .infinity)
+            .background {
+                UnevenRoundedRectangle(topLeadingRadius: 32, topTrailingRadius: 32, style: .continuous)
+                    .fill(Color.white)
+                    .ignoresSafeArea(edges: .bottom)
+            }
+            .appearUp(delay: 0.18)
+        }
+        .background(Color.miBlue.ignoresSafeArea())
+    }
+}
+
 /// The login page for someone who already has an account.
 struct SignInView: View {
     var title = String(localized: "Welcome back!")
@@ -99,47 +173,13 @@ struct SignInView: View {
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
-        NavigationStack {
-            ScrollView {
-                VStack(spacing: 0) {
-                    Mika(mood: .happy, width: 120)
-                        .padding(.top, 8)
-                        .appearPop(delay: 0.05)
-                    Text(title)
-                        .font(.mi(28, .black))
-                        .foregroundStyle(Color.miInk)
-                        .multilineTextAlignment(.center)
-                        .padding(.top, 10)
-                        .appearUp(delay: 0.12)
-                    Text(subtitle)
-                        .font(.mi(15, .semibold))
-                        .foregroundStyle(Color.miMuted)
-                        .multilineTextAlignment(.center)
-                        .padding(.top, 4)
-                        .appearUp(delay: 0.16)
-
-                    SignInPanel()
-                        .padding(.top, 24)
-                        .appearUp(delay: 0.22)
-
-                    Text("By continuing you agree to our [Terms](https://micabo.app/terms) and [Privacy Policy](https://micabo.app/privacy).")
-                        .font(.mi(12, .semibold))
-                        .foregroundStyle(Color.miMuted2)
-                        .tint(.miBlue)
-                        .multilineTextAlignment(.center)
-                        .padding(.top, 16)
-                }
-                .padding(.horizontal, 24)
-                .padding(.bottom, 24)
-            }
-            .scrollBounceBehavior(.basedOnSize)
-            .scrollDismissesKeyboard(.interactively)
-            .background(Color.white)
-            .toolbar {
-                ToolbarItem(placement: .topBarLeading) {
-                    IconButton(systemName: "xmark", label: String(localized: "Close")) { dismiss() }
-                }
-            }
+        SignInHero(title: title, subtitle: subtitle) {
+            SignInPanel()
+        }
+        .overlay(alignment: .topLeading) {
+            IconButton(systemName: "xmark", foreground: .white, label: String(localized: "Close")) { dismiss() }
+                .padding(.leading, 12)
+                .padding(.top, 4)
         }
         .onChange(of: auth.session?.user.id) { _, signedIn in
             guard signedIn != nil else { return }
