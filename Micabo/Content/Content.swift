@@ -125,15 +125,32 @@ final class ContentStore {
 
     static let levelWordCount = levelWords.count
 
-    /// How many HSK 1 words appear in the given lessons.
-    func levelWordsMet(in completed: Set<String>) -> Int {
+    /// The HSK 1 words that appear in these lessons.
+    func levelWords(in lessons: [Lesson]) -> Set<String> {
         let text = lessons
-            .filter { completed.contains($0.id) }
             .map { ($0.words.map(\.hanzi) + $0.sentences.map(\.hanzi)).joined(separator: " ") }
             .joined(separator: " ")
-        guard !text.isEmpty else { return 0 }
-        return Self.levelWords.filter { text.contains($0) }.count
+        guard !text.isEmpty else { return [] }
+        return Set(Self.levelWords.filter { text.contains($0) })
     }
+
+    /// The HSK 1 words met in the finished lessons.
+    func levelWords(metIn completed: Set<String>) -> Set<String> {
+        levelWords(in: lessons.filter { completed.contains($0.id) })
+    }
+
+    /// Reading and meaning of a word the course teaches, by its characters.
+    func word(_ hanzi: String) -> Word? {
+        wordIndex[hanzi]
+    }
+
+    private lazy var wordIndex: [String: Word] = {
+        var index: [String: Word] = [:]
+        for word in lessons.flatMap(\.words) where index[word.hanzi] == nil {
+            index[word.hanzi] = word
+        }
+        return index
+    }()
 
     let chapters: [Chapter]
 

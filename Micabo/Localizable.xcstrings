@@ -61,6 +61,26 @@
         }
       }
     },
+    "%@ / %@ words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ / %2$@ mots"
+          }
+        }
+      }
+    },
+    "%@ / %lld words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ / %2$lld mots"
+          }
+        }
+      }
+    },
     "%@ day streak": {
       "localizations": {
         "fr": {
@@ -727,6 +747,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@/%2$lld"
+          }
+        }
+      }
+    },
+    "%lld / %@ words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$@ mots"
+          }
+        }
+      }
+    },
+    "%lld / %lld words": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld mots"
           }
         }
       }
@@ -2511,6 +2551,16 @@
         }
       }
     },
+    "Closes this word": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ferme ce mot"
+          }
+        }
+      }
+    },
     "Combine": {
       "localizations": {
         "fr": {
@@ -4001,6 +4051,26 @@
         }
       }
     },
+    "Lesson %@ of %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon %1$@ sur %2$@"
+          }
+        }
+      }
+    },
+    "Lesson %@ of %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon %1$@ sur %2$lld"
+          }
+        }
+      }
+    },
     "Lesson %@ · %@": {
       "localizations": {
         "fr": {
@@ -4017,6 +4087,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Leçon %1$@ · %2$lld"
+          }
+        }
+      }
+    },
+    "Lesson %lld of %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon %1$lld sur %2$@"
+          }
+        }
+      }
+    },
+    "Lesson %lld of %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leçon %1$lld sur %2$lld"
           }
         }
       }
@@ -4397,6 +4487,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Matin"
+          }
+        }
+      }
+    },
+    "My path": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mon parcours"
           }
         }
       }
@@ -5607,6 +5707,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Affiche tous les chapitres"
+          }
+        }
+      }
+    },
+    "Shows the whole chapter": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Affiche tout le chapitre"
           }
         }
       }
@@ -7221,6 +7331,16 @@
         }
       }
     },
+    "You know all of HSK 1!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu connais tout le HSK 1 !"
+          }
+        }
+      }
+    },
     "You need %@% to pass. Replay the lessons you found hard, then come back: you are nearly there.": {
       "localizations": {
         "fr": {
@@ -7377,6 +7497,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ta session a expiré. Reconnecte-toi."
+          }
+        }
+      }
+    },
+    "Your word planet": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta planète de mots"
           }
         }
       }
